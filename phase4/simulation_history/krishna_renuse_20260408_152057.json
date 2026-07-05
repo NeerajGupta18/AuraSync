@@ -1,0 +1,38 @@
+{
+  "recipient_name": "Krishna Renuse",
+  "draft_message": "kal college bunk karte hai",
+  "friction_score": 8,
+  "friction_level": "high",
+  "alerts": [
+    {
+      "alert_type": "vague_instruction",
+      "severity": "high",
+      "phrase_flagged": "kal college bunk karte hai",
+      "explanation": "Krishna is stressed about a coding deadline and expects clear, task‑related communication. This sentence is unrelated, vague, and offers no actionable info.",
+      "suggestion": "State the purpose clearly and tie it to the deadline or code task, or skip if irrelevant."
+    },
+    {
+      "alert_type": "irrelevant_content",
+      "severity": "medium",
+      "phrase_flagged": "kal college bunk karte hai",
+      "explanation": "The message talks about skipping college, which doesn't help Krishna finish the pending code work.",
+      "suggestion": null
+    },
+    {
+      "alert_type": "knowledge_gap",
+      "severity": "low",
+      "phrase_flagged": null,
+      "explanation": "Sender assumes Krishna cares about college attendance plans, which may not be true given his current focus on code deadlines.",
+      "suggestion": null
+    }
+  ],
+  "predicted_reaction": "Arre yaar, yeh kya? Mujhe deadline ke liye code chahiye tha, yeh college bunk ka message samajh nahi aaya. Thoda clear aur kaam se related bol na.",
+  "emotional_impact": "Krishna feels confused and slightly irritated because the message is irrelevant to his urgent coding work.",
+  "knowledge_gap_flags": [
+    "sender assumes Krishna is interested in college bunk plans instead of code help"
+  ],
+  "rewritten_message": "Kal college bunk kar rahe hain, lekin kal 11 baje tak code submit karna hai. Koi quick help mil sakti hai? 🙏",
+  "rewrite_explanation": "Added the deadline context (11 o’clock) and a direct request for help, kept the informal Hindi‑English mix, and added a friendly emoji. This aligns with Krishna's need for clear, deadline‑focused communication.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-08T15:20:57.428976"
+}

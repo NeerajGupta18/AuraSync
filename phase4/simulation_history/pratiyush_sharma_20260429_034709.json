@@ -1,0 +1,22 @@
+{
+  "recipient_name": "Pratiyush Sharma",
+  "draft_message": "college aara hai kya",
+  "friction_score": 2,
+  "friction_level": "low",
+  "alerts": [
+    {
+      "alert_type": "tone",
+      "severity": "low",
+      "phrase_flagged": null,
+      "explanation": "Message is informal enough but lacks the friendly emoji/thumbs‑up that Pratiyush expects for a positive vibe.",
+      "suggestion": "Add an emoji or 👍 at the end."
+    }
+  ],
+  "predicted_reaction": "Bhai, sahi hai! College aa raha hai kya? 👍",
+  "emotional_impact": "Neutral‑positive; feels acknowledged but could be more upbeat with an emoji.",
+  "knowledge_gap_flags": [],
+  "rewritten_message": "College aa raha hai kya? 👍",
+  "rewrite_explanation": "Kept the casual Hindi‑English mix, added a thumbs‑up emoji for positive reinforcement, and fixed minor spelling for clarity.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-29T03:47:09.847856"
+}

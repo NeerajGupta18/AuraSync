@@ -1,0 +1,97 @@
+{
+  "recipient_name": "Mehekkk💙",
+  "user_alias": "Neeraj Gupta",
+  "generated_at": "2026-04-01T18:59:03.134724",
+  "source_message_count": 482,
+  "source_date_range": [
+    "2023-03-10",
+    "2026-03-16"
+  ],
+  "confidence": "medium",
+  "formality": {
+    "level": "very_casual",
+    "uses_slang": true,
+    "uses_emoji": true,
+    "avg_message_length": "short",
+    "preferred_greeting": null
+  },
+  "emotional": {
+    "known_stressors": [
+      "financial concerns",
+      "academic deadlines",
+      "being ignored or asked repeatedly",
+      "coordination confusion"
+    ],
+    "positive_triggers": [
+      "thanks",
+      "compliments",
+      "emojis",
+      "light‑hearted jokes"
+    ],
+    "sensitivity_notes": [
+      "reacts with frustration when tasks are unclear or when asked repeatedly",
+      "uses sarcasm when annoyed",
+      "quickly shifts tone with emojis"
+    ],
+    "current_mood_context": "mildly frustrated but still cooperative, mixing humor with requests"
+  },
+  "interests": {
+    "primary_interests": [
+      "travel/logistics",
+      "food/snacks",
+      "technology (links, Uber, YouTube)",
+      "academic/exam preparation"
+    ],
+    "academic_or_work_context": "preparing for exams, sharing class materials and results",
+    "recurring_topics": [
+      "location sharing",
+      "timing of trips",
+      "food orders",
+      "study resources",
+      "passwords/IDs"
+    ]
+  },
+  "communication": {
+    "responds_well_to": [
+      "direct, short requests",
+      "emoji‑filled messages",
+      "clear location or timing info"
+    ],
+    "dislikes": [
+      "vague questions",
+      "being left without a response",
+      "formal or overly serious tone"
+    ],
+    "typical_response_speed": "moderate",
+    "multi_message_sender": true
+  },
+  "knowledge": {
+    "assumed_shared_knowledge": [
+      "Hindi slang and colloquialisms",
+      "local Indian place references",
+      "basic travel logistics",
+      "common snack brands"
+    ],
+    "recipient_specific_knowledge": [
+      "specific travel itinerary details",
+      "class schedules and exam IDs",
+      "shared passwords/IDs"
+    ],
+    "potential_knowledge_gaps": [
+      "technical jargon outside everyday use",
+      "non‑Hindi language nuances",
+      "detailed academic content"
+    ]
+  },
+  "one_line_summary": "A highly informal, emoji‑rich Hindi‑English speaker who jumps between logistics, food, and study topics, often showing playful sarcasm and occasional frustration.",
+  "dos": [
+    "Use short, friendly sentences with emojis.",
+    "Provide clear location, timing, or task details.",
+    "Match the casual, playful tone."
+  ],
+  "donts": [
+    "Respond with overly formal language.",
+    "Ignore or delay replies to her requests.",
+    "Use ambiguous or overly complex instructions."
+  ]
+}

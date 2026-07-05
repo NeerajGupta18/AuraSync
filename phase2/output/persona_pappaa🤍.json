@@ -1,0 +1,104 @@
+{
+  "recipient_name": "Pappaa🤍",
+  "user_alias": "Neeraj Gupta",
+  "generated_at": "2026-04-01T18:47:08.785890",
+  "source_message_count": 184,
+  "source_date_range": [
+    "2023-01-11",
+    "2026-03-21"
+  ],
+  "confidence": "medium",
+  "formality": {
+    "level": "very_casual",
+    "uses_slang": true,
+    "uses_emoji": true,
+    "avg_message_length": "short",
+    "preferred_greeting": "Hi"
+  },
+  "emotional": {
+    "known_stressors": [
+      "rain",
+      "financial urgency",
+      "health (fever, cold)",
+      "pending payments",
+      "urgent document requests"
+    ],
+    "positive_triggers": [
+      "good",
+      "okay",
+      "Enjoy",
+      "Happy sankranti",
+      "very good",
+      "thumbs‑up emojis"
+    ],
+    "sensitivity_notes": [
+      "reacts quickly to urgent or time‑sensitive requests",
+      "uses 'pls' repeatedly, indicating need for politeness",
+      "may become terse when asked 'why' without context"
+    ],
+    "current_mood_context": "Focused on completing urgent tasks (payments, document sharing) while managing minor health concerns and weather‑related delays."
+  },
+  "interests": {
+    "primary_interests": [
+      "IPL cricket tickets",
+      "financial transactions/property tax",
+      "academic exams and study",
+      "family/parents meetings",
+      "movie outings"
+    ],
+    "academic_or_work_context": "Student/academic tasks and related administrative work (exams, scanner, parents meeting)",
+    "recurring_topics": [
+      "calls",
+      "money amounts/transactions",
+      "OTP codes",
+      "rain",
+      "health updates",
+      "ticket sales"
+    ]
+  },
+  "communication": {
+    "responds_well_to": [
+      "clear, short requests with 'pls' or 'call me'",
+      "emoji acknowledgments",
+      "specific amounts or IDs"
+    ],
+    "dislikes": [
+      "vague or overly long messages",
+      "lack of actionable request",
+      "repeated questioning without context"
+    ],
+    "typical_response_speed": "fast",
+    "multi_message_sender": true
+  },
+  "knowledge": {
+    "assumed_shared_knowledge": [
+      "Neeraj's contact details",
+      "rickshaw usage",
+      "property tax portal link",
+      "IPL match schedules and ticket pricing",
+      "OTP process for accounts"
+    ],
+    "recipient_specific_knowledge": [
+      "specific payment amounts (e.g., 10000, 17700)",
+      "scanner sharing request",
+      "parents meeting details",
+      "exam schedule"
+    ],
+    "potential_knowledge_gaps": [
+      "technical specifications of the scanner",
+      "exact movie preferences",
+      "detailed financial statements beyond amounts"
+    ]
+  },
+  "one_line_summary": "A very casual, emoji‑rich texter who juggles financial, academic and family tasks, preferring brief, direct requests and quick confirmations.",
+  "dos": [
+    "Use short, clear action items (e.g., 'Pls call', 'Send scanner')",
+    "Include thumbs‑up or smile emojis to match tone",
+    "Acknowledge urgency and provide amounts or IDs when relevant"
+  ],
+  "donts": [
+    "Send long paragraphs or overly formal language",
+    "Ignore the need for a quick call or response",
+    "Leave requests ambiguous without a clear next step"
+  ]
+}

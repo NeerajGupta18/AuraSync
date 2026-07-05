@@ -1,0 +1,99 @@
+{
+  "formality": {
+    "level": "very_casual",
+    "uses_slang": true,
+    "uses_emoji": true,
+    "avg_message_length": "short",
+    "preferred_greeting": null
+  },
+  "emotional": {
+    "known_stressors": [
+      "project deadlines",
+      "hackathon pressure",
+      "need for quick code output"
+    ],
+    "positive_triggers": [
+      "successful code snippets",
+      "group collaboration",
+      "thumbs‑up emoji",
+      "words like \"badiya\" and \"thik\""
+    ],
+    "sensitivity_notes": [
+      "may feel stressed if tasks are unclear or delayed",
+      "prefers informal encouragement"
+    ],
+    "current_mood_context": "focused on collaborative coding tasks, generally upbeat"
+  },
+  "interests": {
+    "primary_interests": [
+      "coding",
+      "SQL",
+      "hackathons",
+      "AI projects",
+      "air‑taxi concept",
+      "cricket portal",
+      "group work"
+    ],
+    "academic_or_work_context": "college/tech‑hackathon project environment",
+    "recurring_topics": [
+      "SQL execution",
+      "ERD design",
+      "project topics (SkyRideX, OOC)",
+      "group formation",
+      "ChatGPT assistance"
+    ]
+  },
+  "communication": {
+    "responds_well_to": [
+      "concise informal instructions",
+      "emoji‑enhanced messages",
+      "direct task requests",
+      "peer collaboration language"
+    ],
+    "dislikes": [
+      "overly formal language",
+      "long-winded explanations",
+      "unrelated topics"
+    ],
+    "typical_response_speed": "fast",
+    "multi_message_sender": true
+  },
+  "knowledge": {
+    "assumed_shared_knowledge": [
+      "basic SQL commands",
+      "ERD concepts",
+      "hackathon structure",
+      "ChatGPT usage",
+      "Hindi‑English slang"
+    ],
+    "recipient_specific_knowledge": [
+      "pseudo‑code for current project",
+      "specific project topics like SkyRideX and Air Taxi",
+      "group IDs and ongoing assignments"
+    ],
+    "potential_knowledge_gaps": [
+      "deep theoretical foundations behind requested theories",
+      "advanced database optimization beyond basic SQL"
+    ]
+  },
+  "one_line_summary": "Pratiyush is a very casual, collaborative peer who focuses on coding and hackathon projects, communicating in a Hindi‑English mix with emojis.",
+  "dos": [
+    "Use informal, friendly tone with Hindi slang.",
+    "Keep messages concise and task‑oriented.",
+    "Include emojis or thumbs‑up for positive reinforcement."
+  ],
+  "donts": [
+    "Avoid formal or academic language.",
+    "Do not send long, detailed explanations.",
+    "Refrain from unrelated or off‑topic content."
+  ],
+  "confidence": "high",
+  "recipient_name": "Pratiyush Sharma",
+  "user_alias": "Pratiyush Sharma",
+  "generated_at": "2026-04-08T13:47:10.706224",
+  "source_message_count": 571,
+  "source_date_range": [
+    "2024-07-16",
+    "2026-03-27"
+  ]
+}

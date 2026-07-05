@@ -1,0 +1,2442 @@
+10/2/23, 2:50 PM - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. *Learn more*.
+10/2/23, 5:13 PM - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. *Learn more*.
+10/2/23, 8:46 PM - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. *Learn more*.
+10/3/23, 5:06 PM - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. *Learn more*.
+2/27/24, 3:26 PM - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. *Learn more*.
+4/20/24, 3:06 PM - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. *Learn more*.
+6/2/24, 1:02 PM - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. *Learn more*.
+7/21/24, 8:31 PM - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. *Learn more*.
+8/7/24, 7:26 PM - Krishna Renuse is a contact
+8/7/24, 7:26 PM - Krishna Renuse uses a default timer for disappearing messages in new chats. New messages will disappear from this chat 24 hours after they're sent, except when kept. Tap to set your own default timer
+8/7/24, 7:32 PM - Krishna Renuse: Krishna Renuse turned off disappearing messages. Tap to change.
+8/7/24, 7:32 PM - Krishna Renuse: Thnx
+8/7/24, 7:32 PM - Krishna Renuse: Tera kuch Xerox nikalna tha na pbl ka ?
+8/7/24, 7:33 PM - Neeraj Gupta: Haan
+8/7/24, 7:34 PM - Krishna Renuse: Bhej de
+8/7/24, 7:35 PM - Neeraj Gupta: Kar raha hu hone ke baad bhejta
+8/7/24, 7:42 PM - Krishna Renuse: 9 baje ke pehle bhejdena bas
+8/7/24, 8:07 PM - Krishna Renuse: The basic structure of an HTML document consists of 5 elements:
+
+<!DOCTYPE>
+<html>
+<head>
+<title>
+<body>
+The DOCTYPE
+A DOCTYPE declaration must be specified on the first line of each web document:doctypeThe DOCTYPE tells the web browser which version of HTML the page is written in.  In this class, we will be using ‘XHTML Transitional’, which allows us a little flexibility.
+
+The <html> Element
+Immediately following the DOCTYPE declaration is the <html> element:html-element
+The <html> element tells the browser that the page will be formatted in HTML and, optionally, which world language the page content is in.
+
+The <head> and <body> Elementshead-body
+The <head> element surrounds all the special “behind the scenes” elements of a web document.  Most of these elements do not get displayed directly on the web page.
+The <body> element surrounds all the actual content (text, images, videos, links, etc.) that will be displayed on our web page.
+
+The <meta> Element
+Immediately after the <head> line, we place this <meta> element:meta-elementThis line declares that the document is encoded in the UTF-8 (Unicode) character set.
+
+There can be multiple <meta> lines in the same web page.  The <meta> element is often used to provide additional information such as page keywords, a page description, and the author(s) of a web document.
+
+The <title> Element
+The <title> element defines what text will show in the web browser’s title bar:title-element
+Every web document must include one and only one instance of DOCTYPE, <html>, <head>, <body>, and <title>.
+8/7/24, 8:12 PM - Krishna Renuse: https://www.w3schools.com/css/css_boxmodel.asp
+8/7/24, 8:12 PM - Krishna Renuse: Ye assignment ke answers hai
+8/7/24, 8:51 PM - Neeraj Gupta: Yeh tu karra na
+8/7/24, 8:51 PM - Neeraj Gupta: Word pe bana
+8/7/24, 8:51 PM - Krishna Renuse: Kar diya bhai
+8/7/24, 8:51 PM - Neeraj Gupta: Badiya
+8/7/24, 8:51 PM - Neeraj Gupta: Group pe daal de
+8/7/24, 8:51 PM - Krishna Renuse: Ok
+8/7/24, 8:52 PM - Neeraj Gupta: Mera bhi code almost ho gaya hai
+8/7/24, 8:52 PM - Neeraj Gupta: Hone ke baad bhejta group pe
+8/7/24, 8:52 PM - Krishna Renuse: Ok bhej dena
+8/7/24, 8:52 PM - Neeraj Gupta: Tera meine neeraj chopra liya
+8/7/24, 8:52 PM - Krishna Renuse: Thanks bhai ❤️
+8/7/24, 8:54 PM - Krishna Renuse: Vo group par ka word ek baar check kar
+8/7/24, 8:55 PM - Neeraj Gupta: Haan
+8/14/24, 2:17 PM - Neeraj Gupta: <Media omitted>
+8/22/24, 10:32 PM - Krishna Renuse: Bhai tere paas
+8/22/24, 10:32 PM - Krishna Renuse: Relational schema ke notes hai kya ?
+8/22/24, 10:32 PM - Neeraj Gupta: Dekhta rukh
+8/22/24, 10:38 PM - Neeraj Gupta: <Media omitted>
+8/22/24, 10:38 PM - Neeraj Gupta: <Media omitted>
+8/22/24, 10:38 PM - Neeraj Gupta: <Media omitted>
+8/23/24, 8:13 AM - Neeraj Gupta: Bhai ban gaya kya schema?
+8/23/24, 8:21 AM - Krishna Renuse: Aadha ban gaya
+8/23/24, 8:22 AM - Krishna Renuse: Baaki ka aaj banata hoon
+8/23/24, 8:22 AM - Neeraj Gupta: Chalega
+8/23/24, 4:58 PM - Neeraj Gupta: Bhai aaj 11 se pehle bhej dena <This message was edited>
+8/23/24, 5:01 PM - Krishna Renuse: Abhi tak college mein hi hoon
+8/23/24, 5:01 PM - Krishna Renuse: Ghar pohochunga 7 baje tak
+8/23/24, 5:09 PM - Neeraj Gupta: Chalega bas 11 se pehle kar dena
+8/23/24, 5:42 PM - Krishna Renuse: Bhai vo schema tu kar payega kya
+8/23/24, 5:42 PM - Krishna Renuse: ?
+8/23/24, 5:43 PM - Neeraj Gupta: Meko bhi late hoga
+8/23/24, 5:43 PM - Neeraj Gupta: Pratiyush ko bol na
+8/23/24, 5:43 PM - Neeraj Gupta: Tera vaise bhi aadha toh ho gaya hai na
+8/23/24, 5:43 PM - Krishna Renuse: Usko bhi late hi hoga 🙃
+8/23/24, 5:43 PM - Krishna Renuse: Haan start kar diya hai mein
+8/23/24, 5:44 PM - Neeraj Gupta: Fhir kar de bhai complete
+8/23/24, 5:44 PM - Krishna Renuse: Thike
+8/23/24, 8:10 PM - Krishna Renuse: <Media omitted>
+8/23/24, 8:13 PM - Neeraj Gupta: Nhi table form mein bana
+8/23/24, 8:13 PM - Krishna Renuse: Table form vaala nahi patare kaisa banana hai
+8/23/24, 8:14 PM - Krishna Renuse: Yt pe bhi nahi hai
+8/23/24, 8:14 PM - Neeraj Gupta: YouTube pe hai na
+8/23/24, 8:14 PM - Neeraj Gupta: Bhejta rukh teko
+8/23/24, 8:14 PM - Krishna Renuse: Link bhej
+8/23/24, 8:15 PM - Neeraj Gupta: https://youtu.be/TGFE055-03Y?si=Dj-cGs5b1kK1dUhX
+8/23/24, 8:16 PM - Krishna Renuse: 👍🏻
+8/23/24, 8:16 PM - Neeraj Gupta: <Media omitted>
+8/23/24, 8:25 PM - Krishna Renuse: 👍🏻
+8/23/24, 9:16 PM - Neeraj Gupta: <Media omitted>
+8/23/24, 9:16 PM - Neeraj Gupta: Yeh Prakash ka hai
+8/23/24, 9:17 PM - Krishna Renuse: Ok
+8/23/24, 9:17 PM - Neeraj Gupta: Apna bhi kuch isi prakar bana de
+8/23/24, 10:09 PM - Neeraj Gupta: Ban gaya kya bhai 2 ghante reh gaye upload mar na hai
+8/23/24, 10:17 PM - Krishna Renuse: Yess bhai
+8/23/24, 10:17 PM - Krishna Renuse: Line connect kar raha hoon sabki
+8/23/24, 10:35 PM - Krishna Renuse: <Media omitted>
+8/23/24, 10:35 PM - Krishna Renuse: Ek baar check kar le
+8/23/24, 10:35 PM - Krishna Renuse: Thoda sa chuda hai 🙃
+8/23/24, 10:36 PM - Neeraj Gupta: Sahi banaya bhai
+8/23/24, 10:36 PM - Neeraj Gupta: Badiya ekdam
+8/23/24, 10:37 PM - Neeraj Gupta: Bas photo wapas bhej zara HD mein yeh blur hua hai
+8/23/24, 10:38 PM - Krishna Renuse: <Media omitted>
+8/30/24, 8:56 PM - Krishna Renuse: Bhai DBMS 4th likha ho toh send kariyo
+8/30/24, 9:02 PM - Neeraj Gupta: Bhai baki hai likhna
+8/30/24, 9:40 PM - Krishna Renuse: <Media omitted>
+8/30/24, 9:40 PM - Krishna Renuse: <Media omitted>
+8/30/24, 9:40 PM - Krishna Renuse: <Media omitted>
+8/30/24, 9:40 PM - Krishna Renuse: <Media omitted>
+8/30/24, 9:40 PM - Krishna Renuse: <Media omitted>
+8/30/24, 9:40 PM - Krishna Renuse: <Media omitted>
+8/30/24, 9:40 PM - Krishna Renuse: <Media omitted>
+8/30/24, 9:40 PM - Krishna Renuse: <Media omitted>
+8/30/24, 9:40 PM - Krishna Renuse: <Media omitted>
+8/30/24, 9:40 PM - Krishna Renuse: <Media omitted>
+8/30/24, 9:40 PM - Krishna Renuse: <Media omitted>
+8/30/24, 9:40 PM - Krishna Renuse: <Media omitted>
+8/30/24, 9:40 PM - Krishna Renuse: 4th
+8/30/24, 9:40 PM - Krishna Renuse: This message was deleted
+8/30/24, 9:40 PM - Krishna Renuse: This message was deleted
+8/30/24, 9:40 PM - Krishna Renuse: This message was deleted
+8/30/24, 9:40 PM - Krishna Renuse: This message was deleted
+8/30/24, 9:40 PM - Krishna Renuse: This message was deleted
+8/30/24, 9:40 PM - Krishna Renuse: This message was deleted
+8/30/24, 9:40 PM - Krishna Renuse: This message was deleted
+8/30/24, 9:40 PM - Krishna Renuse: This message was deleted
+8/30/24, 9:40 PM - Krishna Renuse: This message was deleted
+8/30/24, 9:40 PM - Krishna Renuse: This message was deleted
+8/30/24, 9:40 PM - Krishna Renuse: This message was deleted
+8/30/24, 9:40 PM - Krishna Renuse: This message was deleted
+8/30/24, 9:40 PM - Krishna Renuse: This message was deleted
+8/30/24, 9:40 PM - Krishna Renuse: This message was deleted
+8/30/24, 9:40 PM - Krishna Renuse: This message was deleted
+8/30/24, 9:40 PM - Krishna Renuse: This message was deleted
+9/4/24, 11:57 AM - Krishna Renuse: #include<stdio.h>
+#include<ctype.h>
+#include<string.h>
+char stack[25];
+int top=-1;
+void intopost(char infix[25]);
+int main()
+{
+	char infix[25];
+	printf("Enter the infix expression");
+	scanf("%s",infix);
+	intopost(infix);
+}
+void push(char c)
+{
+	top++;
+	stack[top]=c;
+
+}
+char pop()
+{
+	char t;
+	t=stack[top];
+	top--;
+	return t;
+}
+int ISP(char c)
+{
+	if(c=='+'||c=='-')
+		return(1);
+	if(c=='*'||c=='/')
+		return(2);
+	if(c=='^')
+		return(3);
+	if(c=='(')
+		return(0);
+	else
+		return(-1);
+}
+int ICP(char c)
+{
+	if(c=='+'||c=='-')
+		return(1);
+	if(c=='*'||c=='/')
+		return(2);
+	if(c=='^')
+		return(4);
+	if(c=='(')
+		return(5);
+	else
+		return(-1);
+}
+void intopost(char infix[25])
+{
+	char postexp[25];
+	int k=0,i=0;
+	char tkn;
+	tkn=infix[i];
+	while(tkn!='\0')
+	{
+		if(isalpha(tkn)!=0)
+		{
+			postexp[k]=infix[i];
+			k++;
+		}
+		else
+		{
+			if(tkn=='(')
+			{
+					push('(');
+			}
+			else
+			{
+				if(tkn==')')
+				{
+					while((tkn=pop()) !='(')
+					{
+						postexp[k]=tkn;
+						k++;
+					};
+				}
+				else
+				{
+					while(top!=-1 && ISP(stack[top])>=ICP(tkn))
+					{
+						postexp[k]=pop();
+						k++;
+					}
+					push(tkn);
+				}
+			}
+		}
+		i++;
+		tkn=infix[i];
+	}
+	while(top!=-1)
+	{
+		postexp[k]=pop();
+		k++;
+	}
+	postexp[k]='\0';
+	printf("\n Postfix exp=%s\n",postexp);
+}
+9/5/24, 11:44 AM - Krishna Renuse: <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class ="container">
+        <?php
+        echo "hello";
+        echo "<br>";
+        echo "The value of 1==4 is : ";
+        echo var_dump(1==4);
+        echo "<br>";
+        echo "The value of 1!=4 is : ";
+        echo var_dump(1!=4);
+        echo "<br>";
+        echo "The value of 1>=4 is : ";
+        echo var_dump(1>=4);
+        echo "<br>";
+        echo "The value of 1<=4 is : ";
+        echo var_dump(1<=4);
+        echo "<br>";
+        echo "Increment : ";
+        $a=10;
+        $a++;
+        echo $a;
+        echo "<br>";
+        echo "Decrement : ";
+        $a--;
+        echo $a;
+        ?>
+    </div>
+</body>
+</html>
+9/8/24, 9:22 PM - Neeraj Gupta: Bhai pbl mein iske alawa kuch karne ko bola hai kya?
+9/8/24, 9:22 PM - Neeraj Gupta: Ya sirf yeh wala code hi karna hai
+9/8/24, 9:34 PM - Krishna Renuse: This message was deleted
+9/8/24, 9:34 PM - Krishna Renuse: Nope
+9/18/24, 5:17 PM - Krishna Renuse: Bhai tutorial 9 ke questions bhejde
+9/18/24, 5:24 PM - Neeraj Gupta: Bhejta rukh
+9/18/24, 5:30 PM - Neeraj Gupta: <Media omitted>
+9/18/24, 7:33 PM - Krishna Renuse: Pbl faq ke last 2 answer bhej de na
+9/18/24, 7:33 PM - Neeraj Gupta: Kiya nhi abhi tak
+9/19/24, 9:35 PM - Neeraj Gupta: Tutorial 9 hua hoga toh bhej na
+9/19/24, 9:51 PM - Krishna Renuse: Ek hi sum hua 🥲
+9/19/24, 9:51 PM - Krishna Renuse: Baaki ka kuch aa hi nahi raha
+9/19/24, 10:00 PM - Neeraj Gupta: Acha koi na
+9/19/24, 10:00 PM - Krishna Renuse: <Media omitted>
+9/19/24, 10:00 PM - Krishna Renuse: <Media omitted>
+9/19/24, 10:00 PM - Krishna Renuse: DBMS write up hua rahega toh bhej de na
+9/19/24, 10:01 PM - Neeraj Gupta: Sochra hu karu hi nhi mann toh nhi karra <This message was edited>
+9/19/24, 10:03 PM - Krishna Renuse: Vahi
+9/19/24, 10:04 PM - Krishna Renuse: Mostly sab bol rahe hai ki 4th aur 5th ka hi hai evaluation sirf
+9/19/24, 10:04 PM - Neeraj Gupta: Haan
+9/20/24, 12:07 AM - Krishna Renuse: <Media omitted>
+9/20/24, 12:07 AM - Krishna Renuse: <Media omitted>
+9/20/24, 12:07 AM - Krishna Renuse: <Media omitted>
+9/20/24, 12:07 AM - Krishna Renuse: <Media omitted>
+9/20/24, 12:07 AM - Krishna Renuse: <Media omitted>
+9/20/24, 12:07 AM - Krishna Renuse: Ek baar check karke bata
+9/20/24, 9:07 AM - Neeraj Gupta: Bhai meko nhi aata yeh 😅
+9/25/24, 9:37 AM - Neeraj Gupta: Here's the story in a more conversational Hindi using English script:
+
+Title: "Gayab File"
+
+Characters:
+
+1. Neeraj - Team leader jo kaafi dedicated hai.
+
+
+2. Pratiyush - Tech-savvy assistant, har cheez ko organized rakhne wala.
+
+
+3. Adit - Woh funny guy jo mazaak mazaak mein problems create kar deta hai.
+
+
+4. Krishna - Shaant aur hamesha solution nikaalne wala.
+
+
+5. Levinesh - Perfectionist jo rules strictly follow karta hai.
+
+
+6. Abhishek - Naya intern, thoda clueless lekin kaafi eager.
+
+
+
+Scene 1: Office Ka Hangaama
+
+Scene office ke mess se shuru hota hai. Sab darwaze ke aas-paas tension mein ghoom rahe hain, papers bikhre hain.
+
+Neeraj: (gusse mein) “File gayab kaise ho gayi yaar? Kal yahin rakhi thi!”
+
+Pratiyush: (papers ko idhar-udhar dekhte hue) “Neeraj, tension mat lo. Step by step dekhenge. Adit, kal last mein tu hi tha, kuch yaad hai?”
+
+Adit: (halki smile ke saath) “Kal raat ko mujhe laga maine bhoot dekha... shayad woh hi le gaya file ko!”
+
+Krishna: (annoyed) “Adit, serious ho jaa yaar. Presentation mein bas ek ghanta bacha hai!”
+
+Scene 2: Blame Game
+
+Sab file dhoondhne lagte hain. Pratiyush table ke neeche dekhta hai, Levinesh almari mein phase jaata hai, aur Adit jokes maarne lagta hai jo team ko irritate karta hai.
+
+Levinesh: (chidh kar) “Adit, yeh jokes ka time nahi hai! Yeh presentation hum sabki mehnat hai!”
+
+Abhishek: (ghabraya hua) “Main bas help kar raha tha... desk organize kiya tha kal raat ko.”
+
+Sab Abhishek ki taraf palat kar dekhte hain.
+
+Neeraj: (suspiciously) “Abhishek, organize ka matlab kya hai? File ko kidhar rakh diya?”
+
+Abhishek: (guilt mein) “Maine sab papers ko ek folder mein daal diya aur galti se shredder box mein daal diya...”
+
+Sab shocked reh jaate hain.
+
+Scene 3: Problem Ka Solution
+
+Team fatafat shredder box ki taraf bhaagti hai. File ko crumpled condition mein lekin safe mil jaati hai. Neeraj file nikaalta hai aur sab sigh of relief karte hain.
+
+Neeraj: “Abhishek, dhyan se cheezein rakhna next time. Par safai ke liye accha kaam kiya.”
+
+Pratiyush: (muskurate hue) “Aur Adit, thoda focus, ghost stories baad mein sunenge.”
+
+Adit: (hans kar) “Pakka, ab se off time pe hi bhoot ki baatein.”
+
+Krishna: “Okay team, time hai abhi. Presentation ready karte hain.”
+
+Levinesh: “Galtiyan hoti hain, lekin teamwork se sab kuch sambhal sakte hain.”
+
+Sab presentation ki tayari mein jud jaate hain aur teamwork ka best example set karte hain.
+
+Message: Galtiyan sabse hoti hain, par milkar kaam karne se aur dhyaan rakhne se har problem ka solution mil jaata hai
+9/25/24, 7:23 PM - Krishna Renuse: Ds ka 4th code send kar na
+9/25/24, 7:25 PM - Neeraj Gupta: <Media omitted>
+9/25/24, 7:27 PM - Krishna Renuse: Thnx
+9/25/24, 7:32 PM - Krishna Renuse: Stack vaala chahiye tha
+9/25/24, 7:32 PM - Krishna Renuse: Infix to postfix vaala
+9/25/24, 7:33 PM - Neeraj Gupta: Acha voh 3rd hai bhejta hu rukh
+9/25/24, 7:36 PM - Neeraj Gupta: #include <stdio.h>
+#include <string.h>
+#include <ctype.h>
+
+#define MAX 30
+
+int top = -1;
+int top1 = -1;
+char stack[MAX];
+char stack1[MAX][MAX]; 
+
+int isFull();
+int isEmpty();
+void push(char item);
+char pop();
+void push1(const char* item1);
+const char* pop1();
+int icp(char ch);
+int isp(char ch);
+void reverse(char str[]);
+void infixToPostfix(const char* inexp, char* postexp);
+void postfixToPrefix(const char* postexp, char* prefix);
+void prefixToInfix(const char* prefix, char* infix);
+
+int isFull() {
+    return (top == MAX - 1);
+}
+
+int isEmpty() {
+    return (top == -1);
+}
+
+void push(char item) {
+    if (!isFull()) {
+        stack[++top] = item;
+    } else {
+        printf("Stack is full!\n");
+    }
+}
+
+char pop() {
+    if (!isEmpty()) {
+        return stack[top--];
+    } else {
+        printf("Stack is empty!\n");
+        return '\0';
+    }
+}
+
+void push1(const char* item1) {
+    if (top1 < MAX - 1) {
+        strcpy(stack1[++top1], item1); 
+    } else {
+        printf("Stack1 is full!\n");
+    }
+}
+
+const char* pop1() {
+    if (top1 >= 0) {
+        return stack1[top1--];
+    } else {
+        printf("Stack1 is empty!\n");
+        return NULL;
+    }
+}
+
+int icp(char ch) {
+    if (ch == '+' || ch == '-') return 1;
+    if (ch == '*' || ch == '/') return 2;
+    if (ch == '^') return 4;
+    if (ch == '(') return 5;
+    return 0;
+}
+
+int isp(char ch) {
+    if (ch == '+' || ch == '-') return 1;
+    if (ch == '*' || ch == '/') return 2;
+    if (ch == '^') return 3;
+    return 0;
+}
+
+void reverse(char str[]) {
+    int len = strlen(str);
+    for (int i = 0; i < len / 2; i++) {
+        char temp = str[i];
+        str[i] = str[len - i - 1];
+        str[len - i - 1] = temp;
+    }
+}
+
+void infixToPostfix(const char* inexp, char* postexp) {
+    int k = 0;
+    for (int i = 0; inexp[i] != '\0'; i++) {
+        if (isalpha(inexp[i])) {
+            postexp[k++] = inexp[i];
+        } else if (inexp[i] == '(') {
+            push(inexp[i]);
+        } else if (inexp[i] == ')') {
+            while (!isEmpty() && stack[top] != '(') {
+                postexp[k++] = pop();
+            }
+            pop(); // Remove '('
+        } else {
+            while (!isEmpty() && isp(stack[top]) >= icp(inexp[i])) {
+                postexp[k++] = pop();
+            }
+            push(inexp[i]);
+        }
+    }
+    while (!isEmpty()) {
+        postexp[k++] = pop();
+    }
+    postexp[k] = '\0';
+}
+
+void postfixToPrefix(const char* postexp, char* prefix) {
+    int l = strlen(postexp);
+    for (int i = 0; i < l; i++) {
+        char x = postexp[i];
+        if (isalpha(x)) {
+            char str[2] = {x, '\0'};
+            push1(str);
+        } else {
+            const char* op2 = pop1();
+            const char* op1 = pop1();
+            char temp[MAX];
+            snprintf(temp, sizeof(temp), "%c%s%s", x, op1, op2);
+            push1(temp);
+        }
+    }
+    strcpy(prefix, pop1());
+}
+
+void prefixToInfix(const char* prefix, char* infix) {
+    int l = strlen(prefix);
+    for (int i = l - 1; i >= 0; i--) {
+        char x = prefix[i];
+        if (isalpha(x)) {
+            char str[2] = {x, '\0'};
+            push1(str);
+        } else {
+            const char* op1 = pop1();
+            const char* op2 = pop1();
+            char temp[MAX];
+            snprintf(temp, sizeof(temp), "(%s%c%s)", op1, x, op2);
+            push1(temp);
+        }
+    }
+    strcpy(infix, pop1());
+}
+
+int main() {
+    int choice;
+    char infix[MAX], postfix[MAX], prefix[MAX];
+
+    do {
+        printf("\nMenu:\n");
+        printf("1. Infix to Postfix\n");
+        printf("2. Postfix to Prefix\n");
+        printf("3. Prefix to Infix\n");
+        printf("4. Exit\n");
+        printf("Enter your choice: ");
+        scanf("%d", &choice);
+        getchar(); 
+
+        switch (choice) {
+            case 1:
+                printf("Enter Infix expression: ");
+                scanf("%s", infix);
+                infixToPostfix(infix, postfix);
+                printf("Postfix expression: %s\n", postfix);
+                break;
+
+            case 2:
+                printf("Enter Postfix expression: ");
+                scanf("%s", postfix);
+                postfixToPrefix(postfix, prefix);
+                printf("Prefix expression: %s\n", prefix);
+                break;
+
+            case 3:
+                printf("Enter Prefix expression: ");
+                scanf("%s", prefix);
+                prefixToInfix(prefix, infix);
+                printf("Infix expression: %s\n", infix);
+                break;
+
+            case 4:
+                printf("Exiting...\n");
+                break;
+
+            default:
+                printf("Invalid choice!\n");
+        }
+
+        if (choice != 4) {
+            printf("Do you want to continue? (y/n): ");
+            char cont;
+            scanf(" %c", &cont);
+            if (cont == 'n' || cont == 'N') {
+                choice = 4;
+            }
+        }
+    } while (choice != 4);
+
+    return 0;
+}
+9/25/24, 7:49 PM - Krishna Renuse: Isme 2 push aur 2 pop functions kyu hai
+9/25/24, 7:50 PM - Krishna Renuse: Aur  2 stack kyu declare Kiya hai ?
+9/25/24, 7:53 PM - Neeraj Gupta: Postfix to infix ke liye voh string data leta hai isliye
+9/26/24, 10:21 PM - Krishna Renuse: Bhai tune kiya kya submit
+9/26/24, 10:21 PM - Krishna Renuse: DBMS 1st ?
+9/26/24, 10:21 PM - Neeraj Gupta: Yes kabka August mein hi kar diya tha
+9/26/24, 10:22 PM - Krishna Renuse: Class room pe ?
+9/26/24, 10:22 PM - Neeraj Gupta: Haan
+9/26/24, 10:22 PM - Neeraj Gupta: 23 August ko kiya tha usne post
+9/26/24, 10:22 PM - Krishna Renuse: Ok
+9/26/24, 10:22 PM - Neeraj Gupta: Lekin without deadline
+9/26/24, 10:22 PM - Krishna Renuse: Bhul gaya bhai 🙃
+9/26/24, 10:22 PM - Neeraj Gupta: Aaj achanak zatka de diya 😂
+9/26/24, 10:22 PM - Krishna Renuse: Vahi
+9/26/24, 10:23 PM - Neeraj Gupta: Haa na
+9/26/24, 10:23 PM - Krishna Renuse: Kal sirf 6th assignment tak hi check karne vaali hai na mam ?
+9/26/24, 10:23 PM - Neeraj Gupta: Haa
+9/28/24, 12:13 PM - Krishna Renuse: mujhe linked list ka code bhej na
+9/28/24, 12:15 PM - Neeraj Gupta: <Media omitted>
+9/28/24, 12:15 PM - Krishna Renuse: Thnx ❤️
+9/28/24, 1:24 PM - Krishna Renuse: bhai vo iss code mein
+9/28/24, 1:25 PM - Krishna Renuse: president aur secretary bhi tha na kuch?
+9/28/24, 1:26 PM - Neeraj Gupta: Haan 1st member tu jo bhi dalega voh president hoga and last wala secretary
+9/28/24, 1:26 PM - Krishna Renuse: ok
+9/28/24, 1:27 PM - Krishna Renuse: vo directly assign hoga kya ?
+9/28/24, 1:27 PM - Neeraj Gupta: Haan
+9/28/24, 1:27 PM - Krishna Renuse: aur kuch changes karne padenge
+9/28/24, 1:27 PM - Neeraj Gupta: Nhi
+9/28/24, 1:27 PM - Krishna Renuse: ?
+9/28/24, 1:28 PM - Neeraj Gupta: Abhi bas ismein insert delete merge sorting aur reversing add karna hai
+9/28/24, 1:28 PM - Krishna Renuse: #include<stdio.h>
+#include<stdlib.h>
+
+struct club {
+    int prn;
+    char name[30];
+    struct club *next;
+};
+
+void create(struct club *h) {
+    struct club *temp = h;
+    struct club *curr;
+    int choice;
+
+    printf("Enter President PRN: ");
+    scanf("%d", &h->prn);
+    printf("Enter President Name: ");
+    scanf("%s", h->name);
+    
+    do {
+        curr = (struct club *)malloc(sizeof(struct club));
+        printf("Enter Student PRN: ");
+        scanf("%d", &curr->prn);
+        printf("Enter Student Name: ");
+        scanf("%s", curr->name);
+        curr->next = NULL;
+        temp->next = curr;
+        temp = curr;
+        printf("\nTo add another student (1-yes and 0-no): ");
+        scanf("%d", &choice);
+    } while(choice == 1);
+    
+    curr = (struct club *)malloc(sizeof(struct club));
+    printf("Enter Secretary PRN: ");
+    scanf("%d", &curr->prn);
+    printf("Enter Secretary Name: ");
+    scanf("%s", curr->name);
+    curr->next = NULL;
+    temp->next = curr;
+}
+
+void display(struct club *h) {
+    if(h == NULL) {
+        printf("List is empty\n");
+        return;
+    }
+
+    struct club *curr = h;
+    printf("List of Members is:\n");
+    printf("President: %s \t PRN: %d\n", h->name, h->prn);
+    curr = curr->next;
+
+    while(curr->next != NULL) {
+        printf("Member: %s \t PRN: %d\n", curr->name, curr->prn);
+        curr = curr->next;
+    }
+
+    printf("Secretary: %s \t PRN: %d\n", curr->name, curr->prn);
+}
+
+int main() {
+    struct club *head;
+    head = (struct club *)malloc(sizeof(struct club));
+    head->next = NULL;
+    
+    int choice;
+    while(1) {
+        printf("\nMenu:\n");
+        printf("1) Create\n");
+        printf("2) Display the linked list\n");
+        printf("9) Exit\n");
+        printf("Enter your choice: ");
+        scanf("%d", &choice);
+
+        switch(choice) {
+            case 1:
+                create(head);
+                break;
+            case 2:
+                display(head);
+                break;
+            case 9:
+                exit(0);
+                break;
+            default:
+                printf("Invalid Input!\n");
+                break;
+        }
+    }
+    
+    return 0;
+}
+9/28/24, 1:28 PM - Krishna Renuse: ye code dekh thoda alag hai
+9/28/24, 1:29 PM - Krishna Renuse: D panel se mila mujhe
+9/28/24, 1:29 PM - Neeraj Gupta: Haan yeh sahi lagra
+9/28/24, 1:30 PM - Neeraj Gupta: Mere wale mein voh president secretary show nhi karra
+9/28/24, 1:30 PM - Krishna Renuse: haan vahi
+9/28/24, 1:32 PM - Krishna Renuse: ds ka lab hai na?
+9/28/24, 1:33 PM - Neeraj Gupta: Pata nhi mam kuch boli nhi
+9/28/24, 1:33 PM - Krishna Renuse: ok
+9/28/24, 1:33 PM - Neeraj Gupta: Hoga toh link degi voh
+9/28/24, 1:33 PM - Neeraj Gupta: Na ho toh acha hai
+9/28/24, 1:35 PM - Krishna Renuse: riyal
+9/28/24, 6:42 PM - Krishna Renuse: Tere paas Fourier series ke notes ho toh bhej na
+9/28/24, 7:24 PM - Neeraj Gupta: Haan bhejta rukh
+9/28/24, 7:26 PM - Neeraj Gupta: <Media omitted>
+9/28/24, 7:26 PM - Neeraj Gupta: <Media omitted>
+9/28/24, 7:26 PM - Neeraj Gupta: <Media omitted>
+9/28/24, 7:26 PM - Neeraj Gupta: <Media omitted>
+9/28/24, 7:26 PM - Neeraj Gupta: <Media omitted>
+9/28/24, 7:26 PM - Neeraj Gupta: <Media omitted>
+9/28/24, 7:27 PM - Neeraj Gupta: <Media omitted>
+9/28/24, 7:27 PM - Neeraj Gupta: <Media omitted>
+9/28/24, 7:27 PM - Neeraj Gupta: <Media omitted>
+9/28/24, 7:27 PM - Neeraj Gupta: <Media omitted>
+9/28/24, 7:27 PM - Neeraj Gupta: <Media omitted>
+9/28/24, 7:31 PM - Krishna Renuse: Thnx ❤️
+9/28/24, 7:54 PM - Krishna Renuse: Itna hi hai na ?
+9/28/24, 7:55 PM - Neeraj Gupta: Mere 1 2 class miss hue thee toh voh nhi hai
+9/28/24, 7:55 PM - Krishna Renuse: Ok
+9/29/24, 8:11 PM - Krishna Renuse: Esd kiya kya
+9/29/24, 8:11 PM - Krishna Renuse: Uske wows ke answer hoge toh send kar na
+9/29/24, 8:12 PM - Neeraj Gupta: Gpt ka link bhejta usmein wows ke sabhi answers nikale hai meine
+9/29/24, 8:13 PM - Neeraj Gupta: https://chatgpt.com/share/66f945fd-5e08-8003-8735-17a94e1948cd
+9/29/24, 8:13 PM - Krishna Renuse: Nice
+9/30/24, 10:12 PM - Krishna Renuse: Bhai tune hacker rank kaa kiya kya
+9/30/24, 10:12 PM - Krishna Renuse: OOC
+9/30/24, 10:12 PM - Krishna Renuse: Evaluation hai uska
+9/30/24, 10:28 PM - Neeraj Gupta: Haan 15 question toh kiye hai solve baki karna hai
+9/30/24, 10:28 PM - Neeraj Gupta: Apna Thursday ko hai
+9/30/24, 11:13 PM - Krishna Renuse: Kitne questions karne hai?
+10/1/24, 12:28 AM - Neeraj Gupta: Total 44 hai
+10/1/24, 12:07 AM - Krishna Renuse: Vo tu jo pbl send karne vaala hai vo send kar na Xerox ke liye
+10/1/24, 12:29 AM - Neeraj Gupta: Haan grp pe behjta
+10/9/24, 7:45 PM - Krishna Renuse: Bhai tere paas vo pbl vaali print liya hai na
+10/9/24, 7:45 PM - Krishna Renuse: Ya mein lelu
+10/9/24, 7:48 PM - Neeraj Gupta: Hain mere pass teri lata hu kal
+10/9/24, 7:57 PM - Krishna Renuse: Okk
+10/9/24, 9:25 PM - Krishna Renuse: Bhai ds ke lab mein last kya hua tha kuch idea?
+10/9/24, 10:39 PM - Neeraj Gupta: List wala hi hua tha
+10/10/24, 10:10 PM - Krishna Renuse: <Media omitted>
+10/10/24, 10:10 PM - Krishna Renuse: Aisa banana hai na ?
+10/10/24, 10:29 PM - Neeraj Gupta: Haan
+10/11/24, 5:42 PM - Krishna Renuse: 
+10/11/24, 8:06 PM - Krishna Renuse: Bhai bhejdena pdf
+10/11/24, 8:09 PM - Neeraj Gupta: Haan mein bahar aaya hu ghar jaate hi bhejta
+10/11/24, 9:39 PM - Krishna Renuse: Pohocha kya Ghar pe ?
+10/11/24, 9:40 PM - Neeraj Gupta: Haan bhejta rukh
+10/11/24, 9:41 PM - Neeraj Gupta: Bhai tune naam nhi likha hai
+10/11/24, 9:42 PM - Krishna Renuse: Haan
+10/11/24, 9:42 PM - Neeraj Gupta: Meine likhu kya
+10/11/24, 9:42 PM - Krishna Renuse: Likh de
+10/11/24, 9:42 PM - Neeraj Gupta: Thike
+10/11/24, 9:46 PM - Neeraj Gupta: <Media omitted>
+10/15/24, 5:58 PM - Krishna Renuse: Ds upload karne waala hai ?
+10/15/24, 5:59 PM - Neeraj Gupta: Haan
+10/15/24, 6:00 PM - Krishna Renuse: Khud sign Kiya kya ?
+10/15/24, 6:01 PM - Neeraj Gupta: Haan vaise hi karunga
+10/16/24, 1:28 PM - Krishna Renuse: <Media omitted>
+10/16/24, 3:33 PM - Krishna Renuse: #include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+struct Node {
+    char keyword[100];
+    char meaning[250];
+    struct Node* left;
+    struct Node* right;
+};
+
+// Function to create the binary search tree
+struct Node* create() {
+    struct Node *root = (struct Node*)malloc(sizeof(struct Node));
+    
+    printf("Enter Word for root: ");
+    scanf("%99s", root->keyword);
+    printf("Enter The meaning for root: ");
+    scanf("%249s", root->meaning);
+    root->left = NULL;
+    root->right = NULL;
+
+    int ch;
+    do {
+        struct Node *temp = root;
+        struct Node *curr = (struct Node*)malloc(sizeof(struct Node));
+        if (!curr) {
+            return NULL;
+        }
+
+        printf("Enter Word: ");
+        scanf("%99s", curr->keyword);
+        printf("Enter The meaning for word: ");
+        scanf("%249s", curr->meaning);
+        curr->left = NULL;
+        curr->right = NULL;
+
+        int flag = 0;
+        while (flag == 0) {
+            if (strcmp(curr->keyword, temp->keyword) < 0) {
+                if (temp->left == NULL) {
+                    temp->left = curr;
+                    flag = 1;
+                } else {
+                    temp = temp->left;
+                }
+            } else {
+                if (temp->right == NULL) {
+                    temp->right = curr;
+                    flag = 1;
+                } else {
+                    temp = temp->right;
+                }
+            }
+        }
+        printf("Do you want to add more nodes (1/0)? ");
+        scanf("%d", &ch);
+    } while (ch == 1);
+
+    return root;
+}
+
+// In-order traversal function
+void inorder(struct Node* root) {
+    if (root != NULL) {
+        inorder(root->left);
+        printf("Keyword: %s and Meaning: %s\n", root->keyword, root->meaning);
+        inorder(root->right);
+    }
+}
+
+// Main function
+int main() {
+    struct Node *root = NULL;
+    int c;
+    int k;
+    
+    do {
+        printf("Press 1 to create a dictionary: \nPress 2 to display Dictionary \n");
+        scanf("%d", &c);
+
+        switch (c) {
+            case 1:
+                root = create();  // Assign the created tree to root
+                break;
+            case 2:
+                if (root == NULL) {  // Corrected check for empty tree
+                    printf("Tree Is Empty\n");
+                } else {
+                    inorder(root);
+                }
+                break;
+            default:
+                printf("Invalid Choice\n");
+                break;
+        }
+        
+        printf("Do you want to continue (1/0)? ");
+        scanf("%d", &k);
+    } while (k == 1);
+
+    return 0;
+}
+10/16/24, 9:35 PM - Krishna Renuse: Bhai jara ye code run toh kariyo jara
+10/16/24, 9:35 PM - Krishna Renuse: Kuch toh bohot Ganda error araha hai mere laptop pe
+10/16/24, 9:40 PM - Neeraj Gupta: Dekta rukh
+10/16/24, 9:42 PM - Neeraj Gupta: Haan bhai same kafi bhayanak se error aa rahe hai 😂
+10/16/24, 9:43 PM - Krishna Renuse: Bhai Ubuntu ke compiler pe achhe se chal raha tha
+10/16/24, 9:44 PM - Neeraj Gupta: Vahi na
+10/16/24, 9:44 PM - Neeraj Gupta: Isliye toh aaj shridevi ne specially bola hai ki exam mein only gcc compiler kyuki usmein error aate hai
+10/16/24, 9:45 PM - Neeraj Gupta: Baki vs code wagare mein itne nhi aate
+10/16/24, 9:46 PM - Krishna Renuse: Hmm
+10/16/24, 9:47 PM - Krishna Renuse: Gcc pe error nahi diya toh online compiler deta hai aur online error nahi diya toh gcc deta hai 🙃
+10/16/24, 9:47 PM - Neeraj Gupta: Haan na
+10/17/24, 12:00 AM - Krishna Renuse: Bhai ds 6th code bhejde <This message was edited>
+10/17/24, 12:13 AM - Neeraj Gupta: <Media omitted>
+10/17/24, 7:05 AM - Neeraj Gupta: <Media omitted>
+10/17/24, 7:05 AM - Neeraj Gupta: Bhai mera yeh print nikal lenga kya
+10/17/24, 8:04 AM - Krishna Renuse: 👍🏻
+10/17/24, 8:04 AM - Krishna Renuse: Par 9.30 tak ajaunga mein
+10/17/24, 8:05 AM - Neeraj Gupta: Haan chalega meko bhi late hone wala hai <This message was edited>
+10/17/24, 8:05 AM - Neeraj Gupta: Mam achi hai kuch nhi bolti
+10/17/24, 8:06 AM - Krishna Renuse: Vahi 😂
+10/20/24, 6:55 PM - Neeraj Gupta: <Media omitted>
+10/20/24, 6:57 PM - Neeraj Gupta: Bhai dekh yeh code mein sirf register, login, station based booking aur on demand booking hi hai 
+Payment, Track Ride, Student Card, WhatsApp booking aur ChatBot nhi hai
+10/20/24, 6:58 PM - Neeraj Gupta: Toh tu uss hisab se gpt pe prompt dena aur jo nhi hai uska bhi add karle na report ppt mein
+10/20/24, 6:59 PM - Krishna Renuse: Ok boss
+10/20/24, 9:59 PM - Krishna Renuse: <Media omitted>
+10/20/24, 9:59 PM - Krishna Renuse: check kar
+10/20/24, 10:03 PM - Neeraj Gupta: Sahi hai bhai
+10/21/24, 7:49 PM - Krishna Renuse: Bhai ek hi chota sa error hai
+10/21/24, 7:49 PM - Krishna Renuse: Jo solve nahi ho raha hai
+10/21/24, 7:49 PM - Krishna Renuse: <Media omitted>
+10/21/24, 8:22 PM - Neeraj Gupta: Kya error aa raha hai
+10/21/24, 8:22 PM - Krishna Renuse: Ghar jaake bhejta
+10/21/24, 8:23 PM - Krishna Renuse: Baaki website achha hai na ?
+10/21/24, 8:23 PM - Neeraj Gupta: Haan <This message was edited>
+10/21/24, 8:47 PM - Krishna Renuse: Fatal error: Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in C:\xampp\htdocs\IPL-DBMS-main\IPL-DBMS-main\stats.php:151 Stack trace: #0 C:\xampp\htdocs\IPL-DBMS-main\IPL-DBMS-main\stats.php(151): mysqli_connect('localhost:3307', 'root', Object(SensitiveParameterValue), 'ipl') #1 {main} thrown in C:\xampp\htdocs\IPL-DBMS-main\IPL-DBMS-main\stats.php on line 151
+10/21/24, 8:47 PM - Krishna Renuse: Fatal error: Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in C:\xampp\htdocs\IPL-DBMS-main\IPL-DBMS-main\pointable.php:161 Stack trace: #0 C:\xampp\htdocs\IPL-DBMS-main\IPL-DBMS-main\pointable.php(161): mysqli_connect('localhost:3307', 'root', Object(SensitiveParameterValue), 'ipl') #1 {main} thrown in C:\xampp\htdocs\IPL-DBMS-main\IPL-DBMS-main\pointable.php on line 161
+10/21/24, 8:47 PM - Krishna Renuse: ye do hi error hai
+10/21/24, 8:47 PM - Krishna Renuse: ye hone ke baad hogaya fir
+10/21/24, 8:48 PM - Neeraj Gupta: Haa yeh error pata hai meko mere laptop pe chal jayega
+10/21/24, 8:48 PM - Krishna Renuse: file bhejiu tujhe ?
+10/21/24, 8:48 PM - Neeraj Gupta: Haan bhej de
+10/21/24, 8:48 PM - Neeraj Gupta: Pura folder share karde
+10/21/24, 8:48 PM - Krishna Renuse: okk babe
+10/21/24, 8:49 PM - Neeraj Gupta: WhatsApp pe toh hoga nhi ek kaam kar mail kar de
+10/21/24, 8:49 PM - Krishna Renuse: okki
+10/21/24, 8:49 PM - Neeraj Gupta: neeraj.gupta@mitwpu.edu.in
+10/21/24, 8:54 PM - Krishna Renuse: tera drive check kar
+10/21/24, 8:54 PM - Krishna Renuse: bheja hai uspe
+10/21/24, 9:20 PM - Neeraj Gupta: Haan mil gaya
+10/22/24, 5:02 PM - Neeraj Gupta: Bhai tu hacker rank ka nikale kya print
+10/22/24, 5:03 PM - Neeraj Gupta: Aur mera resume bhi
+10/22/24, 7:35 PM - Krishna Renuse: Okk
+10/22/24, 7:35 PM - Krishna Renuse: Bhej ke rakh
+10/22/24, 7:49 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 7:49 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 7:49 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 7:50 PM - Neeraj Gupta: Prakash ka bhi hai hacker rank
+10/22/24, 7:56 PM - Krishna Renuse: Ooc ke output ke screenshots send kar de
+10/22/24, 7:57 PM - Neeraj Gupta: Karta rukh
+10/22/24, 7:58 PM - Neeraj Gupta: Mera toh Pratiyush ke laptop mein hoga
+10/22/24, 7:58 PM - Krishna Renuse: Mini project ka re
+10/22/24, 7:59 PM - Neeraj Gupta: Acha meko laga Hacker rank
+10/22/24, 7:59 PM - Neeraj Gupta: Terminal ya fhir website
+10/22/24, 7:59 PM - Krishna Renuse: Website ka hai
+10/22/24, 8:00 PM - Krishna Renuse: Terminal ka bhejde
+10/22/24, 8:00 PM - Neeraj Gupta: Thodi der se bhejta
+10/22/24, 9:55 PM - Neeraj Gupta: You deleted this message
+10/22/24, 10:25 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 10:27 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 10:27 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 10:27 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 10:27 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 10:27 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 10:27 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 10:28 PM - Krishna Renuse: Bhai Mera laptop charger lab mein reh gaya
+10/22/24, 10:28 PM - Krishna Renuse: 🥲
+10/22/24, 10:28 PM - Neeraj Gupta: yeh apna final output total 6 hai
+10/22/24, 10:28 PM - Krishna Renuse: Tere bag mein hai kya check kar na
+10/22/24, 10:28 PM - Neeraj Gupta: Dekta rukh
+10/22/24, 10:29 PM - Neeraj Gupta: Nhi hai
+10/22/24, 10:32 PM - Krishna Renuse: 🥲
+10/23/24, 12:10 AM - Krishna Renuse: Hacker rank ka colour print kya ?
+10/23/24, 12:11 AM - Neeraj Gupta: Haan
+10/23/24, 9:38 AM - Neeraj Gupta: Bhai Prakash ka bhi nikala na
+10/23/24, 9:39 AM - Neeraj Gupta: Hacker rank
+10/23/24, 9:51 AM - Krishna Renuse: Haa
+10/23/24, 10:34 AM - Neeraj Gupta: Kidhar hai bhia 003 aa ja
+11/5/24, 10:14 PM - Krishna Renuse: Ds ka index mere paas hai extra vo kal le Lena mere se
+11/5/24, 10:14 PM - Neeraj Gupta: Mere pass tha
+11/5/24, 10:14 PM - Neeraj Gupta: Meine fill bhi kar diya
+11/5/24, 10:14 PM - Krishna Renuse: Thike
+11/5/24, 10:14 PM - Krishna Renuse: Ye DBMS ka submission kab hai
+11/5/24, 10:14 PM - Krishna Renuse: ?
+11/5/24, 10:15 PM - Neeraj Gupta: 7th ko
+11/5/24, 10:15 PM - Neeraj Gupta: Kal OOC aur PBL ka nipta denge aur parso DBMS
+11/5/24, 10:15 PM - Krishna Renuse: Okk sir
+11/5/24, 10:16 PM - Krishna Renuse: Puch ka machine le aana yaad se kal
+11/5/24, 10:17 PM - Neeraj Gupta: Haan rakta hu bag mein
+11/6/24, 7:15 PM - Krishna Renuse: Bhai vo DBMS last assignment ka output ho toh bhej na
+11/6/24, 7:23 PM - Neeraj Gupta: <Media omitted>
+11/6/24, 8:18 PM - Krishna Renuse: aur 6-9 saare code bhi bhejde dbms ke
+11/6/24, 8:21 PM - Neeraj Gupta: bhejta rukh
+11/6/24, 8:22 PM - Neeraj Gupta: <Media omitted>
+11/6/24, 8:22 PM - Neeraj Gupta: <Media omitted>
+11/6/24, 8:22 PM - Neeraj Gupta: <Media omitted>
+11/6/24, 8:22 PM - Neeraj Gupta: <Media omitted>
+11/7/24, 9:19 AM - Krishna Renuse: File le liya
+11/7/24, 9:19 AM - Neeraj Gupta: Shukriya bhai 🫂
+11/11/24, 11:45 AM - Krishna Renuse: 
+1/15/25, 11:21 PM - Krishna Renuse: Bhai daa
+1/15/25, 11:21 PM - Krishna Renuse: Ka code bhejde na
+1/16/25, 8:11 AM - Neeraj Gupta: Tere mail bhej uspe karta forward
+1/16/25, 8:37 AM - Krishna Renuse: krishna.renuse@mitwpu.edu.in
+1/16/25, 8:52 AM - Neeraj Gupta: Kiya dekh
+1/16/25, 9:20 AM - Krishna Renuse: ❤️
+2/18/25, 9:42 AM - Neeraj Gupta: Bhai meri aur Prakash ki lagana na attendance
+2/18/25, 9:42 AM - Krishna Renuse: Mein khud bistar mein hoon
+2/18/25, 9:42 AM - Neeraj Gupta: Acha 😂
+3/3/25, 9:39 AM - Krishna Renuse: Konsa class hai bhai aaj tera
+3/3/25, 9:40 AM - Neeraj Gupta: Aies chalu hai
+3/3/25, 9:40 AM - Krishna Renuse: Exam mein bhai
+3/3/25, 9:40 AM - Neeraj Gupta: Attendance leri
+3/3/25, 9:40 AM - Neeraj Gupta: aaja
+3/3/25, 9:40 AM - Neeraj Gupta: jaldi
+3/3/25, 9:40 AM - Krishna Renuse: Mein hoon
+3/3/25, 9:41 AM - Neeraj Gupta: Awaj aaya na mera
+3/3/25, 9:41 AM - Krishna Renuse: Abey exam mein block konsa hai 🙃
+3/3/25, 9:41 AM - Krishna Renuse: Yess
+3/3/25, 9:41 AM - Neeraj Gupta: Acha voh puchra tha kya 😂
+3/3/25, 9:41 AM - Krishna Renuse: Haan 😂
+3/3/25, 9:41 AM - Neeraj Gupta: Dekhta rukh
+3/3/25, 9:41 AM - Krishna Renuse: 796 hai na tu?
+3/3/25, 9:42 AM - Neeraj Gupta: Haa
+3/3/25, 9:42 AM - Krishna Renuse: Ab 204
+3/3/25, 9:42 AM - Neeraj Gupta: Apna aage piche hi hai
+3/3/25, 9:42 AM - Krishna Renuse: Bhai unit 2 kiya kya
+3/3/25, 9:42 AM - Krishna Renuse: ?
+3/3/25, 9:42 AM - Neeraj Gupta: Nhi na 1 hua hai bas ache se
+3/3/25, 9:42 AM - Krishna Renuse: Arey bc
+3/3/25, 9:42 AM - Neeraj Gupta: 2 thoda bahot hi aata
+3/3/25, 9:43 AM - Krishna Renuse: Oki
+3/3/25, 9:43 AM - Neeraj Gupta: Integration chodd ke 😂
+3/3/25, 9:44 AM - Krishna Renuse: ☠️
+3/4/25, 9:48 PM - Krishna Renuse: Bhai kal
+3/4/25, 9:48 PM - Krishna Renuse: Bata dena bhai
+3/4/25, 9:48 PM - Krishna Renuse: Kal ka legit kuch nahi padha hai
+3/4/25, 9:48 PM - Krishna Renuse: Abhi tak toh match hi dekhra tha 🙃
+3/4/25, 9:49 PM - Neeraj Gupta: Same bhai
+3/4/25, 9:49 PM - Krishna Renuse: Jeet gaye bc ek baar ka 😭
+3/4/25, 9:49 PM - Neeraj Gupta: Haa na
+3/4/25, 9:50 PM - Krishna Renuse: 🎊🎊🎊🎊 <This message was edited>
+3/4/25, 11:25 PM - Krishna Renuse: Bhai unit 2 skip karne ki soch raha hoon
+3/4/25, 11:25 PM - Krishna Renuse: Nahi ho raha kuch usme se
+3/4/25, 11:26 PM - Krishna Renuse: Toh thoda bohot dekh ke aana bhai
+3/4/25, 11:26 PM - Neeraj Gupta: Mujse toh 1 bhi nhi hora bhai 😭
+3/4/25, 11:26 PM - Krishna Renuse: ☠️
+3/4/25, 11:26 PM - Krishna Renuse: Bhai 1 hi kar mein bol raha hoon
+3/4/25, 11:27 PM - Krishna Renuse: 2 mein gaand fat jaayega
+3/4/25, 11:27 PM - Neeraj Gupta: Haa na vahi dekta
+3/5/25, 10:15 AM - Krishna Renuse: Bhai kitna hua ?
+3/5/25, 10:15 AM - Neeraj Gupta: Unit 1 hi kar raha hu
+3/5/25, 10:16 AM - Krishna Renuse: Bhai khatam hi nahi hora voh
+3/5/25, 10:16 AM - Neeraj Gupta: Haa na
+3/5/25, 10:16 AM - Krishna Renuse: Unit 2 nahi kar raha bhai mei
+3/5/25, 10:17 AM - Neeraj Gupta: Mein bhi bas upar upar se read karunga
+3/25/25, 8:25 PM - Krishna Renuse: tujhe colab ka bheja hai mail pe access
+3/25/25, 8:25 PM - Krishna Renuse: ek baar dekh le
+3/25/25, 8:25 PM - Krishna Renuse: kuch aur karna hoga toh
+3/25/25, 8:32 PM - Neeraj Gupta: Yes👍🏻
+3/25/25, 8:35 PM - Krishna Renuse: arey soham ne jo dataset diya hai
+3/25/25, 8:35 PM - Krishna Renuse: use food recommendations toh aarahe hai
+3/25/25, 8:35 PM - Krishna Renuse: lekin vaise naam humne kabhi sune hi nahi hai
+3/25/25, 9:21 PM - Neeraj Gupta: Dataset mein hoge vaise naam isliye
+3/25/25, 9:22 PM - Krishna Renuse: Hmm
+3/25/25, 9:23 PM - Neeraj Gupta: Rehene de jo hai dikha denge mam ko
+3/25/25, 9:23 PM - Krishna Renuse: Haan kal dikhana hai kya
+3/25/25, 9:23 PM - Neeraj Gupta: Agar boli toh
+3/25/25, 9:23 PM - Krishna Renuse: Thoda impress toh ho jaayegi 😂
+3/25/25, 9:23 PM - Neeraj Gupta: Haan 😂
+3/25/25, 9:24 PM - Krishna Renuse: Usko kya karenge lab ke baad dikha dege
+3/25/25, 9:24 PM - Krishna Renuse: Fir agar like kuch changes rahege aur usne abhi bol diya toh easy rahega apne liye
+3/25/25, 9:24 PM - Neeraj Gupta: Haan yeh sahi hai
+3/27/25, 9:17 PM - Krishna Renuse: Avl code ?
+3/27/25, 9:21 PM - Krishna Renuse: Hai toh bhejde
+3/27/25, 9:26 PM - Neeraj Gupta: Aadha hi hai create and display
+3/27/25, 9:26 PM - Neeraj Gupta: Karunga abhi complete
+3/27/25, 9:27 PM - Krishna Renuse: Ok
+3/27/25, 9:42 PM - Krishna Renuse: DEC ke marks aaye kya ?
+3/27/25, 9:42 PM - Krishna Renuse: Apne
+3/27/25, 9:42 PM - Neeraj Gupta: Haa
+3/27/25, 9:42 PM - Krishna Renuse: Mere pata hai kya ?
+3/27/25, 9:43 PM - Neeraj Gupta: Tere shayad 25 ya 26 hai
+3/27/25, 9:43 PM - Krishna Renuse: Ok
+4/5/25, 8:24 PM - Krishna Renuse: Darling frontend ka acces
+4/5/25, 8:29 PM - Neeraj Gupta: Haa deta rukh
+4/5/25, 8:29 PM - Neeraj Gupta: Tera mail bhej
+4/5/25, 8:29 PM - Krishna Renuse: renusekrishna18@gmail.com
+4/5/25, 8:30 PM - Neeraj Gupta: Bheja dekh
+4/7/25, 10:37 AM - Neeraj Gupta: <Media omitted>
+4/10/25, 3:06 PM - Krishna Renuse: https://chatgpt.com/share/67f79127-c790-8010-9ee8-c04734f9f3cb
+4/21/25, 6:53 AM - Krishna Renuse: Bhai aaj ka kya scene
+4/21/25, 6:53 AM - Krishna Renuse: Hua kya tera ?
+4/21/25, 6:56 AM - Neeraj Gupta: Nhi na bhai 😭
+4/21/25, 6:56 AM - Krishna Renuse: 😭
+4/27/25, 9:46 PM - Krishna Renuse: Sun na
+4/27/25, 9:46 PM - Krishna Renuse: Kal teri ps ki notebook le aana photos lene hai notes ke
+4/27/25, 9:46 PM - Neeraj Gupta: Ok
+4/27/25, 9:47 PM - Krishna Renuse: Yaad se le aana
+4/27/25, 9:47 PM - Neeraj Gupta: Haa bhai lata hu
+5/23/25, 5:29 PM - Krishna Renuse: Bhai kal tere havale sab
+5/23/25, 5:30 PM - Neeraj Gupta: Mein khudh bhagwan ke havale hu 😂
+5/23/25, 5:32 PM - Krishna Renuse: 🙃
+5/23/25, 8:01 PM - Krishna Renuse: Kitna hua hai bhai
+5/23/25, 8:01 PM - Krishna Renuse: Hum ek dusre ke side mein hi baithenge bhai
+5/23/25, 8:02 PM - Neeraj Gupta: Unit 4 aur 5 ho gaya hai almost
+5/23/25, 8:02 PM - Krishna Renuse: Samee
+5/23/25, 8:02 PM - Neeraj Gupta: 3 Unit baki hai karna pura 😭
+5/23/25, 8:02 PM - Krishna Renuse: Unit 1 mat hi kar toh bhala hai
+5/23/25, 8:03 PM - Krishna Renuse: 1 question ke liye bhai 270 slide
+5/23/25, 8:03 PM - Krishna Renuse: 🙃
+5/23/25, 8:03 PM - Neeraj Gupta: Vahi na
+5/23/25, 8:06 PM - Krishna Renuse: <Media omitted>
+5/23/25, 8:06 PM - Krishna Renuse: <Media omitted>
+5/23/25, 8:07 PM - Krishna Renuse: <Media omitted>
+5/23/25, 8:09 PM - Neeraj Gupta: Business ka toh hai hi nhi na apne ko
+5/23/25, 8:09 PM - Krishna Renuse: Hai na 5th mein
+5/23/25, 8:09 PM - Neeraj Gupta: Dono bar pucha hai
+5/23/25, 8:09 PM - Krishna Renuse: Starting ko ig
+5/23/25, 8:10 PM - Neeraj Gupta: Nhi hai
+5/24/25, 8:58 AM - Krishna Renuse: Ab sab tere haat mein bhai
+5/24/25, 8:58 AM - Krishna Renuse: Pass kara dena 🙇‍♂️🙏🏻
+5/24/25, 9:08 AM - Neeraj Gupta: Haa bhai
+5/24/25, 7:34 PM - Neeraj Gupta: Bhai PS ke previous year papers mile toh bhejna na
+5/24/25, 7:34 PM - Krishna Renuse: Ruk
+5/24/25, 7:34 PM - Krishna Renuse: Question bank hai
+5/24/25, 7:34 PM - Neeraj Gupta: Haa bhejde
+5/24/25, 7:36 PM - Krishna Renuse: <Media omitted>
+5/24/25, 7:36 PM - Krishna Renuse: <Media omitted>
+5/24/25, 7:36 PM - Krishna Renuse: <Media omitted>
+5/24/25, 7:36 PM - Krishna Renuse: <Media omitted>
+5/24/25, 7:36 PM - Krishna Renuse: <Media omitted>
+5/25/25, 11:28 AM - Krishna Renuse: Kal ki kya taiyyari bhai
+5/25/25, 11:28 AM - Krishna Renuse: 2 kar raha hai kya ?
+5/25/25, 11:29 AM - Neeraj Gupta: 2 toh nhi karra mein meko integration tough jata
+5/25/25, 11:30 AM - Neeraj Gupta: 3 4 5 hi karunga
+5/25/25, 11:30 AM - Neeraj Gupta: Easy hai
+5/25/25, 11:30 AM - Krishna Renuse: Ok
+5/25/25, 11:30 AM - Neeraj Gupta: Lekin yarr 2 ki wajah se mera 1 bhi jayeg 😭
+5/25/25, 11:30 AM - Krishna Renuse: <Media omitted>
+5/25/25, 11:30 AM - Krishna Renuse: Haan na vahi
+5/25/25, 11:30 AM - Krishna Renuse: Bhai
+5/25/25, 11:32 AM - Krishna Renuse: Dekhte hai
+5/25/25, 11:32 AM - Neeraj Gupta: Haa
+5/26/25, 8:49 AM - Krishna Renuse: Geometric
+5/26/25, 8:49 AM - Krishna Renuse: Aur exponential distribution kiya kya ?
+5/26/25, 8:50 AM - Neeraj Gupta: Haan
+5/26/25, 8:50 AM - Krishna Renuse: ❤️
+5/26/25, 8:50 AM - Krishna Renuse: Baaki sab hogaya hai mera
+5/26/25, 8:50 AM - Krishna Renuse: Sirf unit 4 itna kuch khaas nahi kiya
+5/26/25, 8:51 AM - Neeraj Gupta: Mein Unit 3 4 5 pura kiya
+5/26/25, 8:51 AM - Neeraj Gupta: 1 aur 2 chua tak nhi 😂
+5/26/25, 2:52 PM - Krishna Renuse: <Media omitted>
+5/26/25, 2:52 PM - Krishna Renuse: Varna mere pass hone ke lafde hai 🙃
+5/26/25, 3:13 PM - Neeraj Gupta: Haa ekdam sahi kiya tha
+5/30/25, 12:59 PM - Krishna Renuse: bhai 4th unit kiya daa ka?
+5/30/25, 1:01 PM - Neeraj Gupta: Nhi karneka hai
+5/30/25, 1:01 PM - Neeraj Gupta: Aaj vahi karunga
+5/30/25, 1:01 PM - Krishna Renuse: ok
+5/30/25, 1:01 PM - Krishna Renuse: bhai kuch ajeeb hai bha
+5/30/25, 1:01 PM - Krishna Renuse: kuch samjh hi nahi rha
+5/30/25, 1:01 PM - Krishna Renuse: usme <This message was edited>
+5/30/25, 1:02 PM - Neeraj Gupta: Haa na dimag ka sachi dahi ho gaya
+5/30/25, 1:02 PM - Krishna Renuse: 🫂
+5/30/25, 1:02 PM - Neeraj Gupta: Job sequence 0 1 Knapsack tsp sab hai ismein bhi lekin using backtracking and Branch n bound
+5/30/25, 1:02 PM - Neeraj Gupta: Bc kitna karneka
+5/30/25, 1:03 PM - Krishna Renuse: job sequencing nhi hai na?
+5/30/25, 1:03 PM - Neeraj Gupta: Hai na branch n bound mein
+5/30/25, 1:03 PM - Neeraj Gupta: Aur greedy mein bhi
+5/30/25, 1:04 PM - Krishna Renuse: 😢
+5/30/25, 1:04 PM - Neeraj Gupta: Sab kuch bc double double hai
+5/30/25, 1:04 PM - Krishna Renuse: agli baar dena padega lagta hai paper🙃
+5/30/25, 1:05 PM - Krishna Renuse: mujhe bas 5th aata hai ache se
+5/30/25, 1:05 PM - Neeraj Gupta: Meko bhi vahi lagra
+5/30/25, 1:05 PM - Neeraj Gupta: Same🫂
+5/30/25, 1:11 PM - Krishna Renuse: n queen ka sirf backtrackinghai
+5/30/25, 1:11 PM - Krishna Renuse: yaa phir branch and bound ka bhi hai <This message was edited>
+5/30/25, 1:11 PM - Neeraj Gupta: Nhi backtracking sirf
+5/30/25, 1:11 PM - Neeraj Gupta: 0 1 ka dono hai
+5/30/25, 1:12 PM - Krishna Renuse: ok
+5/31/25, 9:17 PM - Krishna Renuse: Bhai 4th aur 5th seat 😭
+5/31/25, 9:17 PM - Krishna Renuse: Aur lab hai ye vy028🙃
+5/31/25, 9:40 PM - Neeraj Gupta: Lag gaye ☠️
+5/31/25, 10:02 PM - Krishna Renuse: kya kya kiya bhai? <This message was edited>
+5/31/25, 10:02 PM - Krishna Renuse: 4 aur 5 hogaya mera
+5/31/25, 10:03 PM - Neeraj Gupta: Mera bhi
+5/31/25, 10:04 PM - Neeraj Gupta: Kal karunga baki 3 2 1
+5/31/25, 10:05 PM - Krishna Renuse: ok boss
+5/31/25, 10:05 PM - Krishna Renuse: algorithms ka kya scene kiye ya nhi?
+5/31/25, 10:07 PM - Neeraj Gupta: 4 aur 5 ke toh kiye
+5/31/25, 10:07 PM - Neeraj Gupta: Baki dekhunga
+5/31/25, 10:08 PM - Krishna Renuse: nicee\
+6/1/25, 6:24 PM - Krishna Renuse: 4th unit mein
+6/1/25, 6:25 PM - Krishna Renuse: Branch and bound
+6/1/25, 6:25 PM - Krishna Renuse: Ka job sequencing kiya
+6/1/25, 6:25 PM - Krishna Renuse: Kya
+6/1/25, 6:26 PM - Neeraj Gupta: Karunga abhi
+6/1/25, 6:47 PM - Krishna Renuse: Nicee bhai
+6/2/25, 12:06 AM - Krishna Renuse: Kya haal hava bhai
+6/2/25, 12:07 AM - Krishna Renuse: Kitna hua <This message was edited>
+6/2/25, 12:09 AM - Neeraj Gupta: 1 2 3 dekhra jitna hoga karunga
+6/2/25, 12:09 AM - Krishna Renuse: Nicee
+6/2/25, 12:09 AM - Neeraj Gupta: Tera
+6/2/25, 12:09 AM - Krishna Renuse: 2 3 4 5
+6/2/25, 12:09 AM - Krishna Renuse: 3 rd ka vo graphs vaala part nahi kiya
+6/2/25, 12:09 AM - Krishna Renuse: Aur avl
+6/2/25, 12:09 AM - Krishna Renuse: Aur algo ek bhi nahi 🙃😔
+6/2/25, 12:09 AM - Neeraj Gupta: Same ☠️
+6/2/25, 12:09 AM - Krishna Renuse: ❤️
+6/2/25, 12:10 AM - Krishna Renuse: Np complete vo sab kiya kya ?
+6/2/25, 12:10 AM - Neeraj Gupta: Haa difference kiya bas <This message was edited>
+6/2/25, 12:10 AM - Neeraj Gupta: Voh hi aayega mostly
+6/2/25, 12:11 AM - Krishna Renuse: Nicee
+6/2/25, 12:11 AM - Krishna Renuse: Solving ke 4 - 5 question ajaye bhai
+6/2/25, 12:11 AM - Krishna Renuse: Pass hojayege
+6/2/25, 12:11 AM - Neeraj Gupta: Haa na
+6/3/25, 7:47 PM - Krishna Renuse: Vo star schema vagere construct kaise karte hai vo karna hai kya ?
+6/3/25, 7:48 PM - Neeraj Gupta: Haa dekh le ekh bar bas
+7/24/25, 1:01 AM - Krishna Renuse: Bhai vo ml ka jo ml ka code hai
+7/24/25, 1:01 AM - Krishna Renuse: Vo khudke dataset pe karna tha kya ?
+7/24/25, 7:08 AM - Neeraj Gupta: Haa
+8/1/25, 8:58 AM - Krishna Renuse: Yo my boy
+8/1/25, 8:58 AM - Krishna Renuse: Attendance ke waqt call kar dena
+8/1/25, 8:58 AM - Krishna Renuse: 
+8/1/25, 8:59 AM - Neeraj Gupta: Yes sir
+8/4/25, 7:56 PM - Krishna Renuse: Ml ka second assignment likha rahega toh bhej de
+8/4/25, 7:59 PM - Krishna Renuse: Aur code bhi bhejde bhai
+8/4/25, 8:00 PM - Krishna Renuse: Kal aisa mein dikhane kaam aayega 🙂
+8/4/25, 8:20 PM - Neeraj Gupta: Nhi na likhunga aaj raat mein
+8/10/25, 11:33 PM - Krishna Renuse: pichle Monday ke lecture mein kya kiya tha
+8/10/25, 11:33 PM - Krishna Renuse: pbl mein?
+8/11/25, 6:56 AM - Neeraj Gupta: Aree ultrasonic distance sensor liya tha kuch toh bhi
+8/12/25, 9:38 PM - Krishna Renuse: Bhai dvp ka third assignment likha kya ?
+8/12/25, 9:39 PM - Neeraj Gupta: Haa
+8/12/25, 9:39 PM - Krishna Renuse: Bhej na 🙂
+8/12/25, 9:39 PM - Krishna Renuse: Toc ka kya padha bhai 🙂
+8/12/25, 9:40 PM - Neeraj Gupta: Kuch nhi karunga abhi
+8/12/25, 9:40 PM - Neeraj Gupta: 😭
+8/12/25, 9:40 PM - Krishna Renuse: 😭
+8/12/25, 9:40 PM - Krishna Renuse: Mein toh utha abhi thodi der pehle 🙂
+8/12/25, 9:40 PM - Neeraj Gupta: 😂
+8/12/25, 9:41 PM - Neeraj Gupta: https://chatgpt.com/share/689b6799-f19c-800c-aa0b-6a575a7d153c
+8/19/25, 2:34 PM - Krishna Renuse: Os unit 1 ka ppt bhej na
+8/19/25, 2:36 PM - Neeraj Gupta: Mail pe bheja tha mam ne
+8/19/25, 2:36 PM - Krishna Renuse: Unit 2 hai re bas
+8/19/25, 2:36 PM - Krishna Renuse: Unit 1 nahi hai
+8/19/25, 2:37 PM - Neeraj Gupta: Voh pehle bheja tha bohot
+8/19/25, 2:37 PM - Krishna Renuse: Haan vahi
+8/19/25, 2:37 PM - Krishna Renuse: Tabhi mere mail ka issue the
+8/19/25, 2:37 PM - Krishna Renuse: Toh tere pe rahega toh bhej na
+8/19/25, 2:42 PM - Neeraj Gupta: Haa bhejta rukh
+8/19/25, 2:43 PM - Neeraj Gupta: <Media omitted>
+8/19/25, 2:46 PM - Krishna Renuse: ❤️
+9/11/25, 11:23 PM - Krishna Renuse: Bhai
+9/11/25, 11:24 PM - Neeraj Gupta: Bol na
+9/11/25, 11:24 PM - Krishna Renuse: 
+9/12/25, 12:35 AM - Krishna Renuse: <Media omitted>
+9/12/25, 12:36 AM - Krishna Renuse: itna sahi hai kya dekhle ek baar
+9/12/25, 12:36 AM - Krishna Renuse: baaki ka kal subhe tak karke bhejta
+9/12/25, 7:51 AM - Neeraj Gupta: haa bhai sahi hai
+9/12/25, 9:20 AM - Krishna Renuse: Yoo
+9/12/25, 9:20 AM - Krishna Renuse: Kya shuru hai lecture mein
+9/12/25, 9:20 AM - Neeraj Gupta: baker algo bola hai karne ko
+9/12/25, 9:20 AM - Neeraj Gupta: input acceptance tak
+9/12/25, 9:20 AM - Krishna Renuse: 🙂
+9/12/25, 9:21 AM - Krishna Renuse: Check karegi kya mam
+9/12/25, 9:21 AM - Neeraj Gupta: bharosa nhi uska
+9/12/25, 9:21 AM - Krishna Renuse: Vahi
+9/12/25, 9:21 AM - Krishna Renuse: Tera hone ke baad bhej dena bhai
+9/12/25, 9:21 AM - Neeraj Gupta: haa
+9/12/25, 9:38 AM - Neeraj Gupta: #include <stdio.h>
+
+int main() {
+    int n, m;
+    printf("Enter number of processes: ");
+    scanf("%d", &n);
+    printf("Enter number of resources: ");
+    scanf("%d", &m);
+
+    int Allocation[n][m], Max[n][m], Need[n][m], Available[m];
+
+    printf("\nEnter Allocation matrix:\n");
+    for(int i=0; i<n; i++) {
+        for(int j=0; j<m; j++) {
+            scanf("%d", &Allocation[i][j]);
+        }
+    }
+
+    printf("\nEnter Max matrix:\n");
+    for(int i=0; i<n; i++) {
+        for(int j=0; j<m; j++) {
+            scanf("%d", &Max[i][j]);
+        }
+    }
+
+    printf("\nEnter Available resources:\n");
+    for(int j=0; j<m; j++) {
+        scanf("%d", &Available[j]);
+    }
+
+    for(int i=0; i<n; i++) {
+        for(int j=0; j<m; j++) {
+            Need[i][j] = Max[i][j] - Allocation[i][j];
+        }
+    }
+
+    printf("\nNeed Matrix:\n");
+    for(int i=0; i<n; i++) {
+        for(int j=0; j<m; j++) {
+            printf("%d ", Need[i][j]);
+        }
+        printf("\n");
+    }
+
+    printf("\nAvailable Resources:\n");
+    for(int j=0; j<m; j++) {
+        printf("%d ", Available[j]);
+    }
+    printf("\n");
+
+    return 0;
+}
+9/12/25, 9:40 AM - Krishna Renuse: #include<stdio.h>
+
+
+int main() {
+    int n, m;
+    int allocation[100][100], maximum[100][100], need[100][100];
+    int available[100], work[100], finish[100], safesequence[100];
+
+    printf("Enter number of processes: ");
+    scanf("%d", &n);
+
+    printf("Enter number of resources: ");
+    scanf("%d", &m);
+
+    printf("\nEnter Allocation Matrix:\n");
+    for (int i = 0; i < n; i++) {
+        printf("For Process P%d:\n", i);
+        for (int j = 0; j < m; j++) {
+            printf("Resource %d: ", j);
+            scanf("%d", &allocation[i][j]);
+        }
+    }
+
+    printf("\nEnter Max Matrix:\n");
+    for (int i = 0; i < n; i++) {
+        printf("For Process P%d:\n", i);
+        for (int j = 0; j < m; j++) {
+            printf("Resource %d: ", j);
+            scanf("%d", &maximum[i][j]);
+        }
+    }
+
+    printf("\nEnter Available Resources:\n");
+    for (int i = 0; i < m; i++) {
+        printf("Resource %d: ", i);
+        scanf("%d", &available[i]);
+        work[i] = available[i];
+    }
+
+    for (int i = 0; i < n; i++) {
+        for (int j = 0; j < m; j++) {
+            need[i][j] = maximum[i][j] - allocation[i][j];
+        }
+        finish[i] = 0;
+    }
+
+    int count = 0;
+    while (count < n) {
+        int found = 0;
+
+        for (int i = 0; i < n; i++) {
+            if (finish[i] == 0) {
+                int j;
+                for (j = 0; j < m; j++) {
+                    if (need[i][j] > work[j]) {
+                        break;
+                    }
+                }
+
+                if (j == m) {
+                    for (int k = 0; k < m; k++) {
+                        work[k] += allocation[i][k];
+                    }
+                    safesequence[count] = i;
+                    count++;
+                    finish[i] = 1;
+                    found = 1;
+                }
+            }
+        }
+
+        if (found == 0) {
+            printf("\nSystem is NOT in safe state\n");
+            return 0;
+        }
+    }
+
+    printf("\nSystem is in SAFE state\n");
+    printf("Safe Sequence: ");
+    for (int i = 0; i < n; i++) {
+        printf("P%d ", safesequence[i]);
+    }
+    printf("\n");
+
+    return 0;
+}
+9/12/25, 9:40 AM - Krishna Renuse: c2 batch se ye mila
+9/12/25, 9:41 AM - Neeraj Gupta: badiya
+9/12/25, 8:22 PM - Krishna Renuse: <Media omitted>
+9/12/25, 8:23 PM - Krishna Renuse: check
+9/12/25, 8:23 PM - Krishna Renuse: kuch changes rahege toh bata dena <This message was edited>
+9/12/25, 8:31 PM - Neeraj Gupta: thoda bahot karna padega change
+9/12/25, 8:31 PM - Neeraj Gupta: karte hai badme filal kal sih ka hone de ekh bar
+9/12/25, 8:32 PM - Neeraj Gupta: uske baad dekhte isko
+9/12/25, 8:43 PM - Krishna Renuse: Ok
+9/12/25, 8:43 PM - Krishna Renuse: Kya hai bata de
+9/12/25, 9:06 PM - Neeraj Gupta: abhi toh mein sih ka kar raha hu kal presentation hai
+9/12/25, 9:06 PM - Neeraj Gupta: kal karte hai jo bhi changes rahega
+9/12/25, 9:12 PM - Krishna Renuse: Jaisa aapka hukum 🫡 <This message was edited>
+9/14/25, 12:08 PM - Neeraj Gupta: Meko yeh .pptx format mein bhej na
+9/14/25, 12:08 PM - Krishna Renuse: Ok
+9/14/25, 12:10 PM - Krishna Renuse: <Media omitted>
+9/14/25, 12:11 PM - Krishna Renuse: last ke 2 slides hata dena
+9/14/25, 12:12 PM - Neeraj Gupta: Vahi karta mein
+9/14/25, 12:13 PM - Krishna Renuse: Baaki theek hai na ?
+9/14/25, 12:13 PM - Krishna Renuse: Means barabar bani hai na .
+9/14/25, 12:13 PM - Neeraj Gupta: Haa sahi yeh
+9/14/25, 12:14 PM - Neeraj Gupta: Thoda bahot laga kuch toh karta hu mein edit
+9/14/25, 12:14 PM - Krishna Renuse: Ok 🫡
+9/14/25, 12:15 PM - Krishna Renuse: K means aur k medoids ka working vagere daalna hai kya ?
+9/14/25, 12:15 PM - Neeraj Gupta: Voh adit wale group ka hai main
+9/14/25, 12:15 PM - Krishna Renuse: Arey hasn
+9/14/25, 12:16 PM - Neeraj Gupta: Apna main distance based kya hai quality of clustering kya hai aur DBScan hai main
+9/14/25, 12:18 PM - Neeraj Gupta: Ismein bhi apna proper theoretical hi hai soham pratiyush ko working code implementation wagare dikhana padega
+9/14/25, 12:19 PM - Krishna Renuse: Ok
+9/15/25, 6:53 PM - Krishna Renuse: Bhai ml ka 5th assignment likha rahega toh bhej na
+9/15/25, 6:54 PM - Neeraj Gupta: Nhi na likh ne ka hai
+9/15/25, 6:54 PM - Neeraj Gupta: 4th bhi nhi likha pura abhi tak
+9/15/25, 6:54 PM - Neeraj Gupta: Usne 6th bhi de rakha hai
+9/15/25, 7:32 PM - Krishna Renuse: Samee 🙂
+9/17/25, 10:21 PM - Krishna Renuse: Boss
+9/17/25, 10:21 PM - Krishna Renuse: Aisa ke project ka topic bata na
+9/17/25, 10:24 PM - Neeraj Gupta: Heart Disease Prediction
+9/22/25, 12:07 PM - Krishna Renuse: Exam@MitWPU#20925
+9/22/25, 1:02 PM - Krishna Renuse: 
+9/28/25, 9:35 PM - Krishna Renuse: Bhai
+9/28/25, 9:35 PM - Krishna Renuse: Unit 3 padha kya
+9/28/25, 9:45 PM - Neeraj Gupta: Thoda bahot dekha bas
+9/29/25, 7:17 PM - Krishna Renuse: <Media omitted>
+9/29/25, 10:25 PM - Krishna Renuse: Bhai unit 3 kitna bada hai bhai
+9/29/25, 10:25 PM - Krishna Renuse: 🙂
+9/29/25, 10:25 PM - Krishna Renuse: Usme kaa last part gan vaala karna hai kya
+9/29/25, 10:26 PM - Neeraj Gupta: Haa na
+9/29/25, 10:26 PM - Neeraj Gupta: Haa pura hi bola hai
+9/29/25, 10:27 PM - Krishna Renuse: 🙂
+9/29/25, 10:27 PM - Krishna Renuse: Transformer, LLM aur gan chodke baaki sab toh kar liya bhai
+9/29/25, 10:28 PM - Neeraj Gupta: Haa vaise bhi 2 question hi aayenge
+9/29/25, 10:28 PM - Krishna Renuse: 3 aarahe hai na
+9/29/25, 10:28 PM - Krishna Renuse: ?
+9/29/25, 10:28 PM - Neeraj Gupta: 1 air 2 ke teen hai
+9/29/25, 10:29 PM - Neeraj Gupta: 3 ka sirf 2
+9/29/25, 10:29 PM - Krishna Renuse: Nahi re
+9/29/25, 10:29 PM - Krishna Renuse: 6 question karne hai
+9/29/25, 10:29 PM - Neeraj Gupta: Haa
+9/29/25, 10:29 PM - Neeraj Gupta: 8 mein se 6
+9/29/25, 10:29 PM - Krishna Renuse: Dear Students,
+PFB Mid Term Exam Pattern and Syllabus 
+
+Course - Al Systems and Applications 
+Course code- AID3PE41A
+Syllabus: Unit I,  II and III
+Maximum Marks: 30
+
+Mid Term Question Paper Pattern:
+
+Unit I: 3 questions, 5 marks each (Solve any 2)
+Unit II: 3 questions, 5 marks each (Solve any 2)
+Unit III: 3 questions, 5 marks each (Solve any 2)
+
+Duration: 1 Hour.
+
+All the Best for exam!
+9/29/25, 10:30 PM - Neeraj Gupta: Apneko toh yeh bheja hi nhi tha
+9/29/25, 10:31 PM - Krishna Renuse: Hmm
+9/29/25, 10:31 PM - Neeraj Gupta: Matlab 3 no unit equal weightage hai
+9/29/25, 10:31 PM - Krishna Renuse: Yess
+9/29/25, 10:31 PM - Krishna Renuse: Vahi toh bhai
+9/29/25, 10:31 PM - Neeraj Gupta: Lagne wale abhi toh
+9/29/25, 10:32 PM - Neeraj Gupta: Meko laga 2 hi aayenge toh option mein daal sakte
+9/29/25, 10:32 PM - Krishna Renuse: 🙂
+9/29/25, 10:32 PM - Krishna Renuse: Isi liye bataya tujhe
+9/29/25, 10:32 PM - Neeraj Gupta: Acha hua bhej diya yeh
+9/29/25, 10:33 PM - Neeraj Gupta: Karna padega abhi ache se thoda
+9/29/25, 10:33 PM - Krishna Renuse: Hmm
+9/30/25, 11:33 PM - Krishna Renuse: Bhai
+9/30/25, 11:33 PM - Krishna Renuse: Unit 1 se kya kya karu zara batana toh
+10/1/25, 6:19 AM - Neeraj Gupta: 1 mein main feature engineering aur uske techniques hai baki sab phir basic hi hai pre processing eda
+10/2/25, 4:12 PM - Krishna Renuse: Bhai zara bataiye toc ka kya karna hai ,
+10/2/25, 4:12 PM - Krishna Renuse: 🙂
+10/2/25, 4:58 PM - Neeraj Gupta: Sab kuch hi karna padega bhai 😭
+10/2/25, 7:27 PM - Krishna Renuse: Unit 1 ke savaal aane vaale hai kya paper mein
+10/2/25, 7:27 PM - Krishna Renuse: ?
+10/2/25, 7:27 PM - Krishna Renuse: Kuch idea?
+10/2/25, 7:38 PM - Neeraj Gupta: Nhi sirf unit 2 aur 3
+10/2/25, 7:39 PM - Neeraj Gupta: 2 ke 4 question aur 3 ke 4 question
+10/2/25, 7:39 PM - Krishna Renuse: 1st unit hi aata tha bhai 🙂
+10/2/25, 7:39 PM - Neeraj Gupta: Vahi na 😭
+10/8/25, 10:05 PM - Krishna Renuse: Sun na
+10/8/25, 10:05 PM - Krishna Renuse: Ml ke 6 th assignment ke questions bhejde
+10/8/25, 10:05 PM - Krishna Renuse: Na
+10/8/25, 10:05 PM - Neeraj Gupta: Kal sirf 4 aur 5 hi bola tha mam ne
+10/8/25, 10:06 PM - Neeraj Gupta: 6 7 lca 3 mein hai
+10/8/25, 10:05 PM - Krishna Renuse: Code bhi
+10/8/25, 10:06 PM - Krishna Renuse: ?
+10/8/25, 10:06 PM - Neeraj Gupta: Haa
+10/8/25, 10:06 PM - Krishna Renuse: Kal par 2 batches hai na
+10/8/25, 10:06 PM - Neeraj Gupta: Yes mostly hoga nhi usko sabhi ka lene
+10/8/25, 10:06 PM - Neeraj Gupta: Sirf mini project karegi shayad
+10/8/25, 10:06 PM - Krishna Renuse: Haan vahi
+10/8/25, 10:06 PM - Krishna Renuse: Aur presentation legi lecture mein
+10/8/25, 10:06 PM - Neeraj Gupta: Haa
+10/8/25, 10:07 PM - Neeraj Gupta: 4 ghanta kal ml 😭 <This message was edited>
+10/8/25, 10:07 PM - Krishna Renuse: 🙏🏻
+10/11/25, 4:07 PM - Krishna Renuse: 
+10/11/25, 4:14 PM - Krishna Renuse: <Media omitted>
+10/12/25, 5:49 PM - Krishna Renuse: Bhai
+10/12/25, 5:49 PM - Krishna Renuse: Ml ke aakhri 2 assignment ke code send kar na
+10/12/25, 6:12 PM - Neeraj Gupta: Kiya nhi raat mein karunga aaj
+10/12/25, 6:12 PM - Neeraj Gupta: Abhi write up likhra
+10/12/25, 6:17 PM - Krishna Renuse: Theeke
+10/12/25, 6:18 PM - Krishna Renuse: Vo kisi code mein kuch extra karne bola tha usne
+10/12/25, 6:18 PM - Krishna Renuse: Maalum hai kya tujhe ?
+10/12/25, 6:20 PM - Neeraj Gupta: Haa voh deadlogram bola tha
+10/12/25, 6:21 PM - Neeraj Gupta: dendrogram clustering mein
+10/12/25, 6:28 PM - Krishna Renuse: Yess ok
+10/12/25, 6:28 PM - Krishna Renuse: Vahi puchna tha
+10/13/25, 10:31 PM - Neeraj Gupta: <Media omitted>
+10/13/25, 10:31 PM - Neeraj Gupta: <Media omitted>
+10/13/25, 10:32 PM - Krishna Renuse: Request acces daba na
+10/13/25, 10:32 PM - Krishna Renuse: 
+10/13/25, 10:33 PM - Krishna Renuse: Done
+10/13/25, 10:34 PM - Neeraj Gupta: Access denied hi aara
+10/13/25, 10:35 PM - Krishna Renuse: Ruk dekhta
+10/13/25, 10:35 PM - Neeraj Gupta: Haa
+10/13/25, 10:35 PM - Krishna Renuse: Ab dekh
+10/13/25, 10:35 PM - Neeraj Gupta: Haa hogaya open
+10/27/25, 7:47 PM - Krishna Renuse: Aisa 6th 7th code send kar na rahega toh
+10/27/25, 8:35 PM - Neeraj Gupta: Nhi hai bhai
+10/27/25, 8:35 PM - Neeraj Gupta: Dekhte kal hi
+10/29/25, 11:03 PM - Neeraj Gupta: Bhai kal ka dekhna project ka cause mein kal apna writeup check karate hi nikal jaunga
+10/29/25, 11:03 PM - Krishna Renuse: Kyu re
+10/29/25, 11:03 PM - Krishna Renuse: Sabko ek saathi bulane vaali hai mam
+10/29/25, 11:03 PM - Krishna Renuse: Writeup bhi tabhi check karegi
+10/29/25, 11:03 PM - Krishna Renuse: Aur viva bhi tabhi legi
+10/29/25, 11:03 PM - Krishna Renuse: Project bhi tabhi
+10/29/25, 11:04 PM - Krishna Renuse: Apan jaate hai pehle mam ko request karke
+10/29/25, 11:04 PM - Neeraj Gupta: 9 baje kal puja hai shadi ka 1st function  shuru ho jayega
+10/29/25, 11:04 PM - Krishna Renuse: Le
+10/29/25, 11:04 PM - Neeraj Gupta: Toh mein mam se request karke nikal jaunga
+10/29/25, 11:04 PM - Neeraj Gupta: Mam man jayegi sagi behen ki shadi hai <This message was edited>
+10/29/25, 11:04 PM - Krishna Renuse: Toh fir dupair ko mam ko bolta bhai
+10/29/25, 11:05 PM - Krishna Renuse: Seedha friday aajata bhai
+10/29/25, 11:05 PM - Neeraj Gupta: Pehel fix nhi tha
+10/29/25, 11:05 PM - Neeraj Gupta: Varna aaj hi bol deta
+10/29/25, 11:05 PM - Krishna Renuse: Ohh
+10/29/25, 11:05 PM - Krishna Renuse: Toh sharma aur soham ko bol time pe aane
+10/29/25, 11:06 PM - Krishna Renuse: Apan pehle dikhake khatam karte hai
+10/29/25, 11:06 PM - Neeraj Gupta: Sharma aara hai kya kal
+10/29/25, 11:06 PM - Krishna Renuse: 8.30 baje hi khatam kardenge dikhake
+10/29/25, 11:06 PM - Krishna Renuse: Hum bhi Bach jaayege
+10/29/25, 11:06 PM - Krishna Renuse: Aaj hi agaya hai vo
+10/29/25, 11:06 PM - Neeraj Gupta: Sahi hai fhir
+10/29/25, 11:06 PM - Krishna Renuse: Isliye bolra
+10/29/25, 11:07 PM - Krishna Renuse: Varna vaapas aur delay bhai 😭😭🙏🏻
+10/29/25, 11:07 PM - Neeraj Gupta: Kal 8.30 dikha ke nikal jayenge
+10/29/25, 11:07 PM - Neeraj Gupta: Bas sab time pe aane chahiye
+10/29/25, 11:07 PM - Krishna Renuse: Mein toh time pe hi aata hoon
+10/29/25, 11:07 PM - Krishna Renuse: Tum log hi nahi rehte
+10/29/25, 11:07 PM - Neeraj Gupta: Yes tera tension nhi
+10/29/25, 11:07 PM - Neeraj Gupta: Sharma aur soham se karta mein baat
+10/29/25, 11:08 PM - Krishna Renuse: Ml ke codes bhej na
+10/29/25, 11:08 PM - Krishna Renuse: Rahege toh
+10/29/25, 11:09 PM - Neeraj Gupta: 1 bacha hai bas karke bhejta
+10/29/25, 11:09 PM - Krishna Renuse: KONSA
+10/29/25, 11:09 PM - Krishna Renuse: 7TH?
+10/29/25, 11:14 PM - Neeraj Gupta: 4 6 7 ho gaya
+10/29/25, 11:14 PM - Neeraj Gupta: 5 bacha hai bas
+10/29/25, 11:14 PM - Krishna Renuse: <Media omitted>
+10/29/25, 11:15 PM - Krishna Renuse: sharma se ki baat?
+10/29/25, 11:18 PM - Neeraj Gupta: https://colab.research.google.com/drive/1Lgs4K12T1F-BizrcSZYN0otIa5YiYn0k?usp=sharing
+10/29/25, 11:18 PM - Neeraj Gupta: https://colab.research.google.com/drive/1abVlnmJzavps2HiR4yEClHkOOIZqIL1q?usp=sharing
+10/29/25, 11:19 PM - Neeraj Gupta: https://colab.research.google.com/drive/1RUMhACfk_9-FlZB0yWNFuO3Poz1pjpi0?usp=sharing
+10/30/25, 10:44 PM - Krishna Renuse: Bhai
+10/30/25, 10:44 PM - Krishna Renuse: Iot ka word file banaya?
+10/30/25, 11:16 PM - Neeraj Gupta: Nhi bhai abhi free hua mein
+11/2/25, 12:03 PM - Krishna Renuse: 
+11/2/25, 12:05 PM - Krishna Renuse: Kuch nahi re
+11/2/25, 12:05 PM - Krishna Renuse: Enjoy
+11/3/25, 6:51 PM - Krishna Renuse: Tera index printouts le liya hai
+11/6/25, 6:38 PM - Krishna Renuse: 
+11/7/25, 11:09 AM - Krishna Renuse: 
+11/7/25, 11:11 AM - Krishna Renuse: 
+11/9/25, 7:54 PM - Krishna Renuse: Os ke saare codes bhej de na bhai
+11/9/25, 7:54 PM - Neeraj Gupta: <Media omitted>
+11/9/25, 7:54 PM - Neeraj Gupta: <Media omitted>
+11/9/25, 7:54 PM - Neeraj Gupta: <Media omitted>
+11/9/25, 7:54 PM - Krishna Renuse: ♥
+11/13/25, 5:59 PM - Krishna Renuse: Dvp code
+11/13/25, 6:34 PM - Neeraj Gupta: Zip file banake bhejta rukh
+11/13/25, 7:06 PM - Neeraj Gupta: <Media omitted>
+11/30/25, 3:20 PM - Krishna Renuse: Bhai
+11/30/25, 3:20 PM - Krishna Renuse: Tune sir ne jab turing machine padhaya tha
+11/30/25, 3:20 PM - Krishna Renuse: Vo vaal sums likhe hai kya?
+11/30/25, 5:08 PM - Krishna Renuse: 😔
+11/30/25, 5:11 PM - Neeraj Gupta: Nhi na
+11/30/25, 5:11 PM - Neeraj Gupta: YouTube se hi karna padega
+11/30/25, 5:11 PM - Krishna Renuse: Yt pe vaise sums nahi hai re
+11/30/25, 5:11 PM - Krishna Renuse: Vahi dikkat hai
+11/30/25, 5:12 PM - Neeraj Gupta: Haa kya
+12/4/25, 10:41 PM - Krishna Renuse: Yoo
+12/4/25, 10:41 PM - Krishna Renuse: 
+12/8/25, 3:24 PM - Krishna Renuse: 
+12/8/25, 3:25 PM - Neeraj Gupta: Bol na
+12/8/25, 3:26 PM - Krishna Renuse: 
+12/10/25, 10:48 PM - Krishna Renuse: kya padhna hai toc ka batade bhai
+12/10/25, 10:49 PM - Neeraj Gupta: Mein hi nhi padha kuch
+12/10/25, 10:49 PM - Neeraj Gupta: Kal karunga
+12/10/25, 10:49 PM - Krishna Renuse: le
+12/10/25, 10:50 PM - Neeraj Gupta: Ppt hai usi mein se dekhunga
+12/11/25, 3:44 PM - Krishna Renuse: Bhai
+12/11/25, 3:44 PM - Krishna Renuse: <Media omitted>
+12/11/25, 5:16 PM - Neeraj Gupta: Sachi bhai yeh TOC 😭😭😭
+12/11/25, 6:14 PM - Krishna Renuse: 😭😭😭
+12/12/25, 11:00 PM - Krishna Renuse: <Media omitted>
+12/12/25, 11:12 PM - Krishna Renuse: kitna hua hai bhai
+12/12/25, 11:13 PM - Neeraj Gupta: Pda karra tha abhi
+12/12/25, 11:13 PM - Neeraj Gupta: 4 5 ho gaya
+12/12/25, 11:13 PM - Krishna Renuse: Samee
+12/12/25, 11:13 PM - Krishna Renuse: Cfg to pda bhi karna bhai
+12/12/25, 11:13 PM - Krishna Renuse: Turing machine ka instantaneous description aata hai kya ?
+12/12/25, 11:13 PM - Neeraj Gupta: Vahi na sikhaya toh nhi tha lekin
+12/12/25, 11:14 PM - Neeraj Gupta: Haa
+12/12/25, 11:14 PM - Krishna Renuse: 🙂
+12/12/25, 11:14 PM - Krishna Renuse: Kaha se kiya
+12/12/25, 11:14 PM - Krishna Renuse: Yt se kiya hoga toh link bhej na
+12/12/25, 11:14 PM - Neeraj Gupta: Bhejta ekh video usmein  kiya hai esay hai
+12/12/25, 11:15 PM - Krishna Renuse: Aur 5th se rice theorem aur PCP karna hai kya ?
+12/12/25, 11:15 PM - Neeraj Gupta: https://youtu.be/qmaUpZlgMg8?si=6Atv3n4o84MCPXLr
+12/12/25, 11:16 PM - Neeraj Gupta: PCP toh aaega pakka Rice ka pata nhi
+12/12/25, 11:16 PM - Neeraj Gupta: PDA to CFG bhi karna hai kya?
+12/12/25, 11:17 PM - Krishna Renuse: Noe
+12/12/25, 11:17 PM - Neeraj Gupta: Thike
+12/12/25, 11:17 PM - Krishna Renuse: Means maine nahi kiya
+12/12/25, 11:17 PM - Krishna Renuse: Ajeeb hai vo thoda
+12/12/25, 11:17 PM - Neeraj Gupta: Vahi Aaega bhi nhi shayad
+12/12/25, 11:17 PM - Krishna Renuse: Vahi
+12/12/25, 11:18 PM - Neeraj Gupta: Mostly CFG to CNF
+PDA 
+CFG to PDA in teeno mein se hi aaega
+12/14/25, 11:54 PM - Krishna Renuse: Bhai
+12/14/25, 11:54 PM - Krishna Renuse: Kal aapke havale vatan bhai
+12/14/25, 11:54 PM - Krishna Renuse: Mein abhi baith raha hoon padhne
+12/14/25, 11:55 PM - Neeraj Gupta: Bhai mein AP gaya tha
+12/14/25, 11:55 PM - Neeraj Gupta: Just aaya ghar
+12/14/25, 11:55 PM - Krishna Renuse: 🫡
+12/14/25, 11:55 PM - Krishna Renuse: Tu bhi shuru karle
+12/14/25, 11:55 PM - Neeraj Gupta: Vahi
+12/14/25, 11:55 PM - Krishna Renuse: 5th bhai boring unit hai
+12/14/25, 11:56 PM - Krishna Renuse: Toh usse achha meri maanega toh 1 2 karle
+12/14/25, 11:56 PM - Krishna Renuse: Time bachega
+12/14/25, 11:56 PM - Neeraj Gupta: Vahi na khudh se bhi likh sakte
+12/14/25, 11:56 PM - Krishna Renuse: Last mein karliyo 5
+12/14/25, 11:56 PM - Krishna Renuse: Yess
+12/14/25, 11:56 PM - Neeraj Gupta: Haa
+12/17/25, 11:31 AM - Krishna Renuse: Bhai sab theek kya
+12/17/25, 11:31 AM - Krishna Renuse: Mood Indigo mein laathi charge vagere hua suna
+12/17/25, 11:35 AM - Neeraj Gupta: Haa bhai kafi crowd aa gaya tha kal free concert ke liye
+12/17/25, 11:35 AM - Neeraj Gupta: Lekin hum toh bach gaye
+12/17/25, 11:37 AM - Krishna Renuse: Theeke theeke
+12/17/25, 11:37 AM - Krishna Renuse: Par ab toh cancel hogaya na sab
+12/17/25, 11:37 AM - Krishna Renuse: Aaram se raho bhai
+12/17/25, 11:47 AM - Neeraj Gupta: Nhi sirf bahar valo ke liye cancel hai
+12/17/25, 11:47 AM - Neeraj Gupta: Campus aur accommodation valo ke liye hai bas entry
+12/17/25, 11:48 AM - Neeraj Gupta: Acha kiya yeh aaj kam hoga crowd
+12/17/25, 12:01 PM - Krishna Renuse: Chal theeke theeke
+12/17/25, 12:01 PM - Krishna Renuse: Enjoy
+1/1/26, 10:43 AM - Krishna Renuse: Happy New Year bhai ✨
+1/1/26, 10:44 AM - Neeraj Gupta: Happy new year🫂
+1/23/26, 3:10 PM - Krishna Renuse: live location shared
+1/27/26, 11:29 AM - Krishna Renuse: Bhai
+1/27/26, 11:29 AM - Krishna Renuse: Clg gaya hai kya ?
+1/27/26, 11:38 AM - Neeraj Gupta: Nhi
+1/27/26, 11:38 AM - Neeraj Gupta: Tu?
+1/27/26, 11:39 AM - Krishna Renuse: 🙂
+1/27/26, 11:43 AM - Neeraj Gupta: Mein utha toh tha lekin voh A B saath mein hoga voh msg dekh ke soo gaya vapas 😂
+1/27/26, 11:43 AM - Krishna Renuse: 😂
+1/27/26, 11:43 AM - Krishna Renuse: B1 ka toh mostly koi nahi tha
+1/27/26, 11:43 AM - Neeraj Gupta: Vahi
+1/27/26, 11:43 AM - Krishna Renuse: Apan sab hi aadhi b1 batch hai
+1/27/26, 11:43 AM - Krishna Renuse: Aur aadhi naip gayi hai
+1/27/26, 11:43 AM - Neeraj Gupta: Real 😂
+1/27/26, 11:43 AM - Neeraj Gupta: Isliye mein bhi nhi gaya
+1/27/26, 12:12 PM - Krishna Renuse: bhai java ke project ka synopsis karna hai
+1/27/26, 12:13 PM - Neeraj Gupta: Haa na
+1/27/26, 12:14 PM - Neeraj Gupta: Pehle title toh kare final
+1/27/26, 12:14 PM - Krishna Renuse: 🙂
+1/27/26, 12:29 PM - Krishna Renuse: seminar topics kuch bata bhai
+1/27/26, 12:33 PM - Neeraj Gupta: Meko bhi dekhna hai
+1/27/26, 12:33 PM - Neeraj Gupta: Ekh toh aaj hi form bheja aur last date
+1/27/26, 12:38 PM - Krishna Renuse: vahi
+1/27/26, 2:58 PM - Krishna Renuse: 
+1/27/26, 11:25 PM - Krishna Renuse: dlml ka bhai
+1/27/26, 11:25 PM - Krishna Renuse: 2 assignment ka evaluation hai na kal?
+1/27/26, 11:25 PM - Krishna Renuse: code rahega toh bhejde na
+1/27/26, 11:26 PM - Neeraj Gupta: Nhi hoga mostly agar A ka tt follow kiya toh
+1/27/26, 11:26 PM - Neeraj Gupta: Nhi kiya 😭
+1/28/26, 10:15 PM - Krishna Renuse: Bhai ccnlp ka kiya code ?
+1/28/26, 10:23 PM - Neeraj Gupta: Nhi bhai mein toh kal chutti hogi isi bharose hu
+1/28/26, 10:25 PM - Krishna Renuse: 🙂
+1/28/26, 10:25 PM - Krishna Renuse: Karna kya hai
+1/28/26, 10:30 PM - Neeraj Gupta: Vahi pata nhi
+1/28/26, 10:30 PM - Neeraj Gupta: Dekhte
+1/28/26, 10:30 PM - Krishna Renuse: Bhai project grp pe msg kar
+1/28/26, 10:30 PM - Krishna Renuse: Sabko jaga de
+1/28/26, 10:30 PM - Krishna Renuse: Sab topics toh final kare bhai
+1/28/26, 10:31 PM - Neeraj Gupta: Karna hai abhi
+1/28/26, 10:32 PM - Krishna Renuse: Vahi grp pe msg daal de bhai
+1/28/26, 10:32 PM - Krishna Renuse: Meri baat seriously nahi lete
+1/28/26, 10:33 PM - Neeraj Gupta: Bhai news toh aai hai ki school college sab bandh hoge kal
+1/28/26, 10:33 PM - Neeraj Gupta: Toh chill marte abhi
+1/30/26, 10:41 AM - Neeraj Gupta: <Media omitted>
+1/31/26, 12:52 PM - Krishna Renuse: Bhai
+1/31/26, 12:52 PM - Krishna Renuse: Java ka assignment ka theory vagere sab likhna hai kya
+1/31/26, 2:07 PM - Neeraj Gupta: Mein toh abhi tak khola bhi nhi
+1/31/26, 7:24 PM - Krishna Renuse: Usko evaluation mein dikhana hai bhai
+1/31/26, 7:24 PM - Krishna Renuse: Shayad
+1/31/26, 7:24 PM - Krishna Renuse: Code aur writeup
+1/31/26, 7:24 PM - Krishna Renuse: Bhai java ka decide karo kya project hai
+1/31/26, 7:25 PM - Krishna Renuse: Synopsis uska 7 ko last date jai
+1/31/26, 8:22 PM - Neeraj Gupta: Lekin apna naip ki wajah se aane ke baad de sakte na
+1/31/26, 8:22 PM - Krishna Renuse: Noe
+1/31/26, 8:22 PM - Neeraj Gupta: 7 ko apan thodi rehege <This message was edited>
+1/31/26, 8:22 PM - Krishna Renuse: Bhai usne kabka bheja hai date aur vo sab 1 hafta hogaya
+1/31/26, 8:22 PM - Krishna Renuse: Matlab Monday
+1/31/26, 8:23 PM - Krishna Renuse: Dena padega apne ji
+1/31/26, 8:23 PM - Neeraj Gupta: Acha
+2/1/26, 6:58 PM - Krishna Renuse: Sir
+2/1/26, 6:58 PM - Krishna Renuse: Mera kal assignment laana DLM
+2/1/26, 9:40 PM - Neeraj Gupta: Haa
+2/10/26, 6:59 PM - Neeraj Gupta: 
+2/14/26, 7:43 PM - Krishna Renuse: Bhai ccnlp ka code hai kya
+2/14/26, 8:05 PM - Neeraj Gupta: Nhi na karneka hai
+2/14/26, 9:11 PM - Krishna Renuse: Aaj kuch submission hai kya ?
+2/14/26, 9:26 PM - Neeraj Gupta: Ccnlp ka karna hai shayad code upload
+2/14/26, 9:36 PM - Krishna Renuse: This message was deleted
+2/17/26, 9:18 AM - Krishna Renuse: https://docs.google.com/spreadsheets/u/0/d/1TRaYbhb75d05kcVGHhgTdYP_QIzTOMYE/htmlview#gid=1048390920
+2/19/26, 12:55 PM - Krishna Renuse: Boss
+2/19/26, 12:55 PM - Krishna Renuse: Cca ka poster banaya
+2/19/26, 1:29 PM - Neeraj Gupta: Soham bana raha hai
+2/19/26, 1:30 PM - Neeraj Gupta: Mein mera ppt banata
+2/19/26, 1:30 PM - Neeraj Gupta: Tu tumhare wale topic ka bana de ppt
+2/19/26, 1:30 PM - Neeraj Gupta: Pratiyush aur Soham poster bana denge dono
+2/19/26, 1:31 PM - Krishna Renuse: Sab hogaya hum dono ka
+2/19/26, 1:31 PM - Krishna Renuse: 🙂
+2/19/26, 1:31 PM - Neeraj Gupta: Wahh badiya
+2/19/26, 1:31 PM - Neeraj Gupta: Tera bhej na phir ppt
+2/19/26, 1:31 PM - Neeraj Gupta: Mein reference leke banata hamara bhi
+2/19/26, 1:31 PM - Krishna Renuse: Poster banaya maine
+2/19/26, 1:31 PM - Neeraj Gupta: Acha
+2/19/26, 1:32 PM - Krishna Renuse: https://www.canva.com/design/DAHBsiof3oE/fC3v9zmZPn65mmfKhNe19A/edit
+2/19/26, 1:32 PM - Krishna Renuse: Thoda edit karne vaala hai sharma
+2/19/26, 1:32 PM - Krishna Renuse: <Media omitted>
+2/19/26, 1:32 PM - Krishna Renuse: Aur ye poster
+2/19/26, 1:33 PM - Neeraj Gupta: Sahi hai
+2/19/26, 1:33 PM - Neeraj Gupta: Mein bhi banata ppt abhi
+2/19/26, 1:48 PM - Krishna Renuse: Theek lag raha hai na poster
+2/19/26, 1:48 PM - Krishna Renuse: 🙂
+2/19/26, 1:49 PM - Neeraj Gupta: Haa sahi hai
+2/20/26, 7:38 PM - Krishna Renuse: Bhai
+2/20/26, 7:51 PM - Neeraj Gupta: Bol na
+2/20/26, 7:51 PM - Neeraj Gupta: Aree abhi mat bol session mein bolna 😂😂
+2/20/26, 7:51 PM - Krishna Renuse: Arey vo tumhare algo zenith ka sheet aata hai na
+2/20/26, 7:51 PM - Krishna Renuse: Vo zara bhejio
+2/20/26, 7:51 PM - Krishna Renuse: 2min hi toh bolna hai bhai
+2/20/26, 7:52 PM - Krishna Renuse: Uska koi dikkat nahi hai
+2/20/26, 7:52 PM - Neeraj Gupta: Haa
+2/20/26, 7:52 PM - Neeraj Gupta: Konsa
+2/20/26, 7:52 PM - Krishna Renuse: Vo monthly ya weekly kuch toh rehta hai na
+2/20/26, 7:52 PM - Neeraj Gupta: Codeforces ka bhejte elh toh
+2/20/26, 7:53 PM - Krishna Renuse: Sheet
+2/20/26, 7:53 PM - Krishna Renuse: Ya contest?
+2/20/26, 7:53 PM - Neeraj Gupta: Problems solve karne wala kuch toh
+2/20/26, 7:53 PM - Krishna Renuse: Haan vahi
+2/20/26, 7:53 PM - Krishna Renuse: Bhej na
+2/20/26, 7:53 PM - Krishna Renuse: 🙂
+2/20/26, 7:54 PM - Krishna Renuse: Aur ccnlp ka 3rd code bhej
+2/20/26, 7:55 PM - Neeraj Gupta: <Media omitted>
+2/20/26, 7:55 PM - Neeraj Gupta: Karneka hai
+2/20/26, 7:57 PM - Neeraj Gupta: https://docs.google.com/spreadsheets/d/1ZCnpOl4k0GQQzYJmXDXUqkp3BNekkICUSpZBokBRUrw/edit?usp=sharing
+2/20/26, 7:57 PM - Neeraj Gupta: Ismein day wise hai sab
+2/20/26, 7:58 PM - Krishna Renuse: <Media omitted>
+2/20/26, 8:10 PM - Krishna Renuse: import nltk
+from nltk.corpus import gutenberg
+from nltk.tokenize import word_tokenize
+from sklearn.feature_extraction.text import CountVectorizer
+import string
+
+# Download resources (run once)
+nltk.download('gutenberg')
+nltk.download('punkt')
+
+# 1️⃣ Load Gutenberg Corpus (Jane Austen - Emma)
+text = gutenberg.raw('austen-emma.txt')
+
+# 2️⃣ Basic preprocessing
+text = text.lower()
+
+# Remove punctuation
+for p in string.punctuation:
+    text = text.replace(p, "")
+
+# Optional: use only first 5000 words (for faster processing)
+words = word_tokenize(text)
+text_sample = " ".join(words[:5000])
+
+# 3️⃣ Bag of Words (Unigram)
+bow_vectorizer = CountVectorizer(ngram_range=(1,1))
+bow_matrix = bow_vectorizer.fit_transform([text_sample])
+
+print("🔹 BoW Vocabulary Sample:")
+print(bow_vectorizer.get_feature_names_out()[:20])
+
+print("\n🔹 BoW Matrix Shape:")
+print(bow_matrix.shape)
+
+# 4️⃣ Bigram Model
+bigram_vectorizer = CountVectorizer(ngram_range=(2,2))
+bigram_matrix = bigram_vectorizer.fit_transform([text_sample])
+
+print("\n🔹 Bigram Vocabulary Sample:")
+print(bigram_vectorizer.get_feature_names_out()[:20])
+
+print("\n🔹 Bigram Matrix Shape:")
+print(bigram_matrix.shape)
+2/20/26, 8:10 PM - Krishna Renuse: 3rd
+2/20/26, 10:12 PM - Krishna Renuse: Ccnlp ka code hua rahegw toh bhej na
+2/20/26, 10:20 PM - Neeraj Gupta: Yeh toh raha
+2/20/26, 10:20 PM - Krishna Renuse: 1st and 2nd
+2/20/26, 10:21 PM - Neeraj Gupta: 1st toh sabka alag hai meko Hindiword Net bola tha karne
+2/20/26, 10:21 PM - Neeraj Gupta: Teko kya tha?
+2/20/26, 10:21 PM - Krishna Renuse: Kya pata
+2/20/26, 10:22 PM - Krishna Renuse: Kiya tha maine bhai
+2/20/26, 10:22 PM - Krishna Renuse: Abhi vo colab par dikh hi nahi raha
+2/20/26, 10:22 PM - Neeraj Gupta: Save nhi hua hoga
+2/20/26, 10:26 PM - Neeraj Gupta: <Media omitted>
+2/20/26, 10:26 PM - Neeraj Gupta: <Media omitted>
+2/21/26, 5:08 PM - Neeraj Gupta: Neeraj Gupta 
+PRN : 1032232796
+BCS_507959
+2/24/26, 8:53 AM - Krishna Renuse: 
+2/25/26, 3:09 PM - Krishna Renuse: 
+2/25/26, 6:35 PM - Krishna Renuse: Tera cca bhejiyo na zara
+2/25/26, 6:38 PM - Neeraj Gupta: 2 hue 3rd likhra hu
+2/25/26, 6:39 PM - Krishna Renuse: 1st answer bhej na bas
+2/25/26, 6:39 PM - Neeraj Gupta: <Media omitted>
+2/25/26, 6:39 PM - Neeraj Gupta: <Media omitted>
+2/25/26, 6:39 PM - Neeraj Gupta: <Media omitted>
+2/25/26, 6:39 PM - Neeraj Gupta: <Media omitted>
+2/25/26, 6:39 PM - Neeraj Gupta: <Media omitted>
+2/25/26, 6:39 PM - Neeraj Gupta: <Media omitted>
+2/25/26, 6:40 PM - Neeraj Gupta: <Media omitted>
+2/25/26, 6:40 PM - Neeraj Gupta: <Media omitted>
+2/25/26, 11:13 PM - Krishna Renuse: bhai 3rd bhejde na
+2/25/26, 11:13 PM - Krishna Renuse: 🙂
+2/25/26, 11:31 PM - Neeraj Gupta: 3rd question
+2/25/26, 11:33 PM - Krishna Renuse: Ya
+2/25/26, 11:34 PM - Neeraj Gupta: <Media omitted>
+2/25/26, 11:34 PM - Neeraj Gupta: <Media omitted>
+2/25/26, 11:34 PM - Neeraj Gupta: <Media omitted>
+2/25/26, 11:34 PM - Neeraj Gupta: <Media omitted>
+2/25/26, 11:34 PM - Neeraj Gupta: <Media omitted>
+2/25/26, 11:34 PM - Neeraj Gupta: <Media omitted>
+2/25/26, 11:34 PM - Krishna Renuse: ❤️❤️💋
+2/26/26, 12:57 PM - Neeraj Gupta: 
+2/26/26, 1:24 PM - Neeraj Gupta: Kidhar hai
+2/26/26, 1:24 PM - Krishna Renuse: 6th floor
+2/26/26, 1:25 PM - Neeraj Gupta: Vahi submit karke aane wale kya
+2/26/26, 1:25 PM - Krishna Renuse: 
+2/26/26, 9:51 PM - Krishna Renuse: Bhai
+2/26/26, 9:52 PM - Krishna Renuse: Vo ccnlp ke word file bhejiyo zara
+2/26/26, 9:52 PM - Krishna Renuse: Jo classroom pe upload ki thi
+2/26/26, 9:53 PM - Neeraj Gupta: <Media omitted>
+2/26/26, 9:53 PM - Neeraj Gupta: <Media omitted>
+2/26/26, 9:53 PM - Neeraj Gupta: <Media omitted>
+2/27/26, 10:26 AM - Krishna Renuse: 
+3/2/26, 8:53 AM - Krishna Renuse: 
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/2/26, 11:23 AM - Neeraj Gupta: <Media omitted>
+3/3/26, 1:07 PM - Krishna Renuse: <Media omitted>
+3/3/26, 1:07 PM - Krishna Renuse: <Media omitted>
+3/3/26, 1:07 PM - Krishna Renuse: <Media omitted>
+3/3/26, 1:07 PM - Krishna Renuse: <Media omitted>
+3/3/26, 1:07 PM - Krishna Renuse: <Media omitted>
+3/3/26, 1:07 PM - Krishna Renuse: <Media omitted>
+3/3/26, 1:07 PM - Krishna Renuse: <Media omitted>
+3/3/26, 1:07 PM - Krishna Renuse: <Media omitted>
+3/3/26, 1:07 PM - Krishna Renuse: <Media omitted>
+3/3/26, 1:12 PM - Krishna Renuse: dlm ka syllabus kya hai mid sem ka
+3/3/26, 3:44 PM - Neeraj Gupta: Unit 1 aur 2 hai
+3/4/26, 9:02 AM - Krishna Renuse: 
+3/4/26, 9:36 AM - Krishna Renuse: 
+3/6/26, 11:06 AM - Krishna Renuse: 
+3/6/26, 11:48 AM - Krishna Renuse: Kaha pe marksheet vagera upload karni thi kya
+3/6/26, 11:48 AM - Neeraj Gupta: Nhi option hi nhi aaya
+3/6/26, 11:48 AM - Krishna Renuse: Photo bhai
+3/6/26, 11:48 AM - Krishna Renuse: 
+3/6/26, 11:49 AM - Krishna Renuse: AI se nikalke daal di
+3/6/26, 11:49 AM - Krishna Renuse: 😂
+3/6/26, 11:49 AM - Neeraj Gupta: Sahi hai 😂
+3/6/26, 11:49 AM - Krishna Renuse: Background lag raha hai bhai ai
+3/6/26, 11:49 AM - Neeraj Gupta: Mein bhi vahi karta abhi
+3/6/26, 11:49 AM - Krishna Renuse: Baaki toh same hi lagra mein
+3/6/26, 11:49 AM - Neeraj Gupta: Haa thik hai
+3/6/26, 11:49 AM - Neeraj Gupta: Chalta utna
+3/6/26, 1:13 PM - Krishna Renuse: 
+3/7/26, 12:31 PM - Krishna Renuse: bhai tere paas dlm ke numericals hai kya
+3/7/26, 12:34 PM - Neeraj Gupta: Haa jo class mein karvaya tha ekh voh hai
+3/7/26, 12:35 PM - Krishna Renuse: vo uss din vaala
+3/7/26, 12:35 PM - Neeraj Gupta: Haa ANN ka
+3/7/26, 12:35 PM - Krishna Renuse: vo exam ko aane vaala hai kya
+3/7/26, 12:35 PM - Neeraj Gupta: Yes
+3/7/26, 12:35 PM - Krishna Renuse: 😭
+3/7/26, 12:35 PM - Krishna Renuse: bhej na
+3/7/26, 12:35 PM - Neeraj Gupta: CNN end term mein aayega
+3/7/26, 12:35 PM - Krishna Renuse: numerical na
+3/7/26, 12:36 PM - Neeraj Gupta: Haa
+3/7/26, 12:36 PM - Neeraj Gupta: <Media omitted>
+3/7/26, 12:36 PM - Neeraj Gupta: <Media omitted>
+3/7/26, 12:36 PM - Neeraj Gupta: <Media omitted>
+3/7/26, 12:36 PM - Neeraj Gupta: <Media omitted>
+3/7/26, 12:36 PM - Neeraj Gupta: <Media omitted>
+3/7/26, 12:36 PM - Neeraj Gupta: <Media omitted>
+3/7/26, 12:37 PM - Neeraj Gupta: <Media omitted>
+3/7/26, 12:37 PM - Neeraj Gupta: <Media omitted>
+3/7/26, 12:44 PM - Krishna Renuse: Itna bada numerical aayega kya
+3/7/26, 12:44 PM - Krishna Renuse: Yahi ek numerical hai na
+3/7/26, 12:46 PM - Neeraj Gupta: Vahi na bc
+3/7/26, 12:47 PM - Neeraj Gupta: 5 mark ke liye mostly ya toh forward pass aayega ya backward dono nhi
+3/7/26, 12:48 PM - Krishna Renuse: yeh bata konse ppt se padhna hai
+3/7/26, 12:48 PM - Krishna Renuse: 1,2,3 na?
+3/7/26, 12:49 PM - Neeraj Gupta: Nhi sirf 1 aur 2 hai
+3/7/26, 12:49 PM - Krishna Renuse: arey par unit 1 aur 2 ke ppt mein pura syllabus nahi hai
+3/7/26, 12:49 PM - Krishna Renuse: 'kyoki ppt purane hai na
+3/7/26, 12:51 PM - Neeraj Gupta: Haa dekha lekin unit 3 CNN hai na uska sirf theory padhna hai
+3/7/26, 12:51 PM - Neeraj Gupta: Numerical nhi
+3/7/26, 12:52 PM - Neeraj Gupta: Toh basically 1 aur 2 pura aur 3rd ka sirf theory
+3/9/26, 1:46 PM - Krishna Renuse: Bhai aaj tere bharose ,
+🫡🫡
+3/9/26, 2:11 PM - Neeraj Gupta: 🙃
+3/9/26, 11:16 PM - Krishna Renuse: bhai \
+3/9/26, 11:16 PM - Krishna Renuse: kya pt hai mc
+3/9/26, 11:16 PM - Krishna Renuse: kya karna hai isme se
+3/9/26, 11:17 PM - Neeraj Gupta: Sab kuch hi karna padega
+3/9/26, 11:17 PM - Krishna Renuse: sab toh numerical type hi hai
+3/9/26, 11:17 PM - Krishna Renuse: theory hai hi nahi
+3/9/26, 11:17 PM - Neeraj Gupta: Haa mostly numerical hi aayenge
+3/9/26, 11:18 PM - Neeraj Gupta: Theory max 2 ya 3 question
+3/9/26, 11:18 PM - Krishna Renuse: theeke
+3/9/26, 11:18 PM - Krishna Renuse: 🫡
+3/10/26, 8:13 AM - Krishna Renuse: Unit 3 ka imp bata bhai kuch
+3/10/26, 8:13 AM - Krishna Renuse: 🙂
+3/10/26, 8:15 AM - Neeraj Gupta: Voh 3 operators Robert Perwitt or Sobel
+3/10/26, 8:15 AM - Neeraj Gupta: Fhir Hougline Transform  Otsu Method
+3/10/26, 8:16 AM - Neeraj Gupta: Region growing algorithm split and merge algorithm
+3/10/26, 8:17 AM - Neeraj Gupta: Thresholding aur uske types
+3/10/26, 8:17 AM - Neeraj Gupta: Bc sab hi imp hai
+3/10/26, 8:17 AM - Krishna Renuse: <Media omitted>
+3/10/26, 8:18 AM - Neeraj Gupta: https://youtu.be/Yd6QISby8kk?si=oVfLGC4A4VtiIC0V
+3/10/26, 8:18 AM - Neeraj Gupta: Yeh karle fix 5 marks ka question hai
+3/10/26, 8:18 AM - Krishna Renuse: Isi ka dekhra bhai
+3/10/26, 8:18 AM - Neeraj Gupta: Sahi hai
+3/10/26, 8:19 AM - Neeraj Gupta: Scoring hai ekdam saare numericals
+3/10/26, 8:19 AM - Krishna Renuse: Vahi
+3/10/26, 8:19 AM - Krishna Renuse: Par bohot hai bhai
+3/10/26, 8:19 AM - Krishna Renuse: Theory se jyaada toh numericals hai
+3/10/26, 8:19 AM - Neeraj Gupta: Haa na
+3/10/26, 8:19 AM - Krishna Renuse: Theke chal padh ab
+3/10/26, 8:19 AM - Neeraj Gupta: Yes
+3/10/26, 8:19 AM - Neeraj Gupta: 🫡
+3/10/26, 9:32 AM - Krishna Renuse: Bhai
+3/10/26, 9:32 AM - Krishna Renuse: Sun
+3/10/26, 9:32 AM - Krishna Renuse: Mid sem 25 marks ka hai na cv ka ?
+3/10/26, 9:35 AM - Neeraj Gupta: Haa bola toh tha mam ne
+3/10/26, 9:37 AM - Neeraj Gupta: Lekin apna last Sem AISA ka bhi same grading tha lekin voh 30 marks ka hua tha paper
+3/10/26, 9:37 AM - Neeraj Gupta: Toh yeh bhi 30 mark ha hoga
+3/10/26, 9:38 AM - Neeraj Gupta: Jo 25 mark mein scale karenge
+3/10/26, 9:44 AM - Krishna Renuse: 15 mein se scale karne vaale hai
+3/10/26, 10:04 AM - Neeraj Gupta: Nhi 25
+3/10/26, 10:05 AM - Krishna Renuse: Dekh paper25 marks ka hai
+3/10/26, 10:05 AM - Krishna Renuse: Vaidehi se bhi pucha
+3/10/26, 10:06 AM - Neeraj Gupta: Meko toh 30 mark ka hi lagra
+3/10/26, 10:06 AM - Neeraj Gupta: Agar last sem jaisa liya toh
+3/10/26, 10:06 AM - Krishna Renuse: Hmm
+3/10/26, 10:06 AM - Krishna Renuse: Dekhte hai
+3/10/26, 10:06 AM - Neeraj Gupta: Haa
+3/10/26, 10:06 AM - Krishna Renuse: Jo bhi aaye likhna toh padega hi
+3/10/26, 10:06 AM - Neeraj Gupta: Vahi
+3/11/26, 8:49 AM - Krishna Renuse: 2nd unit se kya karna hai bhai
+3/11/26, 8:51 AM - Neeraj Gupta: NLP pipeline hai ekh
+3/11/26, 8:51 AM - Neeraj Gupta: Uske baad sab tokenization stemming lemmatization
+3/11/26, 8:52 AM - Neeraj Gupta: Pos tagging NER
+3/11/26, 8:52 AM - Neeraj Gupta: Solving aa sakta inka
+3/11/26, 8:53 AM - Krishna Renuse: 😑
+3/11/26, 8:53 AM - Krishna Renuse: Kaha se karu
+3/11/26, 8:53 AM - Krishna Renuse: Yt channel pata kya koi
+3/11/26, 8:54 AM - Neeraj Gupta: Nhi mein toh ppt se hi karra
+3/11/26, 8:55 AM - Krishna Renuse: Ok
+3/11/26, 10:21 AM - Krishna Renuse: Tune vo parsing tree kiya na
+3/11/26, 10:21 AM - Neeraj Gupta: Vahi karra hu
+3/11/26, 10:21 AM - Neeraj Gupta: Most probably aayega ispe question
+3/11/26, 10:22 AM - Krishna Renuse: Vahi bhai
+3/11/26, 10:22 AM - Krishna Renuse: Aasan hai bhai par mera grammar kachha hai
+3/11/26, 10:22 AM - Neeraj Gupta: Same
+3/11/26, 10:22 AM - Krishna Renuse: 😅🥲
+3/11/26, 10:22 AM - Krishna Renuse: 🧜🏻‍♂️
+3/12/26, 9:34 AM - Krishna Renuse: Syllabus khatam hi nahi hora bc
+3/12/26, 9:34 AM - Krishna Renuse: 30 mark ke liye bhai itna
+3/12/26, 9:34 AM - Krishna Renuse: 😭😭
+3/12/26, 9:35 AM - Neeraj Gupta: Vahi na 😭
+3/12/26, 9:35 AM - Krishna Renuse: Bhai 2nd unit toh 🫡☠️
+3/12/26, 9:36 AM - Neeraj Gupta: Main toh shuru bhi nhi kiya 1st pe hi atka hu
+3/12/26, 9:40 AM - Krishna Renuse: Mein shuru kar raha first
+3/12/26, 9:40 AM - Krishna Renuse: 2nd toh nahi hora
+3/12/26, 9:41 AM - Neeraj Gupta: Same
+3/12/26, 9:33 PM - Krishna Renuse: Dsrp codes send kar na boss
+3/12/26, 9:54 PM - Neeraj Gupta: # Assignment No 4
+# Title: Implementation of Linear Regression Model using mtcars Dataset
+
+# Load the inbuilt dataset
+data(mtcars)
+
+# Display first few rows
+head(mtcars)
+
+# Display structure of dataset
+str(mtcars)
+
+# Display summary statistics
+summary(mtcars)
+
+
+# -------------------------------
+# Data Preprocessing
+# -------------------------------
+
+# No missing values in mtcars dataset, but we'll ensure clean data
+# (no rows removed as no NAs are present)
+
+# Display cleaned dataset summary
+summary(mtcars)
+
+
+# -------------------------------
+# Define Variables
+# -------------------------------
+
+# Dependent Variable (Y):
+# mpg -> Miles per gallon (the variable we want to predict)
+
+# Independent Variables (X):
+# wt  -> Weight of the car
+# hp  -> Horsepower
+# cyl -> Number of cylinders
+
+
+# -------------------------------
+# Linear Regression Model (OLS)
+# -------------------------------
+
+# Create Linear Regression Model using lm() function
+model <- lm(mpg ~ wt + hp + cyl, data = mtcars)
+
+# Display model summary
+summary(model)
+
+
+# -------------------------------
+# Model Coefficients
+# -------------------------------
+
+coefficients(model)
+
+
+# -------------------------------
+# Predict Dependent Variable
+# -------------------------------
+
+predicted_values <- predict(model, mtcars)
+
+# Display first few predicted values
+head(predicted_values)
+
+
+# Add predicted values to dataset
+mtcars$Predicted_mpg <- predicted_values
+
+# View dataset with predictions
+head(mtcars)
+
+
+# -------------------------------
+# Evaluation Metrics
+# -------------------------------
+
+# R-squared value
+summary(model)$r.squared
+
+# Adjusted R-squared value
+summary(model)$adj.r.squared
+
+# Residual values
+residuals(model)
+
+
+# -------------------------------
+# Visualization
+# -------------------------------
+
+# Scatter plot between Weight (wt) and Miles per Gallon (mpg)
+plot(mtcars$wt,
+     mtcars$mpg,
+     main = "Miles per Gallon (mpg) vs Weight (wt)",
+     xlab = "Weight",
+     ylab = "Miles per Gallon",
+     col = "blue",
+     pch = 16)
+
+# Add regression line
+abline(lm(mpg ~ wt, data = mtcars),
+      col = "red",
+      lwd = 2)
+
+
+# -------------------------------
+# Regression Equation
+# -------------------------------
+
+cat("Regression Equation:\n")
+cat("mpg =",
+    coefficients(model)[1], "+",
+    coefficients(model)[2], "* wt +",
+    coefficients(model)[3], "* hp +",
+    coefficients(model)[4], "* cyl")
+
+
+# -------------------------------
+# Conclusion
+# -------------------------------
+
+cat("\n\nConclusion:\n")
+cat("In this experiment, a Linear Regression model was implemented using the mtcars dataset in R. ",
+    "The dependent variable was Miles per Gallon (mpg) and the independent variables were Weight (wt), Horsepower (hp), and Number of Cylinders (cyl). ",
+    "The Ordinary Least Squares (OLS) method was used to build the regression model using the lm() function. ",
+    "The model was evaluated using statistical parameters such as R-squared, Adjusted R-squared, and residual analysis. ",
+    "The predicted values of mpg were obtained using the predict() function. ",
+    "Thus, linear regression was successfully implemented to analyze and predict the fuel efficiency of cars based on various features.")
+3/12/26, 9:54 PM - Neeraj Gupta: # Assignment 5
+# Title: Implementation of Logistic Regression using R on mtcars Dataset
+
+# Load inbuilt dataset
+data(mtcars)
+
+# ---------------------------------------------
+# Dependent Variable:
+# am -> Transmission type (0 = Automatic, 1 = Manual)
+
+# Independent Variables:
+# hp -> Horsepower
+# wt -> Weight
+# mpg -> Miles per Gallon
+# ---------------------------------------------
+
+# Logistic Regression Model using Logit Function
+model <- glm(am ~ hp + wt + mpg,
+             data = mtcars,
+             family = binomial(link="logit"))
+
+# Model summary
+summary(model)
+
+# ---------------------------------------------
+# Odds Ratio
+# ---------------------------------------------
+
+exp(coef(model))
+
+# ---------------------------------------------
+# Predict probabilities
+# ---------------------------------------------
+
+predicted_prob <- predict(model, type="response")
+
+head(predicted_prob)
+
+# Convert probabilities into class labels
+predicted_class <- ifelse(predicted_prob > 0.5, 1, 0)
+
+# Confusion Matrix
+table(Predicted = predicted_class, Actual = mtcars$am)
+
+# ---------------------------------------------
+# Deviance and Pseudo R2
+# ---------------------------------------------
+
+install.packages("pscl")
+library(pscl)
+
+pR2(model)
+
+# ---------------------------------------------
+# ROC Curve
+# ---------------------------------------------
+
+install.packages("pROC")
+library(pROC)
+
+roc_curve <- roc(mtcars$am, predicted_prob)
+
+plot(roc_curve, col="blue", main="ROC Curve for Logistic Regression Model")
+
+# AUC value
+auc(roc_curve)
+
+# --------------------------------------------------
+# Conclusion:
+# In this assignment, we implemented Logistic Regression
+# using the mtcars dataset in R. We built a classification
+# model using the logit function to predict whether a car 
+# has a manual or automatic transmission based on 
+# horsepower, weight, and miles per gallon. 
+# We evaluated the model's performance using statistical 
+# measures like the Odds Ratio, Deviance, Pseudo R², 
+# Confusion Matrix, and ROC Curve. The AUC value provides 
+# a good indication of the model's performance in distinguishing
+# between the two transmission types.
+# --------------------------------------------------
+3/12/26, 10:24 PM - Neeraj Gupta: Kal kab aana hai
+3/12/26, 10:25 PM - Neeraj Gupta: Seminar toh nhi hai toh 10.45 direct
+3/12/26, 10:29 PM - Krishna Renuse: 11
+3/12/26, 10:29 PM - Krishna Renuse: Lca <This message was edited>
+3/12/26, 10:29 PM - Krishna Renuse: Lecture nahi hai shayad kal
+3/12/26, 10:30 PM - Neeraj Gupta: Acha
+3/14/26, 11:08 PM - Krishna Renuse: <Media omitted>
+3/14/26, 11:08 PM - Krishna Renuse: Download karke ek rupaye bhej bhai 🙂
+3/14/26, 11:09 PM - Neeraj Gupta: Acha
+3/14/26, 11:09 PM - Krishna Renuse: 🙂
+3/14/26, 11:09 PM - Krishna Renuse: Naya aaya bhai
+3/14/26, 11:09 PM - Krishna Renuse: Tu bhi ek do jano ko refer kar de
+3/14/26, 11:09 PM - Krishna Renuse: 5 logo kiya
+3/14/26, 11:09 PM - Krishna Renuse: Aur unhone 3 din payment Kiya toh
+3/14/26, 11:10 PM - Krishna Renuse: 550 rupaye mil jaayege
+3/14/26, 11:10 PM - Neeraj Gupta: Le
+3/14/26, 11:10 PM - Krishna Renuse: Karde mere liye 🙂
+3/14/26, 11:10 PM - Neeraj Gupta: Karta
+3/14/26, 11:10 PM - Krishna Renuse: 💋
+3/14/26, 11:14 PM - Neeraj Gupta: Le teko 1 rupay karke meko 12 mile
+3/14/26, 11:14 PM - Krishna Renuse: Le bete
+3/14/26, 11:14 PM - Krishna Renuse: 😂
+3/14/26, 11:14 PM - Krishna Renuse: Kitna upyog kar sakta hai app ka karle
+3/14/26, 11:14 PM - Krishna Renuse: Ek do hafte mein
+3/14/26, 11:14 PM - Krishna Renuse: Aur fir cashout karle
+3/14/26, 11:14 PM - Neeraj Gupta: Vahi
+3/14/26, 11:14 PM - Neeraj Gupta: Sahi hai
+3/14/26, 11:14 PM - Krishna Renuse: Aisa mauka baar baar nahi aata
+3/16/26, 10:22 AM - Krishna Renuse: DLM ke codes bhejde bhau
+3/16/26, 10:38 AM - Neeraj Gupta: <Media omitted>
+3/16/26, 10:38 AM - Neeraj Gupta: <Media omitted>
+3/16/26, 10:38 AM - Neeraj Gupta: <Media omitted>
+3/16/26, 10:38 AM - Krishna Renuse: Clg mein hai kya
+3/16/26, 10:39 AM - Neeraj Gupta: Nhi ghar pe
+3/16/26, 10:40 AM - Krishna Renuse: Le
+3/16/26, 10:40 AM - Krishna Renuse: Sab ghar par hi hai bc
+3/16/26, 10:40 AM - Neeraj Gupta: Vahi
+3/16/26, 10:50 AM - Krishna Renuse: Bhai
+3/16/26, 10:50 AM - Krishna Renuse: Navi app se aaj aur kal  payment kariyo bhai 🙂
+3/16/26, 10:51 AM - Neeraj Gupta: Acha 😂
+3/16/26, 10:51 AM - Krishna Renuse: 🙂
+3/16/26, 10:51 AM - Krishna Renuse: Kar de bhai
+3/16/26, 10:52 AM - Krishna Renuse: Clg aaraha hai kya
+3/16/26, 10:52 AM - Neeraj Gupta: Nhi koi nhi jara
+3/16/26, 10:52 AM - Neeraj Gupta: Dlm ka kal dekhte lab mein
+3/16/26, 10:53 AM - Krishna Renuse: .🫠
+3/16/26, 10:54 AM - Neeraj Gupta: 1 rupay hi karu na teko
+3/16/26, 10:54 AM - Neeraj Gupta: Kya minimum kuch hai
+3/16/26, 11:18 AM - Krishna Renuse: krishnarenuse@fam pe kariyo
+3/16/26, 11:18 AM - Krishna Renuse: Yaa kise bhi kar sakta hai
+3/16/26, 11:21 AM - Neeraj Gupta: Kar diya 😘
+3/16/26, 11:23 AM - Krishna Renuse: <Media omitted>
+3/17/26, 3:02 PM - Krishna Renuse: Navi app se payment maarde bhai ek
+3/17/26, 3:03 PM - Krishna Renuse: Fir khatam
+3/17/26, 4:28 PM - Neeraj Gupta: Kardiya
+3/17/26, 4:30 PM - Krishna Renuse: <Media omitted>
+3/17/26, 11:04 PM - Krishna Renuse: bhai cv ke viva ka kya padhna hai
+3/17/26, 11:17 PM - Neeraj Gupta: 1. What all operations u performed in lab 1 
+2. Why do we convert bgr to rgb
+3. Why do we convert rgb to Ycrcb, Cmyk, Hsv
+4. Application or use of all the conversions performed 
+5. Properties or difference between grayscale bgr rgb ycrcb cmyk hsv any
+6. Operations performed in lab 2
+7. What is image addition subtraction AND OR XOR NOT operations
+8. Why do we perform it use or applications
+9. What is image cropping resizing and rotation (need application and difference)
+10. Operations performed in lab 3
+11. What is Histogram equalization, AHE, CLAHE 
+12. Explain proper steps involved in Histogram equalization how it is performed step by step
+13. Difference AHE CLAHE which works better and Applications
+14. What is Contrast stretching and brightness enhancement
+3/17/26, 11:18 PM - Krishna Renuse: ❤️
+3/21/26, 10:33 PM - Krishna Renuse: bhai
+3/21/26, 10:33 PM - Krishna Renuse: mpj ke writeups hai kya
+3/21/26, 10:33 PM - Krishna Renuse: 3,4
+3/21/26, 10:34 PM - Neeraj Gupta: Nhi bheje sir ne
+3/21/26, 10:34 PM - Krishna Renuse: ok
+3/21/26, 10:34 PM - Krishna Renuse: aur codes karvaye hai kya
+3/21/26, 10:34 PM - Krishna Renuse: ya nahi?
+3/21/26, 10:34 PM - Neeraj Gupta: Monday sirf project ka hi hoga viva
+3/21/26, 10:34 PM - Neeraj Gupta: Nhi
+3/21/26, 10:37 PM - Krishna Renuse: ok fir
+3/22/26, 10:14 PM - Krishna Renuse: mpj 1st aur 2nd ka code bhej na
+3/22/26, 10:14 PM - Krishna Renuse: a
+3/22/26, 11:25 PM - Neeraj Gupta: Mere github pe hai dekh
+3/22/26, 11:25 PM - Neeraj Gupta: https://github.com/NeerajGupta18/Java-Assignments.git
+3/23/26, 8:36 PM - Krishna Renuse: Dsrp last time ka kya assignment karaya tha hai kya !
+3/23/26, 8:38 PM - Neeraj Gupta: Nhi kiya hi nhi tha kuch
+3/24/26, 4:08 PM - Krishna Renuse: R ke lca marks dekhe kya ?
+3/24/26, 4:14 PM - Neeraj Gupta: Nhi
+3/24/26, 4:14 PM - Krishna Renuse: Clg hi nahi gaya tha kya tu bhi
+3/24/26, 4:14 PM - Neeraj Gupta: Lab kiya tha attend usmein toh bataye nhi
+3/24/26, 4:15 PM - Neeraj Gupta: Gaya tha
+3/24/26, 4:15 PM - Neeraj Gupta: Dlm ka lab nhi kiya kisne bhi
+3/24/26, 4:30 PM - Krishna Renuse: Ohhk
+3/26/26, 10:45 AM - Krishna Renuse: https://chatgpt.com/share/69c4c067-5eec-8320-828a-35149751387d
+3/26/26, 10:46 AM - Krishna Renuse: <Media omitted>
+3/26/26, 10:46 AM - Krishna Renuse: Ollama
+3/26/26, 1:43 PM - Krishna Renuse: assinment 4 ka code bhej de bhai
+3/26/26, 10:55 PM - Krishna Renuse: Bhai ccnlp ka cca 2 mein kya karna hai ?
+3/26/26, 10:56 PM - Neeraj Gupta: Unit 3 4 5 mein se koi topic pe presentation dena hai
+3/26/26, 10:56 PM - Neeraj Gupta: Aur report bhi chahiye shayad usko
+3/26/26, 10:56 PM - Krishna Renuse: Ok
+3/26/26, 10:57 PM - Neeraj Gupta: Format bhejegi baad mein
+3/26/26, 10:57 PM - Neeraj Gupta: Filal sirf topic final karna hai Saturday tak
+3/26/26, 10:57 PM - Krishna Renuse: Ok
+3/27/26, 9:37 PM - Krishna Renuse: CV ka 6th code send kar na
+3/27/26, 9:40 PM - Neeraj Gupta: <Media omitted>
+3/27/26, 9:40 PM - Neeraj Gupta: Image change kardiyo bas
+3/27/26, 9:40 PM - Krishna Renuse: 🫡
+3/28/26, 8:20 PM - Krishna Renuse: CV ka 7th bhej de bhai
+3/28/26, 8:20 PM - Krishna Renuse: 🙂
+3/28/26, 8:33 PM - Neeraj Gupta: <Media omitted>
+3/28/26, 8:34 PM - Krishna Renuse: CCA 2 ke topics bhej na
+3/28/26, 8:35 PM - Neeraj Gupta: Konse
+3/28/26, 8:35 PM - Krishna Renuse: Vahi puchra
+3/28/26, 8:35 PM - Krishna Renuse: Kya bharna hai
+3/28/26, 8:35 PM - Neeraj Gupta: Unit 3 4 5 mein se dekh le
+3/29/26, 6:21 PM - Krishna Renuse: Neeraj sir
+3/29/26, 6:21 PM - Krishna Renuse: Kal mpj ka achhe se karke aana
+3/29/26, 6:21 PM - Krishna Renuse: Tu mein aur soham hi hai bas dikhane ko
+3/29/26, 6:21 PM - Krishna Renuse: Pratiyush nahi hai
+3/29/26, 6:21 PM - Krishna Renuse: Aur pathrikar bhi nahi hai
+3/29/26, 6:23 PM - Neeraj Gupta: Bhai meko literally nhi aata hai kuch
+3/29/26, 6:23 PM - Krishna Renuse: 😭
+3/29/26, 6:23 PM - Krishna Renuse: Pratiyush ka calfus ka round hai kal
+3/29/26, 6:23 PM - Krishna Renuse: Aur pathrikar toh pune mein hi nahi hai
+3/29/26, 6:23 PM - Neeraj Gupta: Bina pratiyush ke toh mushkil hi hoga
+3/29/26, 6:23 PM - Krishna Renuse: Par bhai ye bata
+3/29/26, 6:24 PM - Krishna Renuse: Sir ne assignment 3,4 ka code karaya kya class mein ?
+3/29/26, 6:24 PM - Neeraj Gupta: Apan bhi nhi jate kal phir aur kya
+3/29/26, 6:24 PM - Krishna Renuse: Isliye tujhe bola
+3/29/26, 6:24 PM - Neeraj Gupta: Nhi
+3/29/26, 6:24 PM - Krishna Renuse: Usse bhi abhi pata chala uska round hai
+3/29/26, 6:25 PM - Neeraj Gupta: Thike na kal nhi dikhate aur kya
+3/29/26, 6:30 PM - Krishna Renuse: Mpj likha rahega toh bhej na
+3/29/26, 6:30 PM - Krishna Renuse: Aur SEM bhi
+3/29/26, 6:32 PM - Neeraj Gupta: Mpj likhunga abhi sem ka hogaya bhejta voh
+3/29/26, 6:40 PM - Krishna Renuse: Ok
+3/29/26, 6:40 PM - Neeraj Gupta: Kal ka kya karneka bol
+3/29/26, 6:41 PM - Krishna Renuse: Tu bata bhai
+3/29/26, 6:41 PM - Neeraj Gupta: Mein toh bolra nhi jaate apan bhi
+3/29/26, 6:41 PM - Krishna Renuse: Hmm
+3/29/26, 6:45 PM - Krishna Renuse: Tuesday bhi dikha sakte
+3/29/26, 6:45 PM - Krishna Renuse: B2 ke lab mein sir se puchke
+3/29/26, 6:52 PM - Neeraj Gupta: Aree Tuesday ko mein nhi hu
+3/29/26, 6:54 PM - Krishna Renuse: 🙂😑
+3/29/26, 7:20 PM - Krishna Renuse: Bhai fir kab dikhayenge project
+3/29/26, 7:21 PM - Neeraj Gupta: Wed Thu ya Fri sir se baat karke
+3/29/26, 7:35 PM - Krishna Renuse: Par usse bolenge kya ki kyon nahi aaye
+3/29/26, 7:35 PM - Krishna Renuse: Kal late aa thoda kyoki vaise bhi bohot time leta hai vo
+3/29/26, 9:23 PM - Neeraj Gupta: Lekin gaye toh usko pura project karna padega explain jo possible hi nhi
+3/29/26, 9:24 PM - Neeraj Gupta: Isse acha jinka bachega unko voh next week bolega toh tabhi dikhate
+3/29/26, 9:27 PM - Krishna Renuse: Hmm theeke fir
+3/30/26, 12:13 AM - Neeraj Gupta: Bhai kal incase pratiyush ki calfus ke naam pe attendance lage toh mera bhi yahi bol ke attendance laga diyo🙏
+3/30/26, 12:14 AM - Neeraj Gupta: Mein kal nhi aata clg aur project ka nipta ta hu sab kaam
+3/30/26, 12:14 AM - Krishna Renuse: Mein khud nahi jaa raha
+3/30/26, 12:15 AM - Krishna Renuse: 😂
+3/30/26, 12:15 AM - Neeraj Gupta: Le 😂
+3/30/26, 12:15 AM - Krishna Renuse: Chill kar bhai
+3/30/26, 12:15 AM - Krishna Renuse: Is sem attendance ke liye nahi kuch hoga itna
+3/30/26, 12:15 AM - Krishna Renuse: Apni vaise bhi achhia hai
+3/30/26, 12:15 AM - Neeraj Gupta: Haa voh toh hai
+3/30/26, 12:19 PM - Krishna Renuse: Mpj mein kuch nahi hua bhai
+3/30/26, 12:19 PM - Krishna Renuse: 😂
+3/30/26, 12:20 PM - Neeraj Gupta: Le khali fukat mera 93 se 83 ho gaya attendance 🙃
+3/30/26, 12:21 PM - Krishna Renuse: Kya karega bhai attendance ka
+3/30/26, 12:21 PM - Krishna Renuse: Ek mahina hi baaki hai clg ja
+3/30/26, 12:21 PM - Neeraj Gupta: Vahi toh abhi pura attend karna padega
+3/30/26, 3:40 PM - Krishna Renuse: 
+3/30/26, 3:43 PM - Krishna Renuse: https://chatgpt.com/share/69c4c067-5eec-8320-828a-35149751387d

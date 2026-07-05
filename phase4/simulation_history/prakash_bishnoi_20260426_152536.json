@@ -1,0 +1,14 @@
+{
+  "recipient_name": "Prakash Bishnoi",
+  "draft_message": "aur bhai kya kar raha hai ",
+  "friction_score": 2,
+  "friction_level": "low",
+  "alerts": [],
+  "predicted_reaction": "Bhai, mast chal raha hai! Tu bata, kya scene hai? 😎",
+  "emotional_impact": "Friendly and upbeat, keeps the conversation light.",
+  "knowledge_gap_flags": [],
+  "rewritten_message": "aur bhai kya kar raha hai? 😄",
+  "rewrite_explanation": "Added a question mark and a smiling emoji to match Prakash's preferred informal, emoji‑rich style while keeping the message brief and friendly.",
+  "send_recommendation": "send",
+  "simulated_at": "2026-04-26T15:25:36.892567"
+}

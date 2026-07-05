@@ -1,0 +1,31 @@
+{
+  "recipient_name": "Neeraj Gupta",
+  "draft_message": "are you done with the research paper work",
+  "friction_score": 5,
+  "friction_level": "medium",
+  "alerts": [
+    {
+      "alert_type": "vague_instruction",
+      "severity": "medium",
+      "phrase_flagged": "are you done with the research paper work",
+      "explanation": "Neeraj prefers clear, concrete requests with a deadline; this phrasing is ambiguous and doesn't acknowledge his effort or time pressure.",
+      "suggestion": "Add a specific deadline and a brief acknowledgment of his work."
+    },
+    {
+      "alert_type": "assumption",
+      "severity": "low",
+      "phrase_flagged": "research paper work",
+      "explanation": "The sender assumes Neeraj is handling the research paper, which may not be his primary focus (coding tasks).",
+      "suggestion": "Confirm that this is his current responsibility."
+    }
+  ],
+  "predicted_reaction": "Hey, thoda busy hoon abhi, but I’ll try to wrap it up by 11 am. 👍",
+  "emotional_impact": "He feels a mild push to act quickly but appreciates the informal tone and deadline clarity.",
+  "knowledge_gap_flags": [
+    "assumes Neeraj is working on the research paper"
+  ],
+  "rewritten_message": "Hey Neeraj, great job on the code earlier! 😊 Can you finish the research paper work by 11 am today? Thanks!",
+  "rewrite_explanation": "Added a friendly greeting and brief praise to acknowledge his effort, specified the 11 am deadline to give clear urgency, kept the tone very casual with an emoji, and retained short informal language.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-30T07:23:57.068903"
+}

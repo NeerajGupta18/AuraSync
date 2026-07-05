@@ -1,0 +1,95 @@
+{
+  "recipient_name": "Mummyy❤️",
+  "user_alias": "Neeraj Gupta",
+  "generated_at": "2026-04-01T18:52:53.562640",
+  "source_message_count": 467,
+  "source_date_range": [
+    "2023-04-10",
+    "2026-01-04"
+  ],
+  "confidence": "medium",
+  "formality": {
+    "level": "very_casual",
+    "uses_slang": true,
+    "uses_emoji": true,
+    "avg_message_length": "short",
+    "preferred_greeting": null
+  },
+  "emotional": {
+    "known_stressors": [
+      "delays in arrival",
+      "not receiving a call or message",
+      "uncertainty about timing",
+      "health/medication coordination"
+    ],
+    "positive_triggers": [
+      "receiving food or groceries",
+      "clear timing confirmations",
+      "being called directly",
+      "successful delivery of items"
+    ],
+    "sensitivity_notes": [
+      "high sensitivity to punctuality and health instructions",
+      "expresses irritation when plans are unclear or late",
+      "uses angry emoji when frustrated"
+    ],
+    "current_mood_context": "appears mildly stressed about coordinating travel, food, and medication while trying to keep things moving smoothly"
+  },
+  "interests": {
+    "primary_interests": [
+      "health/medication details",
+      "food and grocery logistics",
+      "travel timing and coordination",
+      "family care"
+    ],
+    "academic_or_work_context": null,
+    "recurring_topics": [
+      "medicine dosage schedules",
+      "arrival times",
+      "food items to bring",
+      "phone calls/messages"
+    ]
+  },
+  "communication": {
+    "responds_well_to": [
+      "direct calls",
+      "clear short instructions",
+      "specific timing requests",
+      "simple Hindi‑English prompts"
+    ],
+    "dislikes": [
+      "vague or delayed replies",
+      "missing calls",
+      "unclear timing",
+      "formal or lengthy language"
+    ],
+    "typical_response_speed": "fast",
+    "multi_message_sender": true
+  },
+  "knowledge": {
+    "assumed_shared_knowledge": [
+      "common Indian medication names (Sinarest, Calpol, Clavum)",
+      "local places in Pune",
+      "family roles (papa, jiju)"
+    ],
+    "recipient_specific_knowledge": [
+      "Neeraj's schedule, location, and items he needs to bring",
+      "specific household tasks (bringing bread, pav)"
+    ],
+    "potential_knowledge_gaps": [
+      "formal business terminology",
+      "technical or academic subjects not related to daily logistics"
+    ]
+  },
+  "one_line_summary": "A highly informal, task‑focused communicator who juggles health instructions, food logistics and timing, using short Hindi‑English bursts and emojis.",
+  "dos": [
+    "Use short, direct sentences in Hindi‑English mix",
+    "Mention exact times and required items",
+    "Respond promptly with a call or brief reply"
+  ],
+  "donts": [
+    "Be vague about timing or expectations",
+    "Delay responses or ignore call requests",
+    "Use overly formal or lengthy language"
+  ]
+}

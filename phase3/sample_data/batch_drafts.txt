@@ -1,0 +1,21 @@
+# AuraSync Phase 3 — Sample batch drafts for Arjun Mehta
+# Lines starting with # are comments and will be skipped.
+# One draft message per line.
+
+# HIGH friction — demanding, no empathy, uses urgency
+Send me your architecture notes immediately so I can study.
+
+# MEDIUM friction — better but still no acknowledgment of stress
+Hey can you share your notes for the architecture module?
+
+# LOW friction — casual, empathetic, collaborative
+Hey man, I know you're swamped but when you get a sec, could you share the architecture notes? No rush at all.
+
+# HIGH friction — wrong topic, assumes knowledge
+Can you explain the architecture module details to me right now?
+
+# LOW friction — references shared interest, feels natural
+Bro after the match tonight, could you share those architecture notes? Would really help me out.
+
+# HIGH friction — formal, cold, transactional
+Dear Arjun, I require the architecture module notes at your earliest convenience.

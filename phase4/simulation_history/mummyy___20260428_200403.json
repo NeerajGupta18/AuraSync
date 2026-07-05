@@ -1,0 +1,22 @@
+{
+  "recipient_name": "Mummyy❤️",
+  "draft_message": "I reached college mom",
+  "friction_score": 3,
+  "friction_level": "low",
+  "alerts": [
+    {
+      "alert_type": "vague_message",
+      "severity": "low",
+      "phrase_flagged": "I reached college",
+      "explanation": "Mummyy❤️ prefers clear, contextual updates in a mix of Hindi and English; the phrase is short but lacks the casual tone and emoji she expects.",
+      "suggestion": "Add Hindi words and an emoji for a friendlier, clearer update."
+    }
+  ],
+  "predicted_reaction": "Thanks, beta! 😊",
+  "emotional_impact": "She feels reassured and happy about the quick status update.",
+  "knowledge_gap_flags": [],
+  "rewritten_message": "College pahunch gaya, Mom 😊",
+  "rewrite_explanation": "Switched to a Hindi‑English mix, added a smiling emoji, and kept it concise to match her casual style and love for emojis.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-28T20:04:03.131793"
+}

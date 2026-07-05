@@ -1,0 +1,31 @@
+{
+  "recipient_name": "Krishna Renuse",
+  "draft_message": "pussy",
+  "friction_score": 9,
+  "friction_level": "high",
+  "alerts": [
+    {
+      "alert_type": "tone",
+      "severity": "high",
+      "phrase_flagged": "pussy",
+      "explanation": "The word is vulgar and unrelated to the coding context; Krishna will find it offensive and unprofessional.",
+      "suggestion": "Replace with a friendly greeting or a clear request about the code."
+    },
+    {
+      "alert_type": "emotional_trigger",
+      "severity": "high",
+      "phrase_flagged": "pussy",
+      "explanation": "Krishna is stressed about a deadline; a vulgar term will increase frustration rather than help.",
+      "suggestion": "Use a supportive, deadline‑aware tone."
+    }
+  ],
+  "predicted_reaction": "Yaar, yeh kya? Yeh shabd bilkul theek nahi hai. Main abhi bhi deadline ke liye focused hoon, isse mujhe aur stress ho gaya.",
+  "emotional_impact": "The message feels disrespectful and will likely upset Krishna, adding to their stress.",
+  "knowledge_gap_flags": [
+    "sender assumes vulgar slang is acceptable in a professional peer context"
+  ],
+  "rewritten_message": "Hey, can you quickly check my code? Need it working before 11 o’clock. Badiya!",
+  "rewrite_explanation": "Removed the vulgar term, added a clear, concise request, acknowledged the 11 o’clock deadline, and used informal Hindi‑English mix with a friendly tone.",
+  "send_recommendation": "reconsider",
+  "simulated_at": "2026-04-28T20:10:02.863936"
+}

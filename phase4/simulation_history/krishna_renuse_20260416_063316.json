@@ -1,0 +1,24 @@
+{
+  "recipient_name": "Krishna Renuse",
+  "draft_message": "Kaisa hai tu",
+  "friction_score": 3,
+  "friction_level": "low",
+  "alerts": [
+    {
+      "alert_type": "urgency",
+      "severity": "medium",
+      "phrase_flagged": null,
+      "explanation": "The message is just a greeting and ignores Krishna's pressing 11 o’clock deadline, which may be seen as inattentive to his current stress.",
+      "suggestion": "Add a brief reference to the deadline and a clear request for help."
+    }
+  ],
+  "predicted_reaction": "Bhai, thoda casual lag raha hai, par mujhe abhi code ka kaam finish karna hai, jaldi se bata de kya chahiye.",
+  "emotional_impact": "Neutral to slightly frustrating because it doesn't address his urgent need.",
+  "knowledge_gap_flags": [
+    "assumes recipient knows the context and deadline without stating it"
+  ],
+  "rewritten_message": "Hey, kaise ho? 11 baje tak code submit karna hai, thoda help karoge? 🙏",
+  "rewrite_explanation": "Kept the informal Hindi‑English mix and added an emoji, but included a direct reference to the 11 o’clock deadline and a clear request for help, matching Krishna's need for concise, urgent communication.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-16T06:33:16.594642"
+}

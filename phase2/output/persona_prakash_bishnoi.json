@@ -1,0 +1,97 @@
+{
+  "recipient_name": "Prakash Bishnoi",
+  "user_alias": "Neeraj Gupta",
+  "generated_at": "2026-04-01T19:11:52.678461",
+  "source_message_count": 5169,
+  "source_date_range": [
+    "2023-09-10",
+    "2026-01-04"
+  ],
+  "confidence": "medium",
+  "formality": {
+    "level": "very_casual",
+    "uses_slang": true,
+    "uses_emoji": true,
+    "avg_message_length": "short",
+    "preferred_greeting": "Hi"
+  },
+  "emotional": {
+    "known_stressors": [
+      "health issues (cold, chest pain, weak voice)",
+      "academic workload (assignments, exams, project deadlines)",
+      "financial urgency (need for 25k cash)",
+      "social conflict (tension with friends, group project pressure)",
+      "travel/attendance pressure"
+    ],
+    "positive_triggers": [
+      "friendship banter",
+      "congratulations on match wins",
+      "thanks and appreciation",
+      "light‑hearted emojis"
+    ],
+    "sensitivity_notes": [
+      "reacts strongly when asked to go to college or when health is mentioned",
+      "quickly shares frustration about peers",
+      "needs reassurance when financial or health stress is present"
+    ],
+    "current_mood_context": "He appears stressed about assignments, health and money but maintains a casual, joking tone."
+  },
+  "interests": {
+    "primary_interests": [
+      "engineering coursework (physics, DSA, DBMS, DRDO project)",
+      "mini‑projects and placements",
+      "gaming/match watching",
+      "social interaction with friends"
+    ],
+    "academic_or_work_context": "College engineering studies and related project work",
+    "recurring_topics": [
+      "assignment submission",
+      "project uploads",
+      "exam timetables",
+      "health updates",
+      "financial requests",
+      "friend banter"
+    ]
+  },
+  "communication": {
+    "responds_well_to": [
+      "casual friendly banter",
+      "direct requests for notes or PDFs",
+      "expressions of gratitude"
+    ],
+    "dislikes": [
+      "formal pressure to attend college",
+      "repetitive nagging",
+      "critical or harsh language"
+    ],
+    "typical_response_speed": "fast",
+    "multi_message_sender": true
+  },
+  "knowledge": {
+    "assumed_shared_knowledge": [
+      "college schedule and exam dates",
+      "project details (DRDO, mini‑projects)",
+      "group members (Rishav, etc.)",
+      "assignment submission process on Google Classroom"
+    ],
+    "recipient_specific_knowledge": [
+      "Neeraj's viva status",
+      "Neeraj's availability for meeting"
+    ],
+    "potential_knowledge_gaps": [
+      "formal financial transaction procedures",
+      "formal academic documentation"
+    ]
+  },
+  "one_line_summary": "A very casual, slang‑heavy student who juggles coursework, projects, health and money worries, communicating in short, emoji‑spiced bursts.",
+  "dos": [
+    "Use informal, friendly language",
+    "Be concise and offer concrete help (notes, PDFs, project advice)",
+    "Acknowledge his health and financial stress"
+  ],
+  "donts": [
+    "Use formal or overly polite tone",
+    "Pressure him to attend college or meet deadlines harshly",
+    "Ignore his health or financial concerns"
+  ]
+}

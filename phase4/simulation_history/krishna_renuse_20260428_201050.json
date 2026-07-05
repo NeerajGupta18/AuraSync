@@ -1,0 +1,36 @@
+{
+  "recipient_name": "Krishna Renuse",
+  "draft_message": "lick my ass",
+  "friction_score": 10,
+  "friction_level": "critical",
+  "alerts": [
+    {
+      "alert_type": "tone",
+      "severity": "high",
+      "phrase_flagged": "lick my ass",
+      "explanation": "Krishna expects casual, friendly, coding‑related talk. This phrase is vulgar, unrelated, and likely to be seen as disrespectful.",
+      "suggestion": "Remove the vulgar phrase and replace with a clear, polite request."
+    },
+    {
+      "alert_type": "assumption",
+      "severity": "medium",
+      "phrase_flagged": "lick my ass",
+      "explanation": "The sender assumes humor or familiarity that Krishna does not share; it ignores his current stress about a deadline.",
+      "suggestion": "Focus on the task at hand and acknowledge the deadline."
+    },
+    {
+      "alert_type": "emotional_trigger",
+      "severity": "high",
+      "phrase_flagged": "lick my ass",
+      "explanation": "Vulgar language can trigger annoyance or discomfort, especially when Krishna is already stressed.",
+      "suggestion": "Use respectful, informal language."
+    }
+  ],
+  "predicted_reaction": "Yaar, yeh bilkul bekaar aur disrespectful hai. Main isse ignore kar dunga, deadline pe dhyan dena hai.",
+  "emotional_impact": "Krishna feels offended and irritated, which adds to his stress.",
+  "knowledge_gap_flags": [],
+  "rewritten_message": "Hey, kya aap mujhe Tutorial 9 ke code snippet mein help kar sakte ho? 11 baje tak submit karna hai, badiya response milega toh badiya!",
+  "rewrite_explanation": "Removed vulgar content, added a polite greeting, stated the specific request, acknowledged the 11 o’clock deadline, and used a short Hindi‑English mix with a friendly tone.",
+  "send_recommendation": "reconsider",
+  "simulated_at": "2026-04-28T20:10:50.480025"
+}

@@ -1,0 +1,48 @@
+{
+  "recipient_name": "Arjun Mehta",
+  "user_alias": "You",
+  "generated_at": "2024-01-16T18:00:00",
+  "source_message_count": 56,
+  "source_date_range": ["2024-01-12", "2024-01-16"],
+  "confidence": "high",
+  "one_line_summary": "Casual, cricket-loving CS student who communicates best with empathy, humour, and zero pressure.",
+  "formality": {
+    "level": "casual",
+    "uses_slang": true,
+    "uses_emoji": true,
+    "avg_message_length": "short",
+    "preferred_greeting": "Hey bro"
+  },
+  "emotional": {
+    "known_stressors": ["assignment deadlines", "exam pressure", "project proposal rejections", "unpredictable professors"],
+    "positive_triggers": ["cricket matches", "good exam results", "deadlines being extended", "friends helping him study"],
+    "sensitivity_notes": ["dislikes demanding or urgent language", "responds poorly when pressured", "appreciates being checked on when stressed"],
+    "current_mood_context": "Currently stressed about multiple college submissions and a rejected project proposal."
+  },
+  "interests": {
+    "primary_interests": ["cricket", "computer science", "sports analytics", "networking concepts"],
+    "academic_or_work_context": "Final-year CS student with heavy assignment load and upcoming exams.",
+    "recurring_topics": ["assignments", "exams", "cricket", "professors", "deadlines", "canteen", "chai"]
+  },
+  "communication": {
+    "responds_well_to": ["casual tone and slang", "humour and lightness", "empathy before asking", "shared references like cricket", "collaborative framing"],
+    "dislikes": ["demanding language", "urgency without acknowledgment", "long formal messages", "being given orders"],
+    "typical_response_speed": "fast",
+    "multi_message_sender": true
+  },
+  "knowledge": {
+    "assumed_shared_knowledge": ["their shared courses", "cricket rules and current players", "campus layout and canteen", "mutual professors"],
+    "recipient_specific_knowledge": ["architecture module notes", "specific assignment details", "his own project proposal topic"],
+    "potential_knowledge_gaps": ["user may not know the exact deadline Arjun is under", "user may not know the project proposal was rejected a third time"]
+  },
+  "dos": [
+    "Use casual language and acknowledge his stress before making any request",
+    "Frame requests as collaborative — 'we' not 'me vs you'",
+    "Reference shared interests like cricket to lighten the tone"
+  ],
+  "donts": [
+    "Use demanding or urgent language like 'immediately' or 'right now'",
+    "Make requests without first acknowledging his current workload",
+    "Send long formal messages — keep it short and casual"
+  ]
+}

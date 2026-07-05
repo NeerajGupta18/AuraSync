@@ -1,0 +1,31 @@
+{
+  "recipient_name": "Mummyy❤️",
+  "draft_message": "Reached",
+  "friction_score": 8,
+  "friction_level": "high",
+  "alerts": [
+    {
+      "alert_type": "vague_message",
+      "severity": "high",
+      "phrase_flagged": "Reached",
+      "explanation": "Mummyy❤️ finds single-word updates unclear; they need context and a friendly tone.",
+      "suggestion": "Add what you reached and a quick emoji."
+    },
+    {
+      "alert_type": "missing_emoji",
+      "severity": "medium",
+      "phrase_flagged": null,
+      "explanation": "Emojis are a positive trigger for Mummyy❤️ and signal casual friendliness.",
+      "suggestion": "Include a relevant emoji like 🙌 or 😊."
+    }
+  ],
+  "predicted_reaction": "Bhai, bas ‘Reached’? Thoda aur batao 🙃",
+  "emotional_impact": "Confusion and slight irritation due to lack of detail.",
+  "knowledge_gap_flags": [
+    "sender assumes recipient knows which task ‘Reached’ refers to"
+  ],
+  "rewritten_message": "Main aa gaya/aa gayi! 🙌 Ab next step kya? 😊",
+  "rewrite_explanation": "Added Hindi‑English mix, clarified the action, included emojis, and asked for the next step to keep the conversation flowing.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-28T20:03:16.701942"
+}

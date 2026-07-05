@@ -1,0 +1,38 @@
+{
+  "recipient_name": "Rashi Agarwal",
+  "draft_message": "Aaj badminton khelne chale kya",
+  "simulated_at": "2026-04-05T11:55:31.303425",
+  "friction_score": 4,
+  "friction_level": "medium",
+  "alerts": [
+    {
+      "alert_type": "tone",
+      "severity": "low",
+      "phrase_flagged": "Aaj badminton khelne chale kya",
+      "explanation": "The message is missing the casual greeting and emojis Raashiii💜 expects, making it feel a bit flat.",
+      "suggestion": "Add a greeting like \"Broo!\" and some emojis."
+    },
+    {
+      "alert_type": "assumption",
+      "severity": "medium",
+      "phrase_flagged": "badminton",
+      "explanation": "It assumes Raashiii💜 is up for badminton right now, but she’s anxious about upcoming exams and may prefer a lower‑key plan.",
+      "suggestion": "Offer a relaxed vibe or ask if she’s up for it, e.g., \"koi light plan?\""
+    },
+    {
+      "alert_type": "urgency",
+      "severity": "low",
+      "phrase_flagged": "Aaj",
+      "explanation": "The timing is vague; Raashiii💜 likes clear, quick prompts.",
+      "suggestion": "Specify a time like \"aaj shaam ko?\""
+    }
+  ],
+  "predicted_reaction": "Broo, badminton? Cricket ke baad thoda busy hoon, exam stress 😅 but chill kar sakte hain, bol na please!",
+  "emotional_impact": "She feels slightly uncertain but stays engaged because the tone is friendly.",
+  "knowledge_gap_flags": [
+    "Assumes she is free for badminton despite exam pressure"
+  ],
+  "rewritten_message": "Broo! Aaj shaam ko badminton khelne chale? 🎉🏸 Cricket ke baad chill karenge, bol na please! 😜",
+  "rewrite_explanation": "Added the casual greeting \"Broo\", emojis, and a playful slang phrase to match her style. Clarified timing (shaam) and added reassurance that it’s a chill plan after cricket, reducing the assumption about her availability.",
+  "send_recommendation": "revise"
+}

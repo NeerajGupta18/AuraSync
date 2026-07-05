@@ -1,0 +1,22 @@
+{
+  "recipient_name": "Rashi Agarwal",
+  "draft_message": "Today i guess RCB will win the match",
+  "simulated_at": "2026-04-05T11:50:41.054157",
+  "friction_score": 5,
+  "friction_level": "low",
+  "alerts": [
+    {
+      "alert_type": "tone",
+      "severity": "low",
+      "phrase_flagged": "Today i guess RCB will win the match",
+      "explanation": "The message is flat, lacks the enthusiastic, emoji‑rich, slangy style Raashiii💜 expects for cricket talk, so it feels under‑hyped and a bit formal.",
+      "suggestion": "Broo, RCB gonna crush it today! 🔥🏏💜"
+    }
+  ],
+  "predicted_reaction": "Broo, that's kinda meh, need more hype 😅",
+  "emotional_impact": "Slight disappointment due to low excitement.",
+  "knowledge_gap_flags": [],
+  "rewritten_message": "Broo, RCB gonna crush it today! 🔥🏏💜",
+  "rewrite_explanation": "Added a casual greeting and slang, boosted confidence with \"gonna crush it\", and inserted emojis to match Raashiii💜's enthusiastic, emoji‑rich style. The tone is now lively and supportive.",
+  "send_recommendation": "revise"
+}

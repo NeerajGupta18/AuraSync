@@ -1,0 +1,4461 @@
+{
+  "meta": {
+    "user_alias": "Neeraj Gupta",
+    "recipient_name": "Pappaa🤍",
+    "total_messages": 184,
+    "user_message_count": 95,
+    "recipient_message_count": 89,
+    "date_start": "2023-01-11T15:01:00",
+    "date_end": "2026-03-21T14:37:00",
+    "parse_warnings": [
+      "Skipped 184 system/empty message(s)."
+    ]
+  },
+  "statistics": {
+    "total_messages": 184,
+    "total_turns": 109,
+    "duration_days": 1164,
+    "user": {
+      "message_count": 95,
+      "avg_words_per_message": 3.58,
+      "avg_chars_per_message": 18.72,
+      "avg_burst_length": 1.76,
+      "top_words": [
+        "yes",
+        "furniture",
+        "hai",
+        "mein",
+        "only",
+        "nhi",
+        "date",
+        "(file",
+        "attached)",
+        "rickshaw"
+      ]
+    },
+    "recipient": {
+      "message_count": 89,
+      "avg_words_per_message": 5.48,
+      "avg_chars_per_message": 32.74,
+      "avg_burst_length": 1.62,
+      "top_words": [
+        "call",
+        "okay",
+        "pls",
+        "for",
+        "with",
+        "good",
+        "property",
+        "tax",
+        "your",
+        "dear"
+      ]
+    }
+  },
+  "messages": [
+    {
+      "index": 0,
+      "timestamp": "2023-01-11T15:01:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Rs.190000 Debited to A/c ...0056 for NEFT to DR VISHWANATH K UTR BARBU23305078649. Total Bal:Rs.10295.84CR. Avlbl Amt:Rs.10295.84(01-11-2023 14:43:29). Not you? Call 18005700-BOB",
+      "char_count": 178,
+      "word_count": 22
+    },
+    {
+      "index": 1,
+      "timestamp": "2024-09-01T18:36:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Driver.vcf (file attached)",
+      "char_count": 26,
+      "word_count": 3
+    },
+    {
+      "index": 2,
+      "timestamp": "2024-09-01T18:37:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Rickshaw No. 5249",
+      "char_count": 17,
+      "word_count": 3
+    },
+    {
+      "index": 3,
+      "timestamp": "2024-09-01T18:37:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Otp 6046",
+      "char_count": 8,
+      "word_count": 2
+    },
+    {
+      "index": 4,
+      "timestamp": "2024-04-24T11:42:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Aise 10 wires chahiye",
+      "char_count": 21,
+      "word_count": 4
+    },
+    {
+      "index": 5,
+      "timestamp": "2024-04-24T11:42:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Jumping pin wires",
+      "char_count": 17,
+      "word_count": 3
+    },
+    {
+      "index": 6,
+      "timestamp": "2024-11-05T18:51:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "7935048464",
+      "char_count": 10,
+      "word_count": 1
+    },
+    {
+      "index": 7,
+      "timestamp": "2024-06-07T10:09:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Dear Neeraj,OTP for Forget Password is: 182439 Regards,MITWPU",
+      "char_count": 61,
+      "word_count": 8
+    },
+    {
+      "index": 8,
+      "timestamp": "2024-06-07T10:09:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Dear Neeraj,OTP for Forget Password is: 413687 Regards,MITWPU",
+      "char_count": 61,
+      "word_count": 8
+    },
+    {
+      "index": 9,
+      "timestamp": "2024-08-07T17:40:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Uber.vcf (file attached)",
+      "char_count": 24,
+      "word_count": 3
+    },
+    {
+      "index": 10,
+      "timestamp": "2024-07-29T19:00:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Okay 👍",
+      "char_count": 6,
+      "word_count": 2
+    },
+    {
+      "index": 11,
+      "timestamp": "2024-01-08T19:49:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "https://maps.app.goo.gl/u5D8Q7n6csu34Bk77?g_st=aw",
+      "char_count": 49,
+      "word_count": 1
+    },
+    {
+      "index": 12,
+      "timestamp": "2024-09-25T16:20:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Heavy rain come by Ricksaw",
+      "char_count": 26,
+      "word_count": 5
+    },
+    {
+      "index": 13,
+      "timestamp": "2024-09-25T16:20:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Metro mein hu",
+      "char_count": 13,
+      "word_count": 3
+    },
+    {
+      "index": 14,
+      "timestamp": "2024-09-25T16:20:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Kam ho gayi thi barish toh nikal gaya",
+      "char_count": 37,
+      "word_count": 8
+    },
+    {
+      "index": 15,
+      "timestamp": "2024-09-25T16:20:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Arae",
+      "char_count": 4,
+      "word_count": 1
+    },
+    {
+      "index": 16,
+      "timestamp": "2024-09-25T16:43:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Reached home 🏠",
+      "char_count": 14,
+      "word_count": 3
+    },
+    {
+      "index": 17,
+      "timestamp": "2024-09-25T17:18:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Yes",
+      "char_count": 3,
+      "word_count": 1
+    },
+    {
+      "index": 18,
+      "timestamp": "2024-09-30T20:55:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Fees : 1,40,000 Laptop : 1,39,000",
+      "char_count": 33,
+      "word_count": 6
+    },
+    {
+      "index": 19,
+      "timestamp": "2024-03-10T09:34:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Otp",
+      "char_count": 3,
+      "word_count": 1
+    },
+    {
+      "index": 20,
+      "timestamp": "2024-03-10T09:34:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "8051",
+      "char_count": 4,
+      "word_count": 1
+    },
+    {
+      "index": 21,
+      "timestamp": "2024-03-10T09:34:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Amount 120 rupees",
+      "char_count": 17,
+      "word_count": 3
+    },
+    {
+      "index": 22,
+      "timestamp": "2024-04-10T20:25:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Your Acct 056 debited with 140014.16 on Oct04,2024 & A/c XX954 credited. TXN ID-1406083983 . Call 18005700, for any dispute -BOB",
+      "char_count": 128,
+      "word_count": 21
+    },
+    {
+      "index": 23,
+      "timestamp": "2024-04-10T21:24:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Rs.140014.16 transferred from A/c ...0056 to:EBANK:1422954917. Total Bal:Rs.79217.34CR. Avlbl Amt:Rs.79217.34(04-10-2024 20:06:35) - Bank of Baroda",
+      "char_count": 147,
+      "word_count": 15
+    },
+    {
+      "index": 24,
+      "timestamp": "2024-10-20T11:57:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "https://maps.app.goo.gl/Hr7jFfdVfGkoCZ7p6?g_st=aw",
+      "char_count": 49,
+      "word_count": 1
+    },
+    {
+      "index": 25,
+      "timestamp": "2024-10-20T11:57:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "AG furniture Yash furniture Trezure furniture Om furniture Sanjar furniture Furniture Tree Gallery",
+      "char_count": 98,
+      "word_count": 13
+    },
+    {
+      "index": 26,
+      "timestamp": "2024-10-24T10:17:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Call me after reaching",
+      "char_count": 22,
+      "word_count": 4
+    },
+    {
+      "index": 27,
+      "timestamp": "2024-10-24T10:41:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Yes",
+      "char_count": 3,
+      "word_count": 1
+    },
+    {
+      "index": 28,
+      "timestamp": "2024-10-24T16:05:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "While leaving pls call",
+      "char_count": 22,
+      "word_count": 4
+    },
+    {
+      "index": 29,
+      "timestamp": "2024-06-11T12:56:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "100 rs",
+      "char_count": 6,
+      "word_count": 2
+    },
+    {
+      "index": 30,
+      "timestamp": "2024-06-11T12:57:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Yes received",
+      "char_count": 12,
+      "word_count": 2
+    },
+    {
+      "index": 31,
+      "timestamp": "2024-06-11T12:57:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "🤑",
+      "char_count": 1,
+      "word_count": 1
+    },
+    {
+      "index": 32,
+      "timestamp": "2024-03-12T09:22:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "CASIO FX991EX",
+      "char_count": 13,
+      "word_count": 2
+    },
+    {
+      "index": 33,
+      "timestamp": "2024-12-27T16:35:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Ok",
+      "char_count": 2,
+      "word_count": 1
+    },
+    {
+      "index": 34,
+      "timestamp": "2025-03-01T15:08:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Pls give balance union Bank mehek and neeraj",
+      "char_count": 44,
+      "word_count": 8
+    },
+    {
+      "index": 35,
+      "timestamp": "2025-03-01T15:26:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Mera : 8308.79 only",
+      "char_count": 19,
+      "word_count": 4
+    },
+    {
+      "index": 36,
+      "timestamp": "2025-03-01T15:26:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Mehek ka usse puch lo",
+      "char_count": 21,
+      "word_count": 5
+    },
+    {
+      "index": 37,
+      "timestamp": "2025-03-01T15:26:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Why",
+      "char_count": 3,
+      "word_count": 1
+    },
+    {
+      "index": 38,
+      "timestamp": "2025-03-01T15:26:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Pass book send karo",
+      "char_count": 19,
+      "word_count": 4
+    },
+    {
+      "index": 39,
+      "timestamp": "2025-03-01T15:27:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Empty hai passbook",
+      "char_count": 18,
+      "word_count": 3
+    },
+    {
+      "index": 40,
+      "timestamp": "2025-03-01T15:27:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Bharwaya nhi 😜",
+      "char_count": 14,
+      "word_count": 3
+    },
+    {
+      "index": 41,
+      "timestamp": "2025-03-01T15:27:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Fill karo",
+      "char_count": 9,
+      "word_count": 2
+    },
+    {
+      "index": 42,
+      "timestamp": "2025-03-01T15:27:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "No time 😆",
+      "char_count": 9,
+      "word_count": 3
+    },
+    {
+      "index": 43,
+      "timestamp": "2025-03-01T15:27:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Both",
+      "char_count": 4,
+      "word_count": 1
+    },
+    {
+      "index": 44,
+      "timestamp": "2025-03-01T15:28:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Public ke pass time nhi hai ka 😂",
+      "char_count": 32,
+      "word_count": 8
+    },
+    {
+      "index": 45,
+      "timestamp": "2025-03-01T15:28:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Apaka dialogue aap pe hi",
+      "char_count": 24,
+      "word_count": 5
+    },
+    {
+      "index": 46,
+      "timestamp": "2025-03-01T15:28:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Bakwas",
+      "char_count": 6,
+      "word_count": 1
+    },
+    {
+      "index": 47,
+      "timestamp": "2025-03-01T15:28:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Bad joke 😂",
+      "char_count": 10,
+      "word_count": 3
+    },
+    {
+      "index": 48,
+      "timestamp": "2025-03-01T15:29:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Online Kya Kar Raha study karo",
+      "char_count": 30,
+      "word_count": 6
+    },
+    {
+      "index": 49,
+      "timestamp": "2025-03-01T15:30:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Metro mein hu",
+      "char_count": 13,
+      "word_count": 3
+    },
+    {
+      "index": 50,
+      "timestamp": "2025-03-01T15:30:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Okay 👍",
+      "char_count": 6,
+      "word_count": 2
+    },
+    {
+      "index": 51,
+      "timestamp": "2025-03-01T15:31:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "On the way pass book fill Karo pls",
+      "char_count": 34,
+      "word_count": 8
+    },
+    {
+      "index": 52,
+      "timestamp": "2025-03-01T15:31:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Bank bandh ho jayega tab tak",
+      "char_count": 28,
+      "word_count": 6
+    },
+    {
+      "index": 53,
+      "timestamp": "2025-03-01T15:32:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Online",
+      "char_count": 6,
+      "word_count": 1
+    },
+    {
+      "index": 54,
+      "timestamp": "2025-03-01T15:32:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Online kaise",
+      "char_count": 12,
+      "word_count": 2
+    },
+    {
+      "index": 55,
+      "timestamp": "2025-03-01T15:32:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "?",
+      "char_count": 1,
+      "word_count": 1
+    },
+    {
+      "index": 56,
+      "timestamp": "2025-09-01T13:11:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Where are you neeraj",
+      "char_count": 20,
+      "word_count": 4
+    },
+    {
+      "index": 57,
+      "timestamp": "2025-09-01T13:12:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Neeraj Tum kaha ho",
+      "char_count": 18,
+      "word_count": 4
+    },
+    {
+      "index": 58,
+      "timestamp": "2025-09-01T13:14:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Movie nahi gaya",
+      "char_count": 15,
+      "word_count": 3
+    },
+    {
+      "index": 59,
+      "timestamp": "2025-09-01T13:14:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "3.40 ka show jaaunga",
+      "char_count": 20,
+      "word_count": 4
+    },
+    {
+      "index": 60,
+      "timestamp": "2025-09-01T13:15:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Abhi 2 to 3 driving class fhir waha se movie",
+      "char_count": 44,
+      "word_count": 10
+    },
+    {
+      "index": 61,
+      "timestamp": "2025-09-01T13:15:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "😁",
+      "char_count": 1,
+      "word_count": 1
+    },
+    {
+      "index": 62,
+      "timestamp": "2025-09-01T13:15:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Very bad",
+      "char_count": 8,
+      "word_count": 2
+    },
+    {
+      "index": 63,
+      "timestamp": "2025-09-01T13:15:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Bad joke 😂",
+      "char_count": 10,
+      "word_count": 3
+    },
+    {
+      "index": 64,
+      "timestamp": "2025-09-01T13:15:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Bye bye 👋",
+      "char_count": 9,
+      "word_count": 3
+    },
+    {
+      "index": 65,
+      "timestamp": "2025-09-01T13:16:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Fd laya",
+      "char_count": 7,
+      "word_count": 2
+    },
+    {
+      "index": 66,
+      "timestamp": "2025-09-01T13:17:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Very good",
+      "char_count": 9,
+      "word_count": 2
+    },
+    {
+      "index": 67,
+      "timestamp": "2025-01-16T16:45:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "RTGS done",
+      "char_count": 9,
+      "word_count": 2
+    },
+    {
+      "index": 68,
+      "timestamp": "2025-01-25T19:34:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "AMT 154",
+      "char_count": 7,
+      "word_count": 2
+    },
+    {
+      "index": 69,
+      "timestamp": "2025-01-25T19:35:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Kar diya",
+      "char_count": 8,
+      "word_count": 2
+    },
+    {
+      "index": 70,
+      "timestamp": "2025-04-02T10:56:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Plz tell your dad to put 40k in your account",
+      "char_count": 44,
+      "word_count": 10
+    },
+    {
+      "index": 71,
+      "timestamp": "2025-04-02T10:56:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Rohan bhaiya ka msg",
+      "char_count": 19,
+      "word_count": 4
+    },
+    {
+      "index": 72,
+      "timestamp": "2025-04-02T10:57:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Ok",
+      "char_count": 2,
+      "word_count": 1
+    },
+    {
+      "index": 73,
+      "timestamp": "2025-02-21T18:50:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "location: https://maps.google.com/?q=18.5190586,73.8607426",
+      "char_count": 58,
+      "word_count": 2
+    },
+    {
+      "index": 74,
+      "timestamp": "2025-02-21T18:50:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "live location shared",
+      "char_count": 20,
+      "word_count": 3
+    },
+    {
+      "index": 75,
+      "timestamp": "2025-03-19T10:22:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Call maa and baba when free",
+      "char_count": 27,
+      "word_count": 6
+    },
+    {
+      "index": 76,
+      "timestamp": "2025-03-19T12:32:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Okay",
+      "char_count": 4,
+      "word_count": 1
+    },
+    {
+      "index": 77,
+      "timestamp": "2025-03-26T15:16:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "🏏 *IPL* *** MI vs KKR *** Date - 31st March, monday 7.30pm 📍 Venue: Wankhede stadium, Mumbai 🏟️ 🎟️ Tickets available Divecha L 3 @5500 Dilip L3 @4750 Divecha L1 @6000 Divecha L2 @6500 Dilip L1 (fanzone with mi jersey) @5999rs Mca stand @7500 📲 DM Ritu Agrawal *8600210910* now to secure yours before they sell out!",
+      "char_count": 314,
+      "word_count": 58
+    },
+    {
+      "index": 78,
+      "timestamp": "2025-03-26T15:20:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Nhi chahiye",
+      "char_count": 11,
+      "word_count": 2
+    },
+    {
+      "index": 79,
+      "timestamp": "2025-03-26T15:20:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Only and only RCB❤️",
+      "char_count": 19,
+      "word_count": 4
+    },
+    {
+      "index": 80,
+      "timestamp": "2025-03-26T15:21:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "😇😂😅🤣🥲",
+      "char_count": 5,
+      "word_count": 1
+    },
+    {
+      "index": 81,
+      "timestamp": "2025-03-04T18:25:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "202 rupees",
+      "char_count": 10,
+      "word_count": 2
+    },
+    {
+      "index": 82,
+      "timestamp": "2025-04-04T10:37:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "🏏 *IPL* MI vs RCB 7th april, Monday, 7.30pm Wankhede stadium 🏟️ Sachin l3 @6999rs Dilip l3 @6999rs Dilip l1 fanzone with mi jersey @9999rs Vijaymerchnt l2 @7499rs Vijaymerchnt l1 @6500rs Sachin l2 with food n beverages @19999rs Garware l3 with food n beverages @19999rs 📲 DM Ritu Agrawal *8600210910* now to secure yours before they sell out!",
+      "char_count": 342,
+      "word_count": 58
+    },
+    {
+      "index": 83,
+      "timestamp": "2025-04-04T10:37:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "🙏🙏",
+      "char_count": 2,
+      "word_count": 1
+    },
+    {
+      "index": 84,
+      "timestamp": "2025-04-15T18:47:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "7083002677",
+      "char_count": 10,
+      "word_count": 1
+    },
+    {
+      "index": 85,
+      "timestamp": "2025-04-25T14:07:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "From Account Opening Date : 25/01/24 To Current Date : 25/04/25",
+      "char_count": 63,
+      "word_count": 11
+    },
+    {
+      "index": 86,
+      "timestamp": "2025-04-25T14:09:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Mehek ka bhi chahiye kya?",
+      "char_count": 25,
+      "word_count": 5
+    },
+    {
+      "index": 87,
+      "timestamp": "2025-04-25T14:09:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Yes",
+      "char_count": 3,
+      "word_count": 1
+    },
+    {
+      "index": 88,
+      "timestamp": "2025-04-25T14:09:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Ok",
+      "char_count": 2,
+      "word_count": 1
+    },
+    {
+      "index": 89,
+      "timestamp": "2025-04-25T14:34:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "From Account Opening Date : 11/06/24 To Current Date : 25/04/25",
+      "char_count": 63,
+      "word_count": 11
+    },
+    {
+      "index": 90,
+      "timestamp": "2025-05-20T10:05:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Dear Taxpayer, Your property tax bill for FY 2025-26 is generated, you can pay your property tax till 30 June and get a discount. Pay online https://propertytax.punecorporation.org/OnlinePay/PROP_DUES_DETAILS.aspx?id=Ty8xLzA5LzA0MTc0MDAz Property Tax Dept, PMC, Pune",
+      "char_count": 266,
+      "word_count": 32
+    },
+    {
+      "index": 91,
+      "timestamp": "2025-05-20T10:05:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Dear Taxpayer, Your property tax bill for FY 2025-26 is generated, you can pay your property tax till 30 June and get a discount. Pay online https://propertytax.punecorporation.org/OnlinePay/PROP_DUES_DETAILS.aspx?id=Ty8xLzA5LzA0MTc0MDAy Property Tax Dept, PMC, Pune",
+      "char_count": 266,
+      "word_count": 32
+    },
+    {
+      "index": 92,
+      "timestamp": "2025-05-26T10:08:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "7720077836",
+      "char_count": 10,
+      "word_count": 1
+    },
+    {
+      "index": 93,
+      "timestamp": "2025-05-26T10:16:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Exam hone ke baad karta aaram se",
+      "char_count": 32,
+      "word_count": 7
+    },
+    {
+      "index": 94,
+      "timestamp": "2025-05-26T10:31:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Okay 👍😊",
+      "char_count": 7,
+      "word_count": 2
+    },
+    {
+      "index": 95,
+      "timestamp": "2025-05-26T13:10:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Kardu baki ke 19",
+      "char_count": 16,
+      "word_count": 4
+    },
+    {
+      "index": 96,
+      "timestamp": "2025-05-26T13:21:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Ok",
+      "char_count": 2,
+      "word_count": 1
+    },
+    {
+      "index": 97,
+      "timestamp": "2025-02-06T16:53:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "AMT 10000 aya",
+      "char_count": 13,
+      "word_count": 3
+    },
+    {
+      "index": 98,
+      "timestamp": "2025-02-06T18:16:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "👍🏻👍🏻",
+      "char_count": 4,
+      "word_count": 1
+    },
+    {
+      "index": 99,
+      "timestamp": "2025-03-06T12:55:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "17700",
+      "char_count": 5,
+      "word_count": 1
+    },
+    {
+      "index": 100,
+      "timestamp": "2025-06-21T09:27:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "7214",
+      "char_count": 4,
+      "word_count": 1
+    },
+    {
+      "index": 101,
+      "timestamp": "2025-07-21T13:01:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Otp aaya hoga 1",
+      "char_count": 15,
+      "word_count": 4
+    },
+    {
+      "index": 102,
+      "timestamp": "2025-08-18T14:17:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Pls come by Ricksaw full rain",
+      "char_count": 29,
+      "word_count": 6
+    },
+    {
+      "index": 103,
+      "timestamp": "2025-08-18T14:17:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Yes reached home",
+      "char_count": 16,
+      "word_count": 3
+    },
+    {
+      "index": 104,
+      "timestamp": "2025-08-18T14:17:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Already",
+      "char_count": 7,
+      "word_count": 1
+    },
+    {
+      "index": 105,
+      "timestamp": "2025-08-18T14:18:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "By Rickshaw only",
+      "char_count": 16,
+      "word_count": 3
+    },
+    {
+      "index": 106,
+      "timestamp": "2025-08-18T14:18:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Good 👍😊",
+      "char_count": 7,
+      "word_count": 2
+    },
+    {
+      "index": 107,
+      "timestamp": "2025-08-18T14:18:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Now going to eat food",
+      "char_count": 21,
+      "word_count": 5
+    },
+    {
+      "index": 108,
+      "timestamp": "2025-08-18T14:19:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Motabai Hai kya",
+      "char_count": 15,
+      "word_count": 3
+    },
+    {
+      "index": 109,
+      "timestamp": "2025-08-18T14:19:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "No",
+      "char_count": 2,
+      "word_count": 1
+    },
+    {
+      "index": 110,
+      "timestamp": "2025-08-18T14:19:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Gone to movie",
+      "char_count": 13,
+      "word_count": 3
+    },
+    {
+      "index": 111,
+      "timestamp": "2025-08-18T14:19:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "War 2",
+      "char_count": 5,
+      "word_count": 2
+    },
+    {
+      "index": 112,
+      "timestamp": "2025-08-18T14:19:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Very bad",
+      "char_count": 8,
+      "word_count": 2
+    },
+    {
+      "index": 113,
+      "timestamp": "2025-08-18T14:20:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Good bye 👋",
+      "char_count": 10,
+      "word_count": 3
+    },
+    {
+      "index": 114,
+      "timestamp": "2025-08-26T14:35:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Hi neeraj everything okay 👍 fever Cold 🥶 cough",
+      "char_count": 46,
+      "word_count": 9
+    },
+    {
+      "index": 115,
+      "timestamp": "2025-08-26T15:22:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Yes",
+      "char_count": 3,
+      "word_count": 1
+    },
+    {
+      "index": 116,
+      "timestamp": "2025-08-26T18:12:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Ho gayi",
+      "char_count": 7,
+      "word_count": 2
+    },
+    {
+      "index": 117,
+      "timestamp": "2025-08-26T18:13:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Aara 2 min mein",
+      "char_count": 15,
+      "word_count": 4
+    },
+    {
+      "index": 118,
+      "timestamp": "2025-08-26T18:53:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Kar diya",
+      "char_count": 8,
+      "word_count": 2
+    },
+    {
+      "index": 119,
+      "timestamp": "2025-08-09T15:59:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Pls call after reaching home",
+      "char_count": 28,
+      "word_count": 5
+    },
+    {
+      "index": 120,
+      "timestamp": "2025-08-09T16:07:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Why",
+      "char_count": 3,
+      "word_count": 1
+    },
+    {
+      "index": 121,
+      "timestamp": "2025-09-21T19:20:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Amount: 1,40,000",
+      "char_count": 16,
+      "word_count": 2
+    },
+    {
+      "index": 122,
+      "timestamp": "2025-09-22T16:18:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Reached home 🏘️",
+      "char_count": 15,
+      "word_count": 3
+    },
+    {
+      "index": 123,
+      "timestamp": "2025-09-22T16:27:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Yes kab ka",
+      "char_count": 10,
+      "word_count": 3
+    },
+    {
+      "index": 124,
+      "timestamp": "2025-09-26T14:08:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Theory of Computation by Vivek Kulkarni",
+      "char_count": 39,
+      "word_count": 6
+    },
+    {
+      "index": 125,
+      "timestamp": "2025-04-10T18:30:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Uber cancel hui yeh Rapido kiya book",
+      "char_count": 36,
+      "word_count": 7
+    },
+    {
+      "index": 126,
+      "timestamp": "2025-04-10T18:30:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Ok",
+      "char_count": 2,
+      "word_count": 1
+    },
+    {
+      "index": 127,
+      "timestamp": "2025-10-10T20:25:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Bank- KOTAK MAHINDRA BANK A/C NO - 3911611228 IFSC - KKBK0000730 BRANCH- RAMWADI PUNE NAME- SHREE GANESH SALES",
+      "char_count": 110,
+      "word_count": 18
+    },
+    {
+      "index": 128,
+      "timestamp": "2025-11-22T17:46:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Yes received ✅",
+      "char_count": 14,
+      "word_count": 3
+    },
+    {
+      "index": 129,
+      "timestamp": "2025-05-12T13:10:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "How was the exam",
+      "char_count": 16,
+      "word_count": 4
+    },
+    {
+      "index": 130,
+      "timestamp": "2025-05-12T13:10:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "It was good",
+      "char_count": 11,
+      "word_count": 3
+    },
+    {
+      "index": 131,
+      "timestamp": "2025-05-12T13:11:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Only good",
+      "char_count": 9,
+      "word_count": 2
+    },
+    {
+      "index": 132,
+      "timestamp": "2025-05-12T13:13:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Good matlab acha gaya",
+      "char_count": 21,
+      "word_count": 4
+    },
+    {
+      "index": 133,
+      "timestamp": "2025-05-12T13:13:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Nice paper",
+      "char_count": 10,
+      "word_count": 2
+    },
+    {
+      "index": 134,
+      "timestamp": "2025-09-12T13:31:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Okay 👍",
+      "char_count": 6,
+      "word_count": 2
+    },
+    {
+      "index": 135,
+      "timestamp": "2025-12-16T12:06:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Hi reached college",
+      "char_count": 18,
+      "word_count": 3
+    },
+    {
+      "index": 136,
+      "timestamp": "2025-12-16T12:08:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Yes",
+      "char_count": 3,
+      "word_count": 1
+    },
+    {
+      "index": 137,
+      "timestamp": "2025-12-16T12:08:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Just now",
+      "char_count": 8,
+      "word_count": 2
+    },
+    {
+      "index": 138,
+      "timestamp": "2025-12-16T12:17:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Okay 👍",
+      "char_count": 6,
+      "word_count": 2
+    },
+    {
+      "index": 139,
+      "timestamp": "2025-12-16T14:03:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Hi call me when free",
+      "char_count": 20,
+      "word_count": 5
+    },
+    {
+      "index": 140,
+      "timestamp": "2025-12-16T15:21:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Enjoy 😊",
+      "char_count": 7,
+      "word_count": 2
+    },
+    {
+      "index": 141,
+      "timestamp": "2025-12-16T17:34:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Enjoy 😊",
+      "char_count": 7,
+      "word_count": 2
+    },
+    {
+      "index": 142,
+      "timestamp": "2025-12-16T22:21:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "🥳",
+      "char_count": 1,
+      "word_count": 1
+    },
+    {
+      "index": 143,
+      "timestamp": "2025-12-17T16:38:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Call me when free",
+      "char_count": 17,
+      "word_count": 4
+    },
+    {
+      "index": 144,
+      "timestamp": "2025-12-21T17:27:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Ghar jare toh rickshaw karta book",
+      "char_count": 33,
+      "word_count": 6
+    },
+    {
+      "index": 145,
+      "timestamp": "2025-12-21T17:30:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Bahar se mil gayi toh thik varna bolo meko karta book",
+      "char_count": 53,
+      "word_count": 11
+    },
+    {
+      "index": 146,
+      "timestamp": "2026-01-14T15:15:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Match score",
+      "char_count": 11,
+      "word_count": 2
+    },
+    {
+      "index": 147,
+      "timestamp": "2026-01-14T15:20:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "124/4",
+      "char_count": 5,
+      "word_count": 1
+    },
+    {
+      "index": 148,
+      "timestamp": "2026-01-14T15:20:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "India",
+      "char_count": 5,
+      "word_count": 1
+    },
+    {
+      "index": 149,
+      "timestamp": "2026-01-14T15:20:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Rohit Gill Virat Iyer sab out",
+      "char_count": 29,
+      "word_count": 6
+    },
+    {
+      "index": 150,
+      "timestamp": "2026-01-14T15:23:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Ha ha",
+      "char_count": 5,
+      "word_count": 2
+    },
+    {
+      "index": 151,
+      "timestamp": "2026-01-14T15:31:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Happy sankranti",
+      "char_count": 15,
+      "word_count": 2
+    },
+    {
+      "index": 152,
+      "timestamp": "2026-01-14T17:30:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Target",
+      "char_count": 6,
+      "word_count": 1
+    },
+    {
+      "index": 153,
+      "timestamp": "2026-01-14T17:37:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "285",
+      "char_count": 3,
+      "word_count": 1
+    },
+    {
+      "index": 154,
+      "timestamp": "2026-01-14T17:38:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Kl rahul 112 not out",
+      "char_count": 20,
+      "word_count": 5
+    },
+    {
+      "index": 155,
+      "timestamp": "2026-01-14T17:41:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Very good",
+      "char_count": 9,
+      "word_count": 2
+    },
+    {
+      "index": 156,
+      "timestamp": "2026-01-19T15:18:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Ok wait",
+      "char_count": 7,
+      "word_count": 2
+    },
+    {
+      "index": 157,
+      "timestamp": "2026-01-19T15:18:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Yes",
+      "char_count": 3,
+      "word_count": 1
+    },
+    {
+      "index": 158,
+      "timestamp": "2026-01-19T17:23:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Pls call",
+      "char_count": 8,
+      "word_count": 2
+    },
+    {
+      "index": 159,
+      "timestamp": "2026-01-26T20:24:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "+91 98909 95287",
+      "char_count": 15,
+      "word_count": 3
+    },
+    {
+      "index": 160,
+      "timestamp": "2026-01-27T10:42:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Vehicle invoice",
+      "char_count": 15,
+      "word_count": 2
+    },
+    {
+      "index": 161,
+      "timestamp": "2026-01-27T13:25:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Lic Yuvraj.vcf (file attached)",
+      "char_count": 30,
+      "word_count": 4
+    },
+    {
+      "index": 162,
+      "timestamp": "2026-01-27T14:08:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Today go movie 🍿 with motabai border 2",
+      "char_count": 38,
+      "word_count": 8
+    },
+    {
+      "index": 163,
+      "timestamp": "2026-01-27T14:09:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "No",
+      "char_count": 2,
+      "word_count": 1
+    },
+    {
+      "index": 164,
+      "timestamp": "2026-01-27T14:17:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Why",
+      "char_count": 3,
+      "word_count": 1
+    },
+    {
+      "index": 165,
+      "timestamp": "2026-01-27T14:20:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Boring film",
+      "char_count": 11,
+      "word_count": 2
+    },
+    {
+      "index": 166,
+      "timestamp": "2026-01-28T14:32:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Hi where are you",
+      "char_count": 16,
+      "word_count": 4
+    },
+    {
+      "index": 167,
+      "timestamp": "2026-01-28T14:33:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "All closed today come by rickshaw",
+      "char_count": 33,
+      "word_count": 6
+    },
+    {
+      "index": 168,
+      "timestamp": "2026-01-28T14:34:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "At home",
+      "char_count": 7,
+      "word_count": 2
+    },
+    {
+      "index": 169,
+      "timestamp": "2026-01-28T14:34:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Okay 👍",
+      "char_count": 6,
+      "word_count": 2
+    },
+    {
+      "index": 170,
+      "timestamp": "2026-03-02T23:06:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Ashish TVS Kalas.vcf (file attached)",
+      "char_count": 36,
+      "word_count": 5
+    },
+    {
+      "index": 171,
+      "timestamp": "2026-04-02T10:09:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Mera huf scanner send kar urgently",
+      "char_count": 34,
+      "word_count": 6
+    },
+    {
+      "index": 172,
+      "timestamp": "2026-04-02T10:27:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Nhi hai mere pass",
+      "char_count": 17,
+      "word_count": 4
+    },
+    {
+      "index": 173,
+      "timestamp": "2026-04-02T10:31:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "La familia",
+      "char_count": 10,
+      "word_count": 2
+    },
+    {
+      "index": 174,
+      "timestamp": "2026-04-02T10:33:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Mera aur mehek ka hai scanner bas",
+      "char_count": 33,
+      "word_count": 7
+    },
+    {
+      "index": 175,
+      "timestamp": "2026-04-02T13:50:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Every thing okay",
+      "char_count": 16,
+      "word_count": 3
+    },
+    {
+      "index": 176,
+      "timestamp": "2026-04-02T15:01:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Yes",
+      "char_count": 3,
+      "word_count": 1
+    },
+    {
+      "index": 177,
+      "timestamp": "2026-05-02T16:33:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Pls call when free",
+      "char_count": 18,
+      "word_count": 4
+    },
+    {
+      "index": 178,
+      "timestamp": "2026-07-02T13:35:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Hi 😊 everything going good",
+      "char_count": 26,
+      "word_count": 5
+    },
+    {
+      "index": 179,
+      "timestamp": "2026-07-02T13:56:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Yes",
+      "char_count": 3,
+      "word_count": 1
+    },
+    {
+      "index": 180,
+      "timestamp": "2026-07-03T21:04:00",
+      "sender": "Neeraj Gupta",
+      "sender_role": "user",
+      "text": "Aara hai yeh 2 min mein",
+      "char_count": 23,
+      "word_count": 6
+    },
+    {
+      "index": 181,
+      "timestamp": "2026-03-14T12:48:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Mit parents meeting Tuesday",
+      "char_count": 27,
+      "word_count": 4
+    },
+    {
+      "index": 182,
+      "timestamp": "2026-03-21T14:37:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Benefecer add karna abhi",
+      "char_count": 24,
+      "word_count": 4
+    },
+    {
+      "index": 183,
+      "timestamp": "2026-03-21T14:37:00",
+      "sender": "Pappaa🤍",
+      "sender_role": "recipient",
+      "text": "Urgently",
+      "char_count": 8,
+      "word_count": 1
+    }
+  ],
+  "conversation_turns": [
+    {
+      "turn_index": 0,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Rs.190000 Debited to A/c ...0056 for NEFT to DR VISHWANATH K UTR BARBU23305078649. Total Bal:Rs.10295.84CR. Avlbl Amt:Rs.10295.84(01-11-2023 14:43:29). Not you? Call 18005700-BOB",
+      "nlp_text": "rs.190000 debited to a/c .0056 for neft to dr vishwanath k utr barbu23305078649. total bal:rs.10295.84cr. avlbl amt:rs.10295.84(01-11-2023 14:43:29). not you? call 18005700-bob",
+      "messages": [
+        {
+          "index": 0,
+          "timestamp": "2023-01-11T15:01:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Rs.190000 Debited to A/c ...0056 for NEFT to DR VISHWANATH K UTR BARBU23305078649. Total Bal:Rs.10295.84CR. Avlbl Amt:Rs.10295.84(01-11-2023 14:43:29). Not you? Call 18005700-BOB",
+          "char_count": 178,
+          "word_count": 22
+        }
+      ]
+    },
+    {
+      "turn_index": 1,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 6,
+      "combined_text": "Driver.vcf (file attached) Rickshaw No. 5249 Otp 6046 Aise 10 wires chahiye Jumping pin wires 7935048464",
+      "nlp_text": "driver.vcf (file attached) rickshaw no. 5249 otp 6046 aise 10 wires chahiye jumping pin wires 7935048464",
+      "messages": [
+        {
+          "index": 1,
+          "timestamp": "2024-09-01T18:36:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Driver.vcf (file attached)",
+          "char_count": 26,
+          "word_count": 3
+        },
+        {
+          "index": 2,
+          "timestamp": "2024-09-01T18:37:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Rickshaw No. 5249",
+          "char_count": 17,
+          "word_count": 3
+        },
+        {
+          "index": 3,
+          "timestamp": "2024-09-01T18:37:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Otp 6046",
+          "char_count": 8,
+          "word_count": 2
+        },
+        {
+          "index": 4,
+          "timestamp": "2024-04-24T11:42:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Aise 10 wires chahiye",
+          "char_count": 21,
+          "word_count": 4
+        },
+        {
+          "index": 5,
+          "timestamp": "2024-04-24T11:42:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Jumping pin wires",
+          "char_count": 17,
+          "word_count": 3
+        },
+        {
+          "index": 6,
+          "timestamp": "2024-11-05T18:51:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "7935048464",
+          "char_count": 10,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 2,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 2,
+      "combined_text": "Dear Neeraj,OTP for Forget Password is: 182439 Regards,MITWPU Dear Neeraj,OTP for Forget Password is: 413687 Regards,MITWPU",
+      "nlp_text": "dear neeraj,otp for forget password is: 182439 regards,mitwpu dear neeraj,otp for forget password is: 413687 regards,mitwpu",
+      "messages": [
+        {
+          "index": 7,
+          "timestamp": "2024-06-07T10:09:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Dear Neeraj,OTP for Forget Password is: 182439 Regards,MITWPU",
+          "char_count": 61,
+          "word_count": 8
+        },
+        {
+          "index": 8,
+          "timestamp": "2024-06-07T10:09:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Dear Neeraj,OTP for Forget Password is: 413687 Regards,MITWPU",
+          "char_count": 61,
+          "word_count": 8
+        }
+      ]
+    },
+    {
+      "turn_index": 3,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "Uber.vcf (file attached)",
+      "nlp_text": "uber.vcf (file attached)",
+      "messages": [
+        {
+          "index": 9,
+          "timestamp": "2024-08-07T17:40:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Uber.vcf (file attached)",
+          "char_count": 24,
+          "word_count": 3
+        }
+      ]
+    },
+    {
+      "turn_index": 4,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Okay 👍",
+      "nlp_text": "okay",
+      "messages": [
+        {
+          "index": 10,
+          "timestamp": "2024-07-29T19:00:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Okay 👍",
+          "char_count": 6,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 5,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "https://maps.app.goo.gl/u5D8Q7n6csu34Bk77?g_st=aw",
+      "nlp_text": "",
+      "messages": [
+        {
+          "index": 11,
+          "timestamp": "2024-01-08T19:49:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "https://maps.app.goo.gl/u5D8Q7n6csu34Bk77?g_st=aw",
+          "char_count": 49,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 6,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Heavy rain come by Ricksaw",
+      "nlp_text": "heavy rain come by ricksaw",
+      "messages": [
+        {
+          "index": 12,
+          "timestamp": "2024-09-25T16:20:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Heavy rain come by Ricksaw",
+          "char_count": 26,
+          "word_count": 5
+        }
+      ]
+    },
+    {
+      "turn_index": 7,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 2,
+      "combined_text": "Metro mein hu Kam ho gayi thi barish toh nikal gaya",
+      "nlp_text": "metro mein hu kam ho gayi thi barish toh nikal gaya",
+      "messages": [
+        {
+          "index": 13,
+          "timestamp": "2024-09-25T16:20:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Metro mein hu",
+          "char_count": 13,
+          "word_count": 3
+        },
+        {
+          "index": 14,
+          "timestamp": "2024-09-25T16:20:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Kam ho gayi thi barish toh nikal gaya",
+          "char_count": 37,
+          "word_count": 8
+        }
+      ]
+    },
+    {
+      "turn_index": 8,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 2,
+      "combined_text": "Arae Reached home 🏠",
+      "nlp_text": "arae reached home",
+      "messages": [
+        {
+          "index": 15,
+          "timestamp": "2024-09-25T16:20:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Arae",
+          "char_count": 4,
+          "word_count": 1
+        },
+        {
+          "index": 16,
+          "timestamp": "2024-09-25T16:43:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Reached home 🏠",
+          "char_count": 14,
+          "word_count": 3
+        }
+      ]
+    },
+    {
+      "turn_index": 9,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 2,
+      "combined_text": "Yes Fees : 1,40,000 Laptop : 1,39,000",
+      "nlp_text": "yes fees : 1,40,000 laptop : 1,39,000",
+      "messages": [
+        {
+          "index": 17,
+          "timestamp": "2024-09-25T17:18:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Yes",
+          "char_count": 3,
+          "word_count": 1
+        },
+        {
+          "index": 18,
+          "timestamp": "2024-09-30T20:55:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Fees : 1,40,000 Laptop : 1,39,000",
+          "char_count": 33,
+          "word_count": 6
+        }
+      ]
+    },
+    {
+      "turn_index": 10,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Otp",
+      "nlp_text": "otp",
+      "messages": [
+        {
+          "index": 19,
+          "timestamp": "2024-03-10T09:34:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Otp",
+          "char_count": 3,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 11,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 2,
+      "combined_text": "8051 Amount 120 rupees",
+      "nlp_text": "8051 amount 120 rupees",
+      "messages": [
+        {
+          "index": 20,
+          "timestamp": "2024-03-10T09:34:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "8051",
+          "char_count": 4,
+          "word_count": 1
+        },
+        {
+          "index": 21,
+          "timestamp": "2024-03-10T09:34:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Amount 120 rupees",
+          "char_count": 17,
+          "word_count": 3
+        }
+      ]
+    },
+    {
+      "turn_index": 12,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 2,
+      "combined_text": "Your Acct 056 debited with 140014.16 on Oct04,2024 & A/c XX954 credited. TXN ID-1406083983 . Call 18005700, for any dispute -BOB Rs.140014.16 transferred from A/c ...0056 to:EBANK:1422954917. Total Bal:Rs.79217.34CR. Avlbl Amt:Rs.79217.34(04-10-2024 20:06:35) - Bank of Baroda",
+      "nlp_text": "your acct 056 debited with 140014.16 on oct04,2024 & a/c xx954 credited. txn id-1406083983 . call 18005700, for any dispute -bob rs.140014.16 transferred from a/c .0056 to:ebank:1422954917. total bal:rs.79217.34cr. avlbl amt:rs.79217.34(04-10-2024 20:06:35) - bank of baroda",
+      "messages": [
+        {
+          "index": 22,
+          "timestamp": "2024-04-10T20:25:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Your Acct 056 debited with 140014.16 on Oct04,2024 & A/c XX954 credited. TXN ID-1406083983 . Call 18005700, for any dispute -BOB",
+          "char_count": 128,
+          "word_count": 21
+        },
+        {
+          "index": 23,
+          "timestamp": "2024-04-10T21:24:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Rs.140014.16 transferred from A/c ...0056 to:EBANK:1422954917. Total Bal:Rs.79217.34CR. Avlbl Amt:Rs.79217.34(04-10-2024 20:06:35) - Bank of Baroda",
+          "char_count": 147,
+          "word_count": 15
+        }
+      ]
+    },
+    {
+      "turn_index": 13,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 2,
+      "combined_text": "https://maps.app.goo.gl/Hr7jFfdVfGkoCZ7p6?g_st=aw AG furniture Yash furniture Trezure furniture Om furniture Sanjar furniture Furniture Tree Gallery",
+      "nlp_text": "ag furniture yash furniture trezure furniture om furniture sanjar furniture furniture tree gallery",
+      "messages": [
+        {
+          "index": 24,
+          "timestamp": "2024-10-20T11:57:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "https://maps.app.goo.gl/Hr7jFfdVfGkoCZ7p6?g_st=aw",
+          "char_count": 49,
+          "word_count": 1
+        },
+        {
+          "index": 25,
+          "timestamp": "2024-10-20T11:57:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "AG furniture Yash furniture Trezure furniture Om furniture Sanjar furniture Furniture Tree Gallery",
+          "char_count": 98,
+          "word_count": 13
+        }
+      ]
+    },
+    {
+      "turn_index": 14,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Call me after reaching",
+      "nlp_text": "call me after reaching",
+      "messages": [
+        {
+          "index": 26,
+          "timestamp": "2024-10-24T10:17:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Call me after reaching",
+          "char_count": 22,
+          "word_count": 4
+        }
+      ]
+    },
+    {
+      "turn_index": 15,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "Yes",
+      "nlp_text": "yes",
+      "messages": [
+        {
+          "index": 27,
+          "timestamp": "2024-10-24T10:41:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Yes",
+          "char_count": 3,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 16,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 2,
+      "combined_text": "While leaving pls call 100 rs",
+      "nlp_text": "while leaving pls call 100 rs",
+      "messages": [
+        {
+          "index": 28,
+          "timestamp": "2024-10-24T16:05:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "While leaving pls call",
+          "char_count": 22,
+          "word_count": 4
+        },
+        {
+          "index": 29,
+          "timestamp": "2024-06-11T12:56:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "100 rs",
+          "char_count": 6,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 17,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 3,
+      "combined_text": "Yes received 🤑 CASIO FX991EX",
+      "nlp_text": "yes received 🤑 casio fx991ex",
+      "messages": [
+        {
+          "index": 30,
+          "timestamp": "2024-06-11T12:57:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Yes received",
+          "char_count": 12,
+          "word_count": 2
+        },
+        {
+          "index": 31,
+          "timestamp": "2024-06-11T12:57:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "🤑",
+          "char_count": 1,
+          "word_count": 1
+        },
+        {
+          "index": 32,
+          "timestamp": "2024-03-12T09:22:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "CASIO FX991EX",
+          "char_count": 13,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 18,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 2,
+      "combined_text": "Ok Pls give balance union Bank mehek and neeraj",
+      "nlp_text": "ok pls give balance union bank mehek and neeraj",
+      "messages": [
+        {
+          "index": 33,
+          "timestamp": "2024-12-27T16:35:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Ok",
+          "char_count": 2,
+          "word_count": 1
+        },
+        {
+          "index": 34,
+          "timestamp": "2025-03-01T15:08:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Pls give balance union Bank mehek and neeraj",
+          "char_count": 44,
+          "word_count": 8
+        }
+      ]
+    },
+    {
+      "turn_index": 19,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 2,
+      "combined_text": "Mera : 8308.79 only Mehek ka usse puch lo",
+      "nlp_text": "mera : 8308.79 only mehek ka usse puch lo",
+      "messages": [
+        {
+          "index": 35,
+          "timestamp": "2025-03-01T15:26:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Mera : 8308.79 only",
+          "char_count": 19,
+          "word_count": 4
+        },
+        {
+          "index": 36,
+          "timestamp": "2025-03-01T15:26:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Mehek ka usse puch lo",
+          "char_count": 21,
+          "word_count": 5
+        }
+      ]
+    },
+    {
+      "turn_index": 20,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 2,
+      "combined_text": "Why Pass book send karo",
+      "nlp_text": "why pass book send karo",
+      "messages": [
+        {
+          "index": 37,
+          "timestamp": "2025-03-01T15:26:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Why",
+          "char_count": 3,
+          "word_count": 1
+        },
+        {
+          "index": 38,
+          "timestamp": "2025-03-01T15:26:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Pass book send karo",
+          "char_count": 19,
+          "word_count": 4
+        }
+      ]
+    },
+    {
+      "turn_index": 21,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 2,
+      "combined_text": "Empty hai passbook Bharwaya nhi 😜",
+      "nlp_text": "empty hai passbook bharwaya nhi",
+      "messages": [
+        {
+          "index": 39,
+          "timestamp": "2025-03-01T15:27:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Empty hai passbook",
+          "char_count": 18,
+          "word_count": 3
+        },
+        {
+          "index": 40,
+          "timestamp": "2025-03-01T15:27:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Bharwaya nhi 😜",
+          "char_count": 14,
+          "word_count": 3
+        }
+      ]
+    },
+    {
+      "turn_index": 22,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Fill karo",
+      "nlp_text": "fill karo",
+      "messages": [
+        {
+          "index": 41,
+          "timestamp": "2025-03-01T15:27:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Fill karo",
+          "char_count": 9,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 23,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "No time 😆",
+      "nlp_text": "no time",
+      "messages": [
+        {
+          "index": 42,
+          "timestamp": "2025-03-01T15:27:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "No time 😆",
+          "char_count": 9,
+          "word_count": 3
+        }
+      ]
+    },
+    {
+      "turn_index": 24,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Both",
+      "nlp_text": "both",
+      "messages": [
+        {
+          "index": 43,
+          "timestamp": "2025-03-01T15:27:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Both",
+          "char_count": 4,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 25,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 2,
+      "combined_text": "Public ke pass time nhi hai ka 😂 Apaka dialogue aap pe hi",
+      "nlp_text": "public ke pass time nhi hai ka apaka dialogue aap pe hi",
+      "messages": [
+        {
+          "index": 44,
+          "timestamp": "2025-03-01T15:28:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Public ke pass time nhi hai ka 😂",
+          "char_count": 32,
+          "word_count": 8
+        },
+        {
+          "index": 45,
+          "timestamp": "2025-03-01T15:28:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Apaka dialogue aap pe hi",
+          "char_count": 24,
+          "word_count": 5
+        }
+      ]
+    },
+    {
+      "turn_index": 26,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Bakwas",
+      "nlp_text": "bakwas",
+      "messages": [
+        {
+          "index": 46,
+          "timestamp": "2025-03-01T15:28:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Bakwas",
+          "char_count": 6,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 27,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "Bad joke 😂",
+      "nlp_text": "bad joke",
+      "messages": [
+        {
+          "index": 47,
+          "timestamp": "2025-03-01T15:28:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Bad joke 😂",
+          "char_count": 10,
+          "word_count": 3
+        }
+      ]
+    },
+    {
+      "turn_index": 28,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Online Kya Kar Raha study karo",
+      "nlp_text": "online kya kar raha study karo",
+      "messages": [
+        {
+          "index": 48,
+          "timestamp": "2025-03-01T15:29:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Online Kya Kar Raha study karo",
+          "char_count": 30,
+          "word_count": 6
+        }
+      ]
+    },
+    {
+      "turn_index": 29,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "Metro mein hu",
+      "nlp_text": "metro mein hu",
+      "messages": [
+        {
+          "index": 49,
+          "timestamp": "2025-03-01T15:30:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Metro mein hu",
+          "char_count": 13,
+          "word_count": 3
+        }
+      ]
+    },
+    {
+      "turn_index": 30,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 2,
+      "combined_text": "Okay 👍 On the way pass book fill Karo pls",
+      "nlp_text": "okay on the way pass book fill karo pls",
+      "messages": [
+        {
+          "index": 50,
+          "timestamp": "2025-03-01T15:30:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Okay 👍",
+          "char_count": 6,
+          "word_count": 2
+        },
+        {
+          "index": 51,
+          "timestamp": "2025-03-01T15:31:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "On the way pass book fill Karo pls",
+          "char_count": 34,
+          "word_count": 8
+        }
+      ]
+    },
+    {
+      "turn_index": 31,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "Bank bandh ho jayega tab tak",
+      "nlp_text": "bank bandh ho jayega tab tak",
+      "messages": [
+        {
+          "index": 52,
+          "timestamp": "2025-03-01T15:31:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Bank bandh ho jayega tab tak",
+          "char_count": 28,
+          "word_count": 6
+        }
+      ]
+    },
+    {
+      "turn_index": 32,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Online",
+      "nlp_text": "online",
+      "messages": [
+        {
+          "index": 53,
+          "timestamp": "2025-03-01T15:32:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Online",
+          "char_count": 6,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 33,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 2,
+      "combined_text": "Online kaise ?",
+      "nlp_text": "online kaise ?",
+      "messages": [
+        {
+          "index": 54,
+          "timestamp": "2025-03-01T15:32:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Online kaise",
+          "char_count": 12,
+          "word_count": 2
+        },
+        {
+          "index": 55,
+          "timestamp": "2025-03-01T15:32:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "?",
+          "char_count": 1,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 34,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 3,
+      "combined_text": "Where are you neeraj Neeraj Tum kaha ho Movie nahi gaya",
+      "nlp_text": "where are you neeraj neeraj tum kaha ho movie nahi gaya",
+      "messages": [
+        {
+          "index": 56,
+          "timestamp": "2025-09-01T13:11:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Where are you neeraj",
+          "char_count": 20,
+          "word_count": 4
+        },
+        {
+          "index": 57,
+          "timestamp": "2025-09-01T13:12:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Neeraj Tum kaha ho",
+          "char_count": 18,
+          "word_count": 4
+        },
+        {
+          "index": 58,
+          "timestamp": "2025-09-01T13:14:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Movie nahi gaya",
+          "char_count": 15,
+          "word_count": 3
+        }
+      ]
+    },
+    {
+      "turn_index": 35,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 3,
+      "combined_text": "3.40 ka show jaaunga Abhi 2 to 3 driving class fhir waha se movie 😁",
+      "nlp_text": "3.40 ka show jaaunga abhi 2 to 3 driving class fhir waha se movie",
+      "messages": [
+        {
+          "index": 59,
+          "timestamp": "2025-09-01T13:14:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "3.40 ka show jaaunga",
+          "char_count": 20,
+          "word_count": 4
+        },
+        {
+          "index": 60,
+          "timestamp": "2025-09-01T13:15:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Abhi 2 to 3 driving class fhir waha se movie",
+          "char_count": 44,
+          "word_count": 10
+        },
+        {
+          "index": 61,
+          "timestamp": "2025-09-01T13:15:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "😁",
+          "char_count": 1,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 36,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Very bad",
+      "nlp_text": "very bad",
+      "messages": [
+        {
+          "index": 62,
+          "timestamp": "2025-09-01T13:15:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Very bad",
+          "char_count": 8,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 37,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "Bad joke 😂",
+      "nlp_text": "bad joke",
+      "messages": [
+        {
+          "index": 63,
+          "timestamp": "2025-09-01T13:15:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Bad joke 😂",
+          "char_count": 10,
+          "word_count": 3
+        }
+      ]
+    },
+    {
+      "turn_index": 38,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 5,
+      "combined_text": "Bye bye 👋 Fd laya Very good RTGS done AMT 154",
+      "nlp_text": "bye bye fd laya very good rtgs done amt 154",
+      "messages": [
+        {
+          "index": 64,
+          "timestamp": "2025-09-01T13:15:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Bye bye 👋",
+          "char_count": 9,
+          "word_count": 3
+        },
+        {
+          "index": 65,
+          "timestamp": "2025-09-01T13:16:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Fd laya",
+          "char_count": 7,
+          "word_count": 2
+        },
+        {
+          "index": 66,
+          "timestamp": "2025-09-01T13:17:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Very good",
+          "char_count": 9,
+          "word_count": 2
+        },
+        {
+          "index": 67,
+          "timestamp": "2025-01-16T16:45:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "RTGS done",
+          "char_count": 9,
+          "word_count": 2
+        },
+        {
+          "index": 68,
+          "timestamp": "2025-01-25T19:34:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "AMT 154",
+          "char_count": 7,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 39,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 3,
+      "combined_text": "Kar diya Plz tell your dad to put 40k in your account Rohan bhaiya ka msg",
+      "nlp_text": "kar diya plz tell your dad to put 40k in your account rohan bhaiya ka msg",
+      "messages": [
+        {
+          "index": 69,
+          "timestamp": "2025-01-25T19:35:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Kar diya",
+          "char_count": 8,
+          "word_count": 2
+        },
+        {
+          "index": 70,
+          "timestamp": "2025-04-02T10:56:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Plz tell your dad to put 40k in your account",
+          "char_count": 44,
+          "word_count": 10
+        },
+        {
+          "index": 71,
+          "timestamp": "2025-04-02T10:56:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Rohan bhaiya ka msg",
+          "char_count": 19,
+          "word_count": 4
+        }
+      ]
+    },
+    {
+      "turn_index": 40,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 4,
+      "combined_text": "Ok location: https://maps.google.com/?q=18.5190586,73.8607426 live location shared Call maa and baba when free",
+      "nlp_text": "ok location: live location shared call maa and baba when free",
+      "messages": [
+        {
+          "index": 72,
+          "timestamp": "2025-04-02T10:57:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Ok",
+          "char_count": 2,
+          "word_count": 1
+        },
+        {
+          "index": 73,
+          "timestamp": "2025-02-21T18:50:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "location: https://maps.google.com/?q=18.5190586,73.8607426",
+          "char_count": 58,
+          "word_count": 2
+        },
+        {
+          "index": 74,
+          "timestamp": "2025-02-21T18:50:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "live location shared",
+          "char_count": 20,
+          "word_count": 3
+        },
+        {
+          "index": 75,
+          "timestamp": "2025-03-19T10:22:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Call maa and baba when free",
+          "char_count": 27,
+          "word_count": 6
+        }
+      ]
+    },
+    {
+      "turn_index": 41,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "Okay",
+      "nlp_text": "okay",
+      "messages": [
+        {
+          "index": 76,
+          "timestamp": "2025-03-19T12:32:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Okay",
+          "char_count": 4,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 42,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "🏏 *IPL* *** MI vs KKR *** Date - 31st March, monday 7.30pm 📍 Venue: Wankhede stadium, Mumbai 🏟️ 🎟️ Tickets available Divecha L 3 @5500 Dilip L3 @4750 Divecha L1 @6000 Divecha L2 @6500 Dilip L1 (fanzone with mi jersey) @5999rs Mca stand @7500 📲 DM Ritu Agrawal *8600210910* now to secure yours before they sell out!",
+      "nlp_text": "*ipl* *** mi vs kkr *** date - 31st march, monday 7.30pm venue: wankhede stadium, mumbai ️ ️ tickets available divecha l 3 @5500 dilip l3 @4750 divecha l1 @6000 divecha l2 @6500 dilip l1 (fanzone with mi jersey) @5999rs mca stand @7500 dm ritu agrawal *8600210910* now to secure yours before they sell out!",
+      "messages": [
+        {
+          "index": 77,
+          "timestamp": "2025-03-26T15:16:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "🏏 *IPL* *** MI vs KKR *** Date - 31st March, monday 7.30pm 📍 Venue: Wankhede stadium, Mumbai 🏟️ 🎟️ Tickets available Divecha L 3 @5500 Dilip L3 @4750 Divecha L1 @6000 Divecha L2 @6500 Dilip L1 (fanzone with mi jersey) @5999rs Mca stand @7500 📲 DM Ritu Agrawal *8600210910* now to secure yours before they sell out!",
+          "char_count": 314,
+          "word_count": 58
+        }
+      ]
+    },
+    {
+      "turn_index": 43,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 2,
+      "combined_text": "Nhi chahiye Only and only RCB❤️",
+      "nlp_text": "nhi chahiye only and only rcb️",
+      "messages": [
+        {
+          "index": 78,
+          "timestamp": "2025-03-26T15:20:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Nhi chahiye",
+          "char_count": 11,
+          "word_count": 2
+        },
+        {
+          "index": 79,
+          "timestamp": "2025-03-26T15:20:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Only and only RCB❤️",
+          "char_count": 19,
+          "word_count": 4
+        }
+      ]
+    },
+    {
+      "turn_index": 44,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "😇😂😅🤣🥲",
+      "nlp_text": "🤣🥲",
+      "messages": [
+        {
+          "index": 80,
+          "timestamp": "2025-03-26T15:21:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "😇😂😅🤣🥲",
+          "char_count": 5,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 45,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "202 rupees",
+      "nlp_text": "202 rupees",
+      "messages": [
+        {
+          "index": 81,
+          "timestamp": "2025-03-04T18:25:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "202 rupees",
+          "char_count": 10,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 46,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 2,
+      "combined_text": "🏏 *IPL* MI vs RCB 7th april, Monday, 7.30pm Wankhede stadium 🏟️ Sachin l3 @6999rs Dilip l3 @6999rs Dilip l1 fanzone with mi jersey @9999rs Vijaymerchnt l2 @7499rs Vijaymerchnt l1 @6500rs Sachin l2 with food n beverages @19999rs Garware l3 with food n beverages @19999rs 📲 DM Ritu Agrawal *8600210910* now to secure yours before they sell out! 🙏🙏",
+      "nlp_text": "*ipl* mi vs rcb 7th april, monday, 7.30pm wankhede stadium ️ sachin l3 @6999rs dilip l3 @6999rs dilip l1 fanzone with mi jersey @9999rs vijaymerchnt l2 @7499rs vijaymerchnt l1 @6500rs sachin l2 with food n beverages @19999rs garware l3 with food n beverages @19999rs dm ritu agrawal *8600210910* now to secure yours before they sell out!",
+      "messages": [
+        {
+          "index": 82,
+          "timestamp": "2025-04-04T10:37:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "🏏 *IPL* MI vs RCB 7th april, Monday, 7.30pm Wankhede stadium 🏟️ Sachin l3 @6999rs Dilip l3 @6999rs Dilip l1 fanzone with mi jersey @9999rs Vijaymerchnt l2 @7499rs Vijaymerchnt l1 @6500rs Sachin l2 with food n beverages @19999rs Garware l3 with food n beverages @19999rs 📲 DM Ritu Agrawal *8600210910* now to secure yours before they sell out!",
+          "char_count": 342,
+          "word_count": 58
+        },
+        {
+          "index": 83,
+          "timestamp": "2025-04-04T10:37:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "🙏🙏",
+          "char_count": 2,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 47,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 3,
+      "combined_text": "7083002677 From Account Opening Date : 25/01/24 To Current Date : 25/04/25 Mehek ka bhi chahiye kya?",
+      "nlp_text": "7083002677 from account opening date : 25/01/24 to current date : 25/04/25 mehek ka bhi chahiye kya?",
+      "messages": [
+        {
+          "index": 84,
+          "timestamp": "2025-04-15T18:47:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "7083002677",
+          "char_count": 10,
+          "word_count": 1
+        },
+        {
+          "index": 85,
+          "timestamp": "2025-04-25T14:07:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "From Account Opening Date : 25/01/24 To Current Date : 25/04/25",
+          "char_count": 63,
+          "word_count": 11
+        },
+        {
+          "index": 86,
+          "timestamp": "2025-04-25T14:09:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Mehek ka bhi chahiye kya?",
+          "char_count": 25,
+          "word_count": 5
+        }
+      ]
+    },
+    {
+      "turn_index": 48,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Yes",
+      "nlp_text": "yes",
+      "messages": [
+        {
+          "index": 87,
+          "timestamp": "2025-04-25T14:09:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Yes",
+          "char_count": 3,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 49,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 2,
+      "combined_text": "Ok From Account Opening Date : 11/06/24 To Current Date : 25/04/25",
+      "nlp_text": "ok from account opening date : 11/06/24 to current date : 25/04/25",
+      "messages": [
+        {
+          "index": 88,
+          "timestamp": "2025-04-25T14:09:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Ok",
+          "char_count": 2,
+          "word_count": 1
+        },
+        {
+          "index": 89,
+          "timestamp": "2025-04-25T14:34:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "From Account Opening Date : 11/06/24 To Current Date : 25/04/25",
+          "char_count": 63,
+          "word_count": 11
+        }
+      ]
+    },
+    {
+      "turn_index": 50,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 3,
+      "combined_text": "Dear Taxpayer, Your property tax bill for FY 2025-26 is generated, you can pay your property tax till 30 June and get a discount. Pay online https://propertytax.punecorporation.org/OnlinePay/PROP_DUES_DETAILS.aspx?id=Ty8xLzA5LzA0MTc0MDAz Property Tax Dept, PMC, Pune Dear Taxpayer, Your property tax bill for FY 2025-26 is generated, you can pay your property tax till 30 June and get a discount. Pay online https://propertytax.punecorporation.org/OnlinePay/PROP_DUES_DETAILS.aspx?id=Ty8xLzA5LzA0MTc0MDAy Property Tax Dept, PMC, Pune 7720077836",
+      "nlp_text": "dear taxpayer, your property tax bill for fy 2025-26 is generated, you can pay your property tax till 30 june and get a discount. pay online property tax dept, pmc, pune dear taxpayer, your property tax bill for fy 2025-26 is generated, you can pay your property tax till 30 june and get a discount. pay online property tax dept, pmc, pune 7720077836",
+      "messages": [
+        {
+          "index": 90,
+          "timestamp": "2025-05-20T10:05:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Dear Taxpayer, Your property tax bill for FY 2025-26 is generated, you can pay your property tax till 30 June and get a discount. Pay online https://propertytax.punecorporation.org/OnlinePay/PROP_DUES_DETAILS.aspx?id=Ty8xLzA5LzA0MTc0MDAz Property Tax Dept, PMC, Pune",
+          "char_count": 266,
+          "word_count": 32
+        },
+        {
+          "index": 91,
+          "timestamp": "2025-05-20T10:05:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Dear Taxpayer, Your property tax bill for FY 2025-26 is generated, you can pay your property tax till 30 June and get a discount. Pay online https://propertytax.punecorporation.org/OnlinePay/PROP_DUES_DETAILS.aspx?id=Ty8xLzA5LzA0MTc0MDAy Property Tax Dept, PMC, Pune",
+          "char_count": 266,
+          "word_count": 32
+        },
+        {
+          "index": 92,
+          "timestamp": "2025-05-26T10:08:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "7720077836",
+          "char_count": 10,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 51,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "Exam hone ke baad karta aaram se",
+      "nlp_text": "exam hone ke baad karta aaram se",
+      "messages": [
+        {
+          "index": 93,
+          "timestamp": "2025-05-26T10:16:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Exam hone ke baad karta aaram se",
+          "char_count": 32,
+          "word_count": 7
+        }
+      ]
+    },
+    {
+      "turn_index": 52,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Okay 👍😊",
+      "nlp_text": "okay",
+      "messages": [
+        {
+          "index": 94,
+          "timestamp": "2025-05-26T10:31:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Okay 👍😊",
+          "char_count": 7,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 53,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "Kardu baki ke 19",
+      "nlp_text": "kardu baki ke 19",
+      "messages": [
+        {
+          "index": 95,
+          "timestamp": "2025-05-26T13:10:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Kardu baki ke 19",
+          "char_count": 16,
+          "word_count": 4
+        }
+      ]
+    },
+    {
+      "turn_index": 54,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 2,
+      "combined_text": "Ok AMT 10000 aya",
+      "nlp_text": "ok amt 10000 aya",
+      "messages": [
+        {
+          "index": 96,
+          "timestamp": "2025-05-26T13:21:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Ok",
+          "char_count": 2,
+          "word_count": 1
+        },
+        {
+          "index": 97,
+          "timestamp": "2025-02-06T16:53:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "AMT 10000 aya",
+          "char_count": 13,
+          "word_count": 3
+        }
+      ]
+    },
+    {
+      "turn_index": 55,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "👍🏻👍🏻",
+      "nlp_text": "",
+      "messages": [
+        {
+          "index": 98,
+          "timestamp": "2025-02-06T18:16:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "👍🏻👍🏻",
+          "char_count": 4,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 56,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "17700",
+      "nlp_text": "17700",
+      "messages": [
+        {
+          "index": 99,
+          "timestamp": "2025-03-06T12:55:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "17700",
+          "char_count": 5,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 57,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 2,
+      "combined_text": "7214 Otp aaya hoga 1",
+      "nlp_text": "7214 otp aaya hoga 1",
+      "messages": [
+        {
+          "index": 100,
+          "timestamp": "2025-06-21T09:27:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "7214",
+          "char_count": 4,
+          "word_count": 1
+        },
+        {
+          "index": 101,
+          "timestamp": "2025-07-21T13:01:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Otp aaya hoga 1",
+          "char_count": 15,
+          "word_count": 4
+        }
+      ]
+    },
+    {
+      "turn_index": 58,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Pls come by Ricksaw full rain",
+      "nlp_text": "pls come by ricksaw full rain",
+      "messages": [
+        {
+          "index": 102,
+          "timestamp": "2025-08-18T14:17:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Pls come by Ricksaw full rain",
+          "char_count": 29,
+          "word_count": 6
+        }
+      ]
+    },
+    {
+      "turn_index": 59,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 3,
+      "combined_text": "Yes reached home Already By Rickshaw only",
+      "nlp_text": "yes reached home already by rickshaw only",
+      "messages": [
+        {
+          "index": 103,
+          "timestamp": "2025-08-18T14:17:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Yes reached home",
+          "char_count": 16,
+          "word_count": 3
+        },
+        {
+          "index": 104,
+          "timestamp": "2025-08-18T14:17:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Already",
+          "char_count": 7,
+          "word_count": 1
+        },
+        {
+          "index": 105,
+          "timestamp": "2025-08-18T14:18:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "By Rickshaw only",
+          "char_count": 16,
+          "word_count": 3
+        }
+      ]
+    },
+    {
+      "turn_index": 60,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Good 👍😊",
+      "nlp_text": "good",
+      "messages": [
+        {
+          "index": 106,
+          "timestamp": "2025-08-18T14:18:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Good 👍😊",
+          "char_count": 7,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 61,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "Now going to eat food",
+      "nlp_text": "now going to eat food",
+      "messages": [
+        {
+          "index": 107,
+          "timestamp": "2025-08-18T14:18:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Now going to eat food",
+          "char_count": 21,
+          "word_count": 5
+        }
+      ]
+    },
+    {
+      "turn_index": 62,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Motabai Hai kya",
+      "nlp_text": "motabai hai kya",
+      "messages": [
+        {
+          "index": 108,
+          "timestamp": "2025-08-18T14:19:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Motabai Hai kya",
+          "char_count": 15,
+          "word_count": 3
+        }
+      ]
+    },
+    {
+      "turn_index": 63,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "No",
+      "nlp_text": "no",
+      "messages": [
+        {
+          "index": 109,
+          "timestamp": "2025-08-18T14:19:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "No",
+          "char_count": 2,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 64,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Gone to movie",
+      "nlp_text": "gone to movie",
+      "messages": [
+        {
+          "index": 110,
+          "timestamp": "2025-08-18T14:19:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Gone to movie",
+          "char_count": 13,
+          "word_count": 3
+        }
+      ]
+    },
+    {
+      "turn_index": 65,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "War 2",
+      "nlp_text": "war 2",
+      "messages": [
+        {
+          "index": 111,
+          "timestamp": "2025-08-18T14:19:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "War 2",
+          "char_count": 5,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 66,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 3,
+      "combined_text": "Very bad Good bye 👋 Hi neeraj everything okay 👍 fever Cold 🥶 cough",
+      "nlp_text": "very bad good bye hi neeraj everything okay fever cold 🥶 cough",
+      "messages": [
+        {
+          "index": 112,
+          "timestamp": "2025-08-18T14:19:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Very bad",
+          "char_count": 8,
+          "word_count": 2
+        },
+        {
+          "index": 113,
+          "timestamp": "2025-08-18T14:20:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Good bye 👋",
+          "char_count": 10,
+          "word_count": 3
+        },
+        {
+          "index": 114,
+          "timestamp": "2025-08-26T14:35:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Hi neeraj everything okay 👍 fever Cold 🥶 cough",
+          "char_count": 46,
+          "word_count": 9
+        }
+      ]
+    },
+    {
+      "turn_index": 67,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 4,
+      "combined_text": "Yes Ho gayi Aara 2 min mein Kar diya",
+      "nlp_text": "yes ho gayi aara 2 min mein kar diya",
+      "messages": [
+        {
+          "index": 115,
+          "timestamp": "2025-08-26T15:22:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Yes",
+          "char_count": 3,
+          "word_count": 1
+        },
+        {
+          "index": 116,
+          "timestamp": "2025-08-26T18:12:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Ho gayi",
+          "char_count": 7,
+          "word_count": 2
+        },
+        {
+          "index": 117,
+          "timestamp": "2025-08-26T18:13:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Aara 2 min mein",
+          "char_count": 15,
+          "word_count": 4
+        },
+        {
+          "index": 118,
+          "timestamp": "2025-08-26T18:53:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Kar diya",
+          "char_count": 8,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 68,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Pls call after reaching home",
+      "nlp_text": "pls call after reaching home",
+      "messages": [
+        {
+          "index": 119,
+          "timestamp": "2025-08-09T15:59:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Pls call after reaching home",
+          "char_count": 28,
+          "word_count": 5
+        }
+      ]
+    },
+    {
+      "turn_index": 69,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 2,
+      "combined_text": "Why Amount: 1,40,000",
+      "nlp_text": "why amount: 1,40,000",
+      "messages": [
+        {
+          "index": 120,
+          "timestamp": "2025-08-09T16:07:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Why",
+          "char_count": 3,
+          "word_count": 1
+        },
+        {
+          "index": 121,
+          "timestamp": "2025-09-21T19:20:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Amount: 1,40,000",
+          "char_count": 16,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 70,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Reached home 🏘️",
+      "nlp_text": "reached home ️",
+      "messages": [
+        {
+          "index": 122,
+          "timestamp": "2025-09-22T16:18:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Reached home 🏘️",
+          "char_count": 15,
+          "word_count": 3
+        }
+      ]
+    },
+    {
+      "turn_index": 71,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 3,
+      "combined_text": "Yes kab ka Theory of Computation by Vivek Kulkarni Uber cancel hui yeh Rapido kiya book",
+      "nlp_text": "yes kab ka theory of computation by vivek kulkarni uber cancel hui yeh rapido kiya book",
+      "messages": [
+        {
+          "index": 123,
+          "timestamp": "2025-09-22T16:27:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Yes kab ka",
+          "char_count": 10,
+          "word_count": 3
+        },
+        {
+          "index": 124,
+          "timestamp": "2025-09-26T14:08:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Theory of Computation by Vivek Kulkarni",
+          "char_count": 39,
+          "word_count": 6
+        },
+        {
+          "index": 125,
+          "timestamp": "2025-04-10T18:30:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Uber cancel hui yeh Rapido kiya book",
+          "char_count": 36,
+          "word_count": 7
+        }
+      ]
+    },
+    {
+      "turn_index": 72,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Ok",
+      "nlp_text": "ok",
+      "messages": [
+        {
+          "index": 126,
+          "timestamp": "2025-04-10T18:30:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Ok",
+          "char_count": 2,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 73,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 2,
+      "combined_text": "Bank- KOTAK MAHINDRA BANK A/C NO - 3911611228 IFSC - KKBK0000730 BRANCH- RAMWADI PUNE NAME- SHREE GANESH SALES Yes received ✅",
+      "nlp_text": "bank- kotak mahindra bank a/c no - 3911611228 ifsc - kkbk0000730 branch- ramwadi pune name- shree ganesh sales yes received",
+      "messages": [
+        {
+          "index": 127,
+          "timestamp": "2025-10-10T20:25:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Bank- KOTAK MAHINDRA BANK A/C NO - 3911611228 IFSC - KKBK0000730 BRANCH- RAMWADI PUNE NAME- SHREE GANESH SALES",
+          "char_count": 110,
+          "word_count": 18
+        },
+        {
+          "index": 128,
+          "timestamp": "2025-11-22T17:46:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Yes received ✅",
+          "char_count": 14,
+          "word_count": 3
+        }
+      ]
+    },
+    {
+      "turn_index": 74,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "How was the exam",
+      "nlp_text": "how was the exam",
+      "messages": [
+        {
+          "index": 129,
+          "timestamp": "2025-05-12T13:10:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "How was the exam",
+          "char_count": 16,
+          "word_count": 4
+        }
+      ]
+    },
+    {
+      "turn_index": 75,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "It was good",
+      "nlp_text": "it was good",
+      "messages": [
+        {
+          "index": 130,
+          "timestamp": "2025-05-12T13:10:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "It was good",
+          "char_count": 11,
+          "word_count": 3
+        }
+      ]
+    },
+    {
+      "turn_index": 76,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Only good",
+      "nlp_text": "only good",
+      "messages": [
+        {
+          "index": 131,
+          "timestamp": "2025-05-12T13:11:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Only good",
+          "char_count": 9,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 77,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 2,
+      "combined_text": "Good matlab acha gaya Nice paper",
+      "nlp_text": "good matlab acha gaya nice paper",
+      "messages": [
+        {
+          "index": 132,
+          "timestamp": "2025-05-12T13:13:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Good matlab acha gaya",
+          "char_count": 21,
+          "word_count": 4
+        },
+        {
+          "index": 133,
+          "timestamp": "2025-05-12T13:13:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Nice paper",
+          "char_count": 10,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 78,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 2,
+      "combined_text": "Okay 👍 Hi reached college",
+      "nlp_text": "okay hi reached college",
+      "messages": [
+        {
+          "index": 134,
+          "timestamp": "2025-09-12T13:31:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Okay 👍",
+          "char_count": 6,
+          "word_count": 2
+        },
+        {
+          "index": 135,
+          "timestamp": "2025-12-16T12:06:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Hi reached college",
+          "char_count": 18,
+          "word_count": 3
+        }
+      ]
+    },
+    {
+      "turn_index": 79,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 2,
+      "combined_text": "Yes Just now",
+      "nlp_text": "yes just now",
+      "messages": [
+        {
+          "index": 136,
+          "timestamp": "2025-12-16T12:08:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Yes",
+          "char_count": 3,
+          "word_count": 1
+        },
+        {
+          "index": 137,
+          "timestamp": "2025-12-16T12:08:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Just now",
+          "char_count": 8,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 80,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 4,
+      "combined_text": "Okay 👍 Hi call me when free Enjoy 😊 Enjoy 😊",
+      "nlp_text": "okay hi call me when free enjoy enjoy",
+      "messages": [
+        {
+          "index": 138,
+          "timestamp": "2025-12-16T12:17:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Okay 👍",
+          "char_count": 6,
+          "word_count": 2
+        },
+        {
+          "index": 139,
+          "timestamp": "2025-12-16T14:03:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Hi call me when free",
+          "char_count": 20,
+          "word_count": 5
+        },
+        {
+          "index": 140,
+          "timestamp": "2025-12-16T15:21:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Enjoy 😊",
+          "char_count": 7,
+          "word_count": 2
+        },
+        {
+          "index": 141,
+          "timestamp": "2025-12-16T17:34:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Enjoy 😊",
+          "char_count": 7,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 81,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "🥳",
+      "nlp_text": "🥳",
+      "messages": [
+        {
+          "index": 142,
+          "timestamp": "2025-12-16T22:21:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "🥳",
+          "char_count": 1,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 82,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Call me when free",
+      "nlp_text": "call me when free",
+      "messages": [
+        {
+          "index": 143,
+          "timestamp": "2025-12-17T16:38:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Call me when free",
+          "char_count": 17,
+          "word_count": 4
+        }
+      ]
+    },
+    {
+      "turn_index": 83,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 2,
+      "combined_text": "Ghar jare toh rickshaw karta book Bahar se mil gayi toh thik varna bolo meko karta book",
+      "nlp_text": "ghar jare toh rickshaw karta book bahar se mil gayi toh thik varna bolo meko karta book",
+      "messages": [
+        {
+          "index": 144,
+          "timestamp": "2025-12-21T17:27:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Ghar jare toh rickshaw karta book",
+          "char_count": 33,
+          "word_count": 6
+        },
+        {
+          "index": 145,
+          "timestamp": "2025-12-21T17:30:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Bahar se mil gayi toh thik varna bolo meko karta book",
+          "char_count": 53,
+          "word_count": 11
+        }
+      ]
+    },
+    {
+      "turn_index": 84,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Match score",
+      "nlp_text": "match score",
+      "messages": [
+        {
+          "index": 146,
+          "timestamp": "2026-01-14T15:15:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Match score",
+          "char_count": 11,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 85,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 3,
+      "combined_text": "124/4 India Rohit Gill Virat Iyer sab out",
+      "nlp_text": "124/4 india rohit gill virat iyer sab out",
+      "messages": [
+        {
+          "index": 147,
+          "timestamp": "2026-01-14T15:20:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "124/4",
+          "char_count": 5,
+          "word_count": 1
+        },
+        {
+          "index": 148,
+          "timestamp": "2026-01-14T15:20:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "India",
+          "char_count": 5,
+          "word_count": 1
+        },
+        {
+          "index": 149,
+          "timestamp": "2026-01-14T15:20:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Rohit Gill Virat Iyer sab out",
+          "char_count": 29,
+          "word_count": 6
+        }
+      ]
+    },
+    {
+      "turn_index": 86,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 3,
+      "combined_text": "Ha ha Happy sankranti Target",
+      "nlp_text": "ha ha happy sankranti target",
+      "messages": [
+        {
+          "index": 150,
+          "timestamp": "2026-01-14T15:23:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Ha ha",
+          "char_count": 5,
+          "word_count": 2
+        },
+        {
+          "index": 151,
+          "timestamp": "2026-01-14T15:31:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Happy sankranti",
+          "char_count": 15,
+          "word_count": 2
+        },
+        {
+          "index": 152,
+          "timestamp": "2026-01-14T17:30:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Target",
+          "char_count": 6,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 87,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 2,
+      "combined_text": "285 Kl rahul 112 not out",
+      "nlp_text": "285 kl rahul 112 not out",
+      "messages": [
+        {
+          "index": 153,
+          "timestamp": "2026-01-14T17:37:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "285",
+          "char_count": 3,
+          "word_count": 1
+        },
+        {
+          "index": 154,
+          "timestamp": "2026-01-14T17:38:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Kl rahul 112 not out",
+          "char_count": 20,
+          "word_count": 5
+        }
+      ]
+    },
+    {
+      "turn_index": 88,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 2,
+      "combined_text": "Very good Ok wait",
+      "nlp_text": "very good ok wait",
+      "messages": [
+        {
+          "index": 155,
+          "timestamp": "2026-01-14T17:41:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Very good",
+          "char_count": 9,
+          "word_count": 2
+        },
+        {
+          "index": 156,
+          "timestamp": "2026-01-19T15:18:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Ok wait",
+          "char_count": 7,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 89,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "Yes",
+      "nlp_text": "yes",
+      "messages": [
+        {
+          "index": 157,
+          "timestamp": "2026-01-19T15:18:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Yes",
+          "char_count": 3,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 90,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Pls call",
+      "nlp_text": "pls call",
+      "messages": [
+        {
+          "index": 158,
+          "timestamp": "2026-01-19T17:23:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Pls call",
+          "char_count": 8,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 91,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 2,
+      "combined_text": "+91 98909 95287 Vehicle invoice",
+      "nlp_text": "+91 98909 95287 vehicle invoice",
+      "messages": [
+        {
+          "index": 159,
+          "timestamp": "2026-01-26T20:24:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "+91 98909 95287",
+          "char_count": 15,
+          "word_count": 3
+        },
+        {
+          "index": 160,
+          "timestamp": "2026-01-27T10:42:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Vehicle invoice",
+          "char_count": 15,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 92,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 2,
+      "combined_text": "Lic Yuvraj.vcf (file attached) Today go movie 🍿 with motabai border 2",
+      "nlp_text": "lic yuvraj.vcf (file attached) today go movie with motabai border 2",
+      "messages": [
+        {
+          "index": 161,
+          "timestamp": "2026-01-27T13:25:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Lic Yuvraj.vcf (file attached)",
+          "char_count": 30,
+          "word_count": 4
+        },
+        {
+          "index": 162,
+          "timestamp": "2026-01-27T14:08:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Today go movie 🍿 with motabai border 2",
+          "char_count": 38,
+          "word_count": 8
+        }
+      ]
+    },
+    {
+      "turn_index": 93,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "No",
+      "nlp_text": "no",
+      "messages": [
+        {
+          "index": 163,
+          "timestamp": "2026-01-27T14:09:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "No",
+          "char_count": 2,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 94,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Why",
+      "nlp_text": "why",
+      "messages": [
+        {
+          "index": 164,
+          "timestamp": "2026-01-27T14:17:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Why",
+          "char_count": 3,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 95,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "Boring film",
+      "nlp_text": "boring film",
+      "messages": [
+        {
+          "index": 165,
+          "timestamp": "2026-01-27T14:20:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Boring film",
+          "char_count": 11,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 96,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 2,
+      "combined_text": "Hi where are you All closed today come by rickshaw",
+      "nlp_text": "hi where are you all closed today come by rickshaw",
+      "messages": [
+        {
+          "index": 166,
+          "timestamp": "2026-01-28T14:32:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Hi where are you",
+          "char_count": 16,
+          "word_count": 4
+        },
+        {
+          "index": 167,
+          "timestamp": "2026-01-28T14:33:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "All closed today come by rickshaw",
+          "char_count": 33,
+          "word_count": 6
+        }
+      ]
+    },
+    {
+      "turn_index": 97,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "At home",
+      "nlp_text": "at home",
+      "messages": [
+        {
+          "index": 168,
+          "timestamp": "2026-01-28T14:34:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "At home",
+          "char_count": 7,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 98,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Okay 👍",
+      "nlp_text": "okay",
+      "messages": [
+        {
+          "index": 169,
+          "timestamp": "2026-01-28T14:34:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Okay 👍",
+          "char_count": 6,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 99,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "Ashish TVS Kalas.vcf (file attached)",
+      "nlp_text": "ashish tvs kalas.vcf (file attached)",
+      "messages": [
+        {
+          "index": 170,
+          "timestamp": "2026-03-02T23:06:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Ashish TVS Kalas.vcf (file attached)",
+          "char_count": 36,
+          "word_count": 5
+        }
+      ]
+    },
+    {
+      "turn_index": 100,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Mera huf scanner send kar urgently",
+      "nlp_text": "mera huf scanner send kar urgently",
+      "messages": [
+        {
+          "index": 171,
+          "timestamp": "2026-04-02T10:09:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Mera huf scanner send kar urgently",
+          "char_count": 34,
+          "word_count": 6
+        }
+      ]
+    },
+    {
+      "turn_index": 101,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "Nhi hai mere pass",
+      "nlp_text": "nhi hai mere pass",
+      "messages": [
+        {
+          "index": 172,
+          "timestamp": "2026-04-02T10:27:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Nhi hai mere pass",
+          "char_count": 17,
+          "word_count": 4
+        }
+      ]
+    },
+    {
+      "turn_index": 102,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "La familia",
+      "nlp_text": "la familia",
+      "messages": [
+        {
+          "index": 173,
+          "timestamp": "2026-04-02T10:31:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "La familia",
+          "char_count": 10,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 103,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "Mera aur mehek ka hai scanner bas",
+      "nlp_text": "mera aur mehek ka hai scanner bas",
+      "messages": [
+        {
+          "index": 174,
+          "timestamp": "2026-04-02T10:33:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Mera aur mehek ka hai scanner bas",
+          "char_count": 33,
+          "word_count": 7
+        }
+      ]
+    },
+    {
+      "turn_index": 104,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 1,
+      "combined_text": "Every thing okay",
+      "nlp_text": "every thing okay",
+      "messages": [
+        {
+          "index": 175,
+          "timestamp": "2026-04-02T13:50:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Every thing okay",
+          "char_count": 16,
+          "word_count": 3
+        }
+      ]
+    },
+    {
+      "turn_index": 105,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 1,
+      "combined_text": "Yes",
+      "nlp_text": "yes",
+      "messages": [
+        {
+          "index": 176,
+          "timestamp": "2026-04-02T15:01:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Yes",
+          "char_count": 3,
+          "word_count": 1
+        }
+      ]
+    },
+    {
+      "turn_index": 106,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 2,
+      "combined_text": "Pls call when free Hi 😊 everything going good",
+      "nlp_text": "pls call when free hi everything going good",
+      "messages": [
+        {
+          "index": 177,
+          "timestamp": "2026-05-02T16:33:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Pls call when free",
+          "char_count": 18,
+          "word_count": 4
+        },
+        {
+          "index": 178,
+          "timestamp": "2026-07-02T13:35:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Hi 😊 everything going good",
+          "char_count": 26,
+          "word_count": 5
+        }
+      ]
+    },
+    {
+      "turn_index": 107,
+      "sender_role": "user",
+      "sender": "Neeraj Gupta",
+      "message_count": 2,
+      "combined_text": "Yes Aara hai yeh 2 min mein",
+      "nlp_text": "yes aara hai yeh 2 min mein",
+      "messages": [
+        {
+          "index": 179,
+          "timestamp": "2026-07-02T13:56:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Yes",
+          "char_count": 3,
+          "word_count": 1
+        },
+        {
+          "index": 180,
+          "timestamp": "2026-07-03T21:04:00",
+          "sender": "Neeraj Gupta",
+          "sender_role": "user",
+          "text": "Aara hai yeh 2 min mein",
+          "char_count": 23,
+          "word_count": 6
+        }
+      ]
+    },
+    {
+      "turn_index": 108,
+      "sender_role": "recipient",
+      "sender": "Pappaa🤍",
+      "message_count": 3,
+      "combined_text": "Mit parents meeting Tuesday Benefecer add karna abhi Urgently",
+      "nlp_text": "mit parents meeting tuesday benefecer add karna abhi urgently",
+      "messages": [
+        {
+          "index": 181,
+          "timestamp": "2026-03-14T12:48:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Mit parents meeting Tuesday",
+          "char_count": 27,
+          "word_count": 4
+        },
+        {
+          "index": 182,
+          "timestamp": "2026-03-21T14:37:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Benefecer add karna abhi",
+          "char_count": 24,
+          "word_count": 4
+        },
+        {
+          "index": 183,
+          "timestamp": "2026-03-21T14:37:00",
+          "sender": "Pappaa🤍",
+          "sender_role": "recipient",
+          "text": "Urgently",
+          "char_count": 8,
+          "word_count": 1
+        }
+      ]
+    }
+  ]
+}

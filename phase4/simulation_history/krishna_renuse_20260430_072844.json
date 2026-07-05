@@ -1,0 +1,38 @@
+{
+  "recipient_name": "Krishna Renuse",
+  "draft_message": "college aana hai kya",
+  "friction_score": 7,
+  "friction_level": "high",
+  "alerts": [
+    {
+      "alert_type": "vague_instruction",
+      "severity": "high",
+      "phrase_flagged": "college aana hai kya",
+      "explanation": "Krishna needs a clear, concrete request with context and deadline; this phrase is ambiguous and forces him to guess the purpose.",
+      "suggestion": "Specify what you need, when, and why."
+    },
+    {
+      "alert_type": "deadline_omission",
+      "severity": "medium",
+      "phrase_flagged": null,
+      "explanation": "Krishna is stressed about the 11 o’clock deadline; not mentioning it may make him think the request is low priority.",
+      "suggestion": "Mention the deadline explicitly."
+    },
+    {
+      "alert_type": "knowledge_gap",
+      "severity": "medium",
+      "phrase_flagged": null,
+      "explanation": "The sender assumes Krishna knows which college or event is being referred to.",
+      "suggestion": "Add the specific college/event name."
+    }
+  ],
+  "predicted_reaction": "Bhai, thoda clear bol na – kaunse college ki baat kar rahe ho aur deadline tight hai, jaldi bata de.",
+  "emotional_impact": "Krishna feels mildly annoyed and a bit more stressed due to the vague request.",
+  "knowledge_gap_flags": [
+    "sender assumes Krishna knows which college is meant"
+  ],
+  "rewritten_message": "Bhai, kal 11 baje tak code submit karna hai, isliye college aana hai kya? Jaldi confirm kar de 😊",
+  "rewrite_explanation": "Added deadline context (11 baje), clarified purpose (code submission), kept informal Hindi‑English mix, and added a friendly emoji to match Krishna's style.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-30T07:28:44.404886"
+}

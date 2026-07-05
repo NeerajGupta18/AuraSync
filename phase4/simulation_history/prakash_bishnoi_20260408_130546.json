@@ -1,0 +1,29 @@
+{
+  "recipient_name": "Prakash Bishnoi",
+  "draft_message": "kal badminton khelne chalega ",
+  "friction_score": 3,
+  "friction_level": "low",
+  "alerts": [
+    {
+      "alert_type": "tone",
+      "severity": "low",
+      "phrase_flagged": null,
+      "explanation": "Message jumps straight into the invite without the usual friendly \"Bhai\" greeting Prakash expects.",
+      "suggestion": "Add a casual greeting like \"Bhai\" at the start."
+    },
+    {
+      "alert_type": "emoji",
+      "severity": "low",
+      "phrase_flagged": null,
+      "explanation": "Prakash likes emojis to make the chat lively; the draft has none.",
+      "suggestion": "Append a relevant emoji (e.g., 🎾 or 😎)."
+    }
+  ],
+  "predicted_reaction": "Bhai, the vibe is cool but I wish you’d start with a ‘Bhai’ and maybe throw in an emoji. Still, I’m up for it – just tell me the time!",
+  "emotional_impact": "Positive but a bit bland; a friendly greeting and emoji would boost the upbeat feel.",
+  "knowledge_gap_flags": [],
+  "rewritten_message": "Bhai, kal badminton khelne chalega? 🎾😎\nTime bata de, milte hain!",
+  "rewrite_explanation": "Added the customary \"Bhai\" greeting, included a playful emoji, and asked for a specific time to make the invite clearer and match Prakash's informal style.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-08T13:05:46.548760"
+}

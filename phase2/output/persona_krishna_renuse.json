@@ -1,0 +1,100 @@
+{
+  "recipient_name": "Krishna Renuse",
+  "user_alias": "Neeraj Gupta",
+  "generated_at": "2026-04-01T19:04:26.524719",
+  "source_message_count": 1154,
+  "source_date_range": [
+    "2024-07-08",
+    "2026-03-30"
+  ],
+  "confidence": "medium",
+  "formality": {
+    "level": "very_casual",
+    "uses_slang": true,
+    "uses_emoji": true,
+    "avg_message_length": "short",
+    "preferred_greeting": "Bhai"
+  },
+  "emotional": {
+    "known_stressors": [
+      "exams",
+      "attendance requirements",
+      "project deadlines",
+      "group coordination issues"
+    ],
+    "positive_triggers": [
+      "receiving notes or code",
+      "quick help from peer",
+      "emoji appreciation",
+      "successful submission"
+    ],
+    "sensitivity_notes": [
+      "highly responsive to academic pressure",
+      "uses humor to defuse stress",
+      "prefers concise, task‑focused exchanges"
+    ],
+    "current_mood_context": "Stressed about upcoming exams and attendance but stays upbeat and supportive toward the peer."
+  },
+  "interests": {
+    "primary_interests": [
+      "DBMS concepts",
+      "C/Java programming",
+      "project work",
+      "exam preparation",
+      "sharing study resources"
+    ],
+    "academic_or_work_context": "College coursework at MITWPU (DBMS, OS, project development, exam scheduling)",
+    "recurring_topics": [
+      "exam patterns",
+      "attendance",
+      "project submissions",
+      "code snippets",
+      "notes sharing",
+      "group coordination"
+    ]
+  },
+  "communication": {
+    "responds_well_to": [
+      "direct short requests",
+      "emoji cues",
+      "informal friendly tone",
+      "clear task descriptions"
+    ],
+    "dislikes": [
+      "vague or overly formal messages",
+      "long paragraphs",
+      "delayed responses"
+    ],
+    "typical_response_speed": "moderate",
+    "multi_message_sender": true
+  },
+  "knowledge": {
+    "assumed_shared_knowledge": [
+      "DBMS syllabus",
+      "project topics",
+      "college schedule",
+      "code syntax (C, Java)",
+      "group chat dynamics"
+    ],
+    "recipient_specific_knowledge": [
+      "specific assignment questions",
+      "exam pattern details",
+      "attendance policy nuances"
+    ],
+    "potential_knowledge_gaps": [
+      "advanced theoretical concepts not discussed",
+      "non‑technical administrative procedures"
+    ]
+  },
+  "one_line_summary": "A highly informal, emoji‑rich peer who chats in brief Hindi‑English bursts, constantly juggling exams, attendance and project work.",
+  "dos": [
+    "Use short, informal sentences",
+    "Include emojis or friendly slang",
+    "Provide requested resources or answers quickly"
+  ],
+  "donts": [
+    "Write long, formal paragraphs",
+    "Ignore deadlines or exam pressure cues",
+    "Use overly technical jargon without context"
+  ]
+}

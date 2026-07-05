@@ -1,0 +1,208 @@
+/* ── Main wrapper — full height flex column ── */
+.cp {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding-bottom: 0;
+}
+
+/* ── Sticky top header — title + recipient + controls ── */
+.cp-sticky-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0.875rem 1.5rem;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  position: sticky; top: 0; z-index: 10;
+  box-shadow: 0 1px 0 var(--border);
+}
+.cp-header-left  { display: flex; align-items: center; gap: 1rem; }
+.cp-header-right { display: flex; align-items: center; gap: 8px; }
+.cp-title { font-size: 1.125rem; font-weight: 700; color: var(--text1); }
+
+/* Recipient tag pill in header */
+.cp-recipient-tag {
+  display: flex; align-items: center; gap: 7px;
+  background: var(--bg3); border: 1px solid var(--border2);
+  border-radius: 99px; padding: 4px 10px 4px 5px;
+}
+.cp-rec-av {
+  width: 26px; height: 26px; border-radius: 50%;
+  background: var(--purple-bg); border: 1px solid var(--purple-border);
+  color: var(--purple); font-size: 0.625rem; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+.cp-rec-name { font-size: 0.8125rem; font-weight: 500; color: var(--text1); }
+.cp-rec-select {
+  height: 34px; font-size: 0.8125rem;
+  width: auto; padding: 0 0.75rem;
+  background: var(--surface);
+}
+
+/* ── Persona summary bar ── */
+.cp-persona-bar {
+  display: flex; align-items: center; gap: 8px;
+  padding: 0.5rem 1.5rem;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  font-size: 0.8125rem;
+}
+.cp-pb-label {
+  color: var(--text3); font-weight: 600;
+  text-transform: uppercase; font-size: 0.6875rem;
+  letter-spacing: 0.06em; white-space: nowrap;
+}
+.cp-pb-sum { color: var(--text2); font-style: italic; }
+
+/* ── Conversation history — scrollable middle ── */
+.cp-history {
+  flex: 1;
+  padding: 1.5rem;
+  display: flex; flex-direction: column; gap: 1.25rem;
+  overflow-y: auto;
+}
+
+/* ── Empty state ── */
+.cp-empty-state {
+  flex: 1;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  gap: 0.875rem; padding: 3rem 2rem; text-align: center;
+  min-height: 280px;
+}
+.cp-empty-icon { font-size: 2rem; opacity: 0.15; }
+.cp-empty-state p { font-size: 0.9rem; color: var(--text3); max-width: 280px; }
+
+/* ── Loading card ── */
+.cp-loading {
+  margin: 0 1.5rem;
+  display: flex; flex-direction: column; align-items: center;
+  gap: 1.25rem; padding: 1.75rem;
+}
+.cp-ls-wrap { width: 100%; display: flex; flex-direction: column; gap: 6px; }
+.cp-ls        { font-size: 0.875rem; }
+.cp-ls--done  { color: var(--teal); }
+.cp-ls--active{ color: var(--purple); font-weight: 500; }
+.cp-ls--pending { color: var(--text3); }
+
+/* ── Sticky composer at the bottom ── */
+.cp-composer {
+  position: sticky; bottom: 0; z-index: 10;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: 0.875rem 1.5rem;
+  box-shadow: 0 -1px 0 var(--border), 0 -4px 16px rgba(0,0,0,0.04);
+}
+.cp-composer-inner { max-width: 760px; margin: 0 auto; }
+
+.cp-textarea {
+  min-height: 68px; border-radius: var(--r-lg);
+  resize: none; background: var(--bg3);
+}
+
+.cp-composer-footer {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-top: 0.5rem; gap: 0.75rem; flex-wrap: wrap;
+}
+.cp-composer-left {
+  display: flex; align-items: center; gap: 0.75rem;
+  flex: 1; flex-wrap: wrap;
+}
+.cp-ctx-toggle {
+  font-size: 0.8125rem; color: var(--text3);
+  background: none; border: none; cursor: pointer; padding: 0;
+  transition: color 0.12s;
+}
+.cp-ctx-toggle:hover { color: var(--text2); }
+.cp-ctx-input { width: 200px; height: 32px; font-size: 0.8125rem; padding: 0 0.75rem; }
+.cp-wc        { font-size: 0.75rem; color: var(--text3); }
+.cp-send-btn  { height: 40px; font-size: 0.9rem; padding: 0 1.25rem; white-space: nowrap; }
+
+/* ── Simulation result cards (sc) ── */
+.sc {
+  border-radius: var(--r-lg); overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow-xs);
+  transition: opacity 0.2s;
+}
+.sc--past   { opacity: 0.65; }
+.sc--latest { border-color: var(--purple-border); box-shadow: 0 0 0 3px rgba(79,70,229,0.06), var(--shadow-sm); }
+
+.sc-header {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: 0.875rem 1.25rem 0; flex-wrap: wrap;
+}
+.sc-draft-wrap {
+  display: flex; align-items: baseline; gap: 8px; flex: 1; min-width: 0;
+}
+.sc-label { font-size: 0.6875rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text3); white-space: nowrap; }
+.sc-draft-text { font-size: 0.9rem; color: var(--text1); font-style: italic; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: 1; }
+.sc-copy-sm { background: none; border: none; cursor: pointer; color: var(--text3); font-size: 0.875rem; padding: 0 4px; flex-shrink: 0; }
+.sc-copy-sm:hover { color: var(--text1); }
+
+.sc-score-badge {
+  font-size: 0.75rem; font-weight: 700; padding: 3px 10px; border-radius: 99px;
+  white-space: nowrap; flex-shrink: 0; text-transform: capitalize;
+}
+.sc-score-badge--green  { background: var(--green-bg);  color: var(--green);  border: 1px solid var(--green-border);  }
+.sc-score-badge--teal   { background: var(--teal-bg);   color: var(--teal);   border: 1px solid var(--teal-border);   }
+.sc-score-badge--amber  { background: var(--amber-bg);  color: var(--amber);  border: 1px solid var(--amber-border);  }
+.sc-score-badge--coral  { background: var(--coral-bg);  color: var(--coral);  border: 1px solid var(--coral-border);  }
+.sc-score-badge--red    { background: var(--red-bg);    color: var(--red);    border: 1px solid var(--red-border);    }
+
+/* Score meter inside card */
+.sc .fm { padding: 0.75rem 1.25rem 0; }
+
+.sc-section { padding: 0.75rem 1.25rem 0; }
+.sc-section-label {
+  font-size: 0.6875rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.08em; color: var(--text3);
+  display: flex; align-items: center; gap: 6px; margin-bottom: 0.5rem;
+}
+.sc-alert-badge {
+  background: var(--red-bg); color: var(--red);
+  border: 1px solid var(--red-border);
+  font-size: 0.6875rem; padding: 1px 7px; border-radius: 99px;
+}
+.sc-reaction {
+  font-size: 0.9rem; font-style: italic; color: var(--text1); line-height: 1.6;
+  border-left: 3px solid var(--purple); padding-left: 0.875rem; margin-bottom: 0.375rem;
+}
+.sc-impact { font-size: 0.8125rem; color: var(--text2); }
+
+.sc-gap {
+  font-size: 0.8125rem; color: var(--amber);
+  background: var(--amber-bg); border: 1px solid var(--amber-border);
+  border-radius: var(--r-sm); padding: 4px 9px; margin-bottom: 4px;
+}
+
+/* Rewrite section */
+.sc-rewrite { padding: 0.75rem 1.25rem; }
+.sc-rewrite-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.625rem; }
+.sc-copy-btn { height: 30px; font-size: 0.8125rem; padding: 0 0.875rem; }
+.sc-rewrite-box {
+  background: var(--teal-bg); border: 1px solid var(--teal-border);
+  border-radius: var(--r-md); padding: 0.875rem;
+}
+.sc-rewrite-text { font-size: 0.9375rem; color: var(--text1); line-height: 1.6; }
+.sc-rewrite-exp  { font-size: 0.8rem; color: var(--text3); font-style: italic; margin-top: 0.5rem; }
+
+/* Continue actions */
+.sc-actions {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  padding: 0.875rem 1.25rem;
+  background: var(--bg3); border-top: 1px solid var(--border);
+}
+.sc-continue-btn { font-size: 0.8125rem; height: 34px; }
+.sc-send-ok {
+  font-size: 0.8125rem; color: var(--green); font-weight: 600;
+  display: flex; align-items: center; gap: 5px; margin-left: auto;
+}
+
+@media (max-width:600px) {
+  .cp-sticky-header { padding: 0.75rem 1rem; }
+  .cp-persona-bar   { padding: 0.5rem 1rem; }
+  .cp-history       { padding: 1rem; }
+  .cp-composer      { padding: 0.75rem 1rem; }
+  .cp-header-left   { flex-wrap: wrap; gap: 0.5rem; }
+}

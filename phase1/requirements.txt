@@ -1,0 +1,18 @@
+# AuraSync Phase 1 — Dependencies
+# Phase 1 is pure stdlib Python — no external packages required.
+# The packages below are optional quality-of-life tools.
+
+# For running tests with pytest (optional, tests also run with plain python)
+pytest>=7.0
+
+# For type checking (optional)
+mypy>=1.0
+
+# These will be needed from Phase 2 onwards:
+# langchain
+# langchain-community
+# chromadb
+# pymongo
+# fastapi
+# uvicorn
+# openai   # or google-generativeai / groq

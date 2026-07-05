@@ -1,0 +1,14 @@
+{
+  "recipient_name": "Prakash Bishnoi",
+  "draft_message": "Bhai, kal college jaane wala hai kya? 😊",
+  "friction_score": 1,
+  "friction_level": "low",
+  "alerts": [],
+  "predicted_reaction": "Haan bhai, jaaunga kal! 😊 Thanks for checking.",
+  "emotional_impact": "Feels acknowledged and supported, boosting his upbeat mood.",
+  "knowledge_gap_flags": [],
+  "rewritten_message": "Bhai, kal college jaane wala hai kya? 😊",
+  "rewrite_explanation": "The original message already matches Prakash's preferred informal tone, greeting style, and emoji use, so no changes were needed.",
+  "send_recommendation": "send",
+  "simulated_at": "2026-04-08T13:40:39.870808"
+}

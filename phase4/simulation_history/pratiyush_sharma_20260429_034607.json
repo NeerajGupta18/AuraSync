@@ -1,0 +1,29 @@
+{
+  "recipient_name": "Pratiyush Sharma",
+  "draft_message": "how are you",
+  "friction_score": 5,
+  "friction_level": "medium",
+  "alerts": [
+    {
+      "alert_type": "tone",
+      "severity": "medium",
+      "phrase_flagged": "how are you",
+      "explanation": "The message is plain English and lacks the Hindi‑English mix, slang, and emoji that Pratiyush expects in casual peer chats.",
+      "suggestion": "Add Hindi slang and an emoji to match his informal style."
+    },
+    {
+      "alert_type": "task_orientation",
+      "severity": "low",
+      "phrase_flagged": null,
+      "explanation": "Pratiyush prefers concise, task‑oriented messages; a simple greeting provides no actionable context.",
+      "suggestion": "Combine the greeting with a quick check‑in on the current coding task."
+    }
+  ],
+  "predicted_reaction": "Yo, bas thik hi hoon! Tum kaise? 😅 Koi code update hai kya?",
+  "emotional_impact": "Neutral to slightly underwhelmed – the message feels a bit too generic and misses his preferred casual vibe.",
+  "knowledge_gap_flags": [],
+  "rewritten_message": "Hey bhai, sab badiya? 😎 Koi code update ya help chahiye toh batao!",
+  "rewrite_explanation": "Added Hindi slang ('bhai', 'badiya'), an emoji for positivity, and a brief task‑oriented prompt to align with Pratiyush's collaborative coding focus.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-29T03:46:07.936894"
+}

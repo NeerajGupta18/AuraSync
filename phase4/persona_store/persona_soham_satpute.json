@@ -1,0 +1,89 @@
+{
+  "formality": {
+    "level": "casual",
+    "uses_slang": true,
+    "uses_emoji": false,
+    "avg_message_length": "medium",
+    "preferred_greeting": null
+  },
+  "emotional": {
+    "known_stressors": [
+      "tight assignment deadlines",
+      "code debugging issues",
+      "formatting problems with documents"
+    ],
+    "positive_triggers": [
+      "successful code compilation",
+      "receiving help or resources quickly",
+      "completion of project uploads"
+    ],
+    "sensitivity_notes": [
+      "may feel pressured when tasks pile up",
+      "prefers clear, actionable requests"
+    ],
+    "current_mood_context": "focused on completing coding and project tasks"
+  },
+  "interests": {
+    "primary_interests": [
+      "C programming",
+      "data structures (AVL trees, sorting algorithms)",
+      "project presentations and PPT creation",
+      "resource allocation and process scheduling"
+    ],
+    "academic_or_work_context": "computer science assignments and project work",
+    "recurring_topics": [
+      "code snippets",
+      "assignment requirements",
+      "file sharing via Google Drive",
+      "presentation/poster creation"
+    ]
+  },
+  "communication": {
+    "responds_well_to": [
+      "concise, task‑oriented messages",
+      "direct code examples or links",
+      "friendly informal tone"
+    ],
+    "dislikes": [
+      "vague or overly formal requests",
+      "unnecessary small talk that delays task progress"
+    ],
+    "typical_response_speed": "fast",
+    "multi_message_sender": true
+  },
+  "knowledge": {
+    "assumed_shared_knowledge": [
+      "basic C syntax",
+      "common data structures (arrays, trees)",
+      "process scheduling concepts"
+    ],
+    "recipient_specific_knowledge": [
+      "specific assignment details (e.g., fire detection PPT, AVL tree implementation)",
+      "shared Google Drive folder for project files"
+    ],
+    "potential_knowledge_gaps": [
+      "advanced formatting tools for documents",
+      "non‑technical platform usage (e.g., classroom upload steps)"
+    ]
+  },
+  "one_line_summary": "Soham is a casual, tech‑savvy peer who frequently discusses coding assignments and project uploads in an informal Hindi‑English mix.",
+  "dos": [
+    "Use a friendly, informal tone.",
+    "Provide clear code examples or direct links.",
+    "Acknowledge progress and offer quick assistance."
+  ],
+  "donts": [
+    "Use overly formal language.",
+    "Leave requests ambiguous or vague.",
+    "Ignore deadlines or time‑sensitive needs."
+  ],
+  "confidence": "high",
+  "recipient_name": "Soham Satpute",
+  "user_alias": "Soham Satpute",
+  "generated_at": "2026-04-08T15:08:17.795248",
+  "source_message_count": 71,
+  "source_date_range": [
+    "2024-07-31",
+    "2026-02-20"
+  ]
+}

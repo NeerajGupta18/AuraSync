@@ -1,0 +1,88 @@
+{
+  "formality": {
+    "level": "very_casual",
+    "uses_slang": true,
+    "uses_emoji": true,
+    "avg_message_length": "short",
+    "preferred_greeting": null
+  },
+  "emotional": {
+    "known_stressors": [
+      "tight deadlines (e.g., need to send before 11 am)",
+      "incomplete code tasks"
+    ],
+    "positive_triggers": [
+      "praise for correct code",
+      "quick help from peers",
+      "successful code compilation"
+    ],
+    "sensitivity_notes": [
+      "feels pressure when deadlines are looming",
+      "may get frustrated if instructions are vague"
+    ],
+    "current_mood_context": "under deadline pressure but cooperative"
+  },
+  "interests": {
+    "primary_interests": [
+      "coding",
+      "programming tutorials",
+      "group project coordination"
+    ],
+    "academic_or_work_context": "software development / programming assignment for a team",
+    "recurring_topics": [
+      "code sharing",
+      "deadline reminders",
+      "tutorial references",
+      "YouTube resources"
+    ]
+  },
+  "communication": {
+    "responds_well_to": [
+      "clear and concise requests",
+      "friendly informal tone",
+      "acknowledgment of effort"
+    ],
+    "dislikes": [
+      "vague instructions",
+      "formal language",
+      "unnecessary delays"
+    ],
+    "typical_response_speed": "fast",
+    "multi_message_sender": true
+  },
+  "knowledge": {
+    "assumed_shared_knowledge": [
+      "project codebase",
+      "team members (e.g., Pratiyush)",
+      "specific tutorial numbers"
+    ],
+    "recipient_specific_knowledge": [
+      "C programming snippets (postfix‑to‑infix conversion)",
+      "group chat links"
+    ],
+    "potential_knowledge_gaps": [
+      "advanced algorithms",
+      "UI/UX design concepts"
+    ]
+  },
+  "one_line_summary": "Neeraj is a very casual, tech‑savvy teammate who chats in mixed Hindi‑English, focuses on coding tasks, and feels pressure from tight deadlines.",
+  "dos": [
+    "Use short, informal sentences and a friendly tone.",
+    "Mention deadlines explicitly and acknowledge his progress.",
+    "Provide clear, concrete code or resource links."
+  ],
+  "donts": [
+    "Speak in formal or overly technical language.",
+    "Leave requests ambiguous or without a deadline.",
+    "Ignore his time constraints or pressure."
+  ],
+  "confidence": "medium",
+  "recipient_name": "Neeraj Gupta",
+  "user_alias": "Krishna Renuse",
+  "generated_at": "2026-04-30T07:20:22.959459",
+  "source_message_count": 1154,
+  "source_date_range": [
+    "2024-07-08",
+    "2026-03-30"
+  ]
+}

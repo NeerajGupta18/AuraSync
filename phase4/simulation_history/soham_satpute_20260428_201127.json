@@ -1,0 +1,29 @@
+{
+  "recipient_name": "Soham Satpute",
+  "draft_message": "fuck off dude",
+  "friction_score": 9,
+  "friction_level": "high",
+  "alerts": [
+    {
+      "alert_type": "tone",
+      "severity": "high",
+      "phrase_flagged": "fuck off dude",
+      "explanation": "The message uses profanity and a hostile tone, which conflicts with Soham's preference for friendly, informal but respectful communication.",
+      "suggestion": "Replace with a polite, concise request to stop messaging."
+    },
+    {
+      "alert_type": "emotional_trigger",
+      "severity": "high",
+      "phrase_flagged": "fuck off dude",
+      "explanation": "The aggressive wording is likely to make Soham feel disrespected and annoyed, especially when he's focused on tight deadlines.",
+      "suggestion": "Use a calm, respectful phrasing."
+    }
+  ],
+  "predicted_reaction": "Yaar, yeh bahut rude lag raha hai. Abhi kaam pe dhyan dena hai, isliye aise messages se thoda pause kar de.",
+  "emotional_impact": "Soham feels insulted and irritated, which may disrupt his focus on coding tasks.",
+  "knowledge_gap_flags": [],
+  "rewritten_message": "Hey bro, thoda space de na—abhi code pe dhyan dena hai. Baad mein baat kar lenge.",
+  "rewrite_explanation": "Removed profanity and hostile language, kept the informal friendly tone, added a clear request for space, and acknowledged his current focus on coding tasks.",
+  "send_recommendation": "reconsider",
+  "simulated_at": "2026-04-28T20:11:27.346342"
+}

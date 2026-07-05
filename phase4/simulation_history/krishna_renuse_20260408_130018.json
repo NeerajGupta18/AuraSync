@@ -1,0 +1,25 @@
+{
+  "recipient_name": "Krishna Renuse",
+  "draft_message": "ccnlp ka write up likha kya",
+  "friction_score": 4,
+  "friction_level": "low",
+  "alerts": [
+    {
+      "alert_type": "knowledge_gap",
+      "severity": "low",
+      "phrase_flagged": "ccnlp ka write up likha kya",
+      "explanation": "Krishna may not be sure which specific write‑up you refer to; the message also omits the 11 o’clock deadline he’s worried about.",
+      "suggestion": "Specify the task and remind about the deadline."
+    }
+  ],
+  "predicted_reaction": "Bhai, thoda clear kar de, kaun sa ccnlp write‑up chahiye? 11 baje tak submit karna hai, jaldi bata!",
+  "emotional_impact": "Neutral‑to‑slightly stressful because it lacks deadline context.",
+  "knowledge_gap_flags": [
+    "assumes recipient knows which write‑up is meant",
+    "doesn't mention the 11 o’clock deadline"
+  ],
+  "rewritten_message": "Bhai, ccnlp ka write‑up likh diya? 11 baje tak submit karna hai, jaldi bata 🙏",
+  "rewrite_explanation": "Added a friendly greeting, clarified the request, reminded about the 11 o’clock deadline, and included an emoji to match Krishna’s informal style.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-08T13:00:18.864681"
+}

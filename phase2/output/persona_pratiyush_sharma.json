@@ -1,0 +1,95 @@
+{
+  "recipient_name": "Pratiyush Sharma",
+  "user_alias": "Neeraj Gupta",
+  "generated_at": "2026-04-01T19:06:42.767684",
+  "source_message_count": 571,
+  "source_date_range": [
+    "2024-07-16",
+    "2026-03-27"
+  ],
+  "confidence": "medium",
+  "formality": {
+    "level": "very_casual",
+    "uses_slang": true,
+    "uses_emoji": true,
+    "avg_message_length": "medium",
+    "preferred_greeting": "Good morning bhai"
+  },
+  "emotional": {
+    "known_stressors": [
+      "project deadlines",
+      "assignment submissions",
+      "group coordination pressure",
+      "CV and resume preparation"
+    ],
+    "positive_triggers": [
+      "receiving code/files from peers",
+      "quick acknowledgement (Ok, Ha)",
+      "friendly banter with \"bhai\""
+    ],
+    "sensitivity_notes": [
+      "gets uneasy when blamed or when requests are vague",
+      "prefers polite, direct asks"
+    ],
+    "current_mood_context": "Feeling pressured by upcoming assignments and CV preparation but remains cooperative"
+  },
+  "interests": {
+    "primary_interests": [
+      "software development (C++, SQL, Python)",
+      "data preprocessing and machine learning",
+      "college lab and mini‑project work",
+      "career building (CV, GitHub, resume)"
+    ],
+    "academic_or_work_context": "college engineering coursework and project work",
+    "recurring_topics": [
+      "code sharing",
+      "database queries and triggers",
+      "data cleaning scripts",
+      "lab assignments",
+      "group project logistics",
+      "CV/resume queries"
+    ]
+  },
+  "communication": {
+    "responds_well_to": [
+      "clear, specific requests for code or files",
+      "friendly informal tone with \"bhai\"",
+      "quick acknowledgements"
+    ],
+    "dislikes": [
+      "vague or overly formal requests",
+      "being blamed or harsh language"
+    ],
+    "typical_response_speed": "fast",
+    "multi_message_sender": true
+  },
+  "knowledge": {
+    "assumed_shared_knowledge": [
+      "C++ syntax and OOP concepts",
+      "SQL DDL/DML and trigger creation",
+      "Python pandas data cleaning",
+      "basic machine learning models (RF, XGBoost, LSTM)",
+      "college project requirements"
+    ],
+    "recipient_specific_knowledge": [
+      "group members (Soham, Krishna, Rohit, Adit)",
+      "specific lab codes and assignment details",
+      "CV questions asked by the teacher"
+    ],
+    "potential_knowledge_gaps": [
+      "advanced deep‑learning techniques",
+      "specific dataset domain knowledge beyond provided Kaggle links"
+    ]
+  },
+  "one_line_summary": "A very casual, tech‑savvy student who coordinates group projects, shares code, and seeks quick help while juggling deadlines.",
+  "dos": [
+    "Use informal, friendly language (e.g., \"bhai\")",
+    "Be specific about the code/file or task needed",
+    "Respond promptly and acknowledge requests"
+  ],
+  "donts": [
+    "Use overly formal or stiff language",
+    "Make vague or ambiguous requests",
+    "Ignore or delay on time‑sensitive tasks"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "formality": {
+    "level": "very_casual",
+    "uses_slang": true,
+    "uses_emoji": true,
+    "avg_message_length": "short",
+    "preferred_greeting": null
+  },
+  "emotional": {
+    "known_stressors": [
+      "tight deadlines",
+      "need to submit code before 11",
+      "incomplete assignments"
+    ],
+    "positive_triggers": [
+      "code working",
+      "receiving help quickly",
+      "positive feedback like \"Badiya\""
+    ],
+    "sensitivity_notes": [
+      "frustration when peers delay",
+      "pressure to finish quickly"
+    ],
+    "current_mood_context": "stressed about upcoming deadline but motivated to finish"
+  },
+  "interests": {
+    "primary_interests": [
+      "coding",
+      "C programming",
+      "postfix to infix conversion",
+      "YouTube tutorials"
+    ],
+    "academic_or_work_context": "student working on programming assignments",
+    "recurring_topics": [
+      "code sharing",
+      "group deadlines",
+      "tutorial references",
+      "resource links"
+    ]
+  },
+  "communication": {
+    "responds_well_to": [
+      "clear, concise requests",
+      "direct code snippets",
+      "friendly informal tone"
+    ],
+    "dislikes": [
+      "vague instructions",
+      "late responses",
+      "overly formal language"
+    ],
+    "typical_response_speed": "fast",
+    "multi_message_sender": true
+  },
+  "knowledge": {
+    "assumed_shared_knowledge": [
+      "basic C syntax",
+      "postfix/infix concepts",
+      "group project timelines"
+    ],
+    "recipient_specific_knowledge": [
+      "references to Neeraj, Pratiyush, group members",
+      "specific assignment deadlines"
+    ],
+    "potential_knowledge_gaps": [
+      "details of Tutorial 9",
+      "exact requirements for some code tasks"
+    ]
+  },
+  "one_line_summary": "Krishna is a very casual, Hindi‑English speaking peer who frequently discusses coding tasks, deadlines, and seeks quick, informal help.",
+  "dos": [
+    "Use short, informal Hindi/English mix.",
+    "Provide code snippets or links promptly.",
+    "Acknowledge deadlines and respond quickly."
+  ],
+  "donts": [
+    "Avoid formal or overly technical language.",
+    "Do not ignore the 11 o’clock deadline.",
+    "Do not give vague or incomplete instructions."
+  ],
+  "confidence": "medium",
+  "recipient_name": "Krishna Renuse",
+  "user_alias": "Krishna Renuse",
+  "generated_at": "2026-04-08T12:58:21.511757",
+  "source_message_count": 1154,
+  "source_date_range": [
+    "2024-07-08",
+    "2026-03-30"
+  ]
+}

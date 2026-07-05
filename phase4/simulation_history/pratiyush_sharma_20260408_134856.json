@@ -1,0 +1,22 @@
+{
+  "recipient_name": "Pratiyush Sharma",
+  "draft_message": "Rcb will win today",
+  "friction_score": 7,
+  "friction_level": "high",
+  "alerts": [
+    {
+      "alert_type": "assumption",
+      "severity": "high",
+      "phrase_flagged": "Rcb will win today",
+      "explanation": "The message is about cricket and unrelated to Pratiyush's current focus on collaborative coding tasks, which may be seen as off‑topic and distracting.",
+      "suggestion": "Keep the content task‑oriented and relevant to the project."
+    }
+  ],
+  "predicted_reaction": "Yaar, thoda kaam pe dhyan de, RCB ka kya? 😅",
+  "emotional_impact": "Mild annoyance due to off‑topic content.",
+  "knowledge_gap_flags": [],
+  "rewritten_message": "Bhai, aaj ka code snippet ready hai, badiya? 👍",
+  "rewrite_explanation": "Replaced the unrelated cricket statement with a concise, informal, task‑focused line using Hindi‑English slang and a thumbs‑up emoji, matching Pratiyush's communication style.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-08T13:48:56.892104"
+}

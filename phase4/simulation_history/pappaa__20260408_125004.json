@@ -1,0 +1,22 @@
+{
+  "recipient_name": "Pappaa🤍",
+  "draft_message": "reached college",
+  "friction_score": 2,
+  "friction_level": "low",
+  "alerts": [
+    {
+      "alert_type": "tone",
+      "severity": "low",
+      "phrase_flagged": null,
+      "explanation": "The message is extremely brief and lacks the casual emoji flair Pappaa prefers, which might feel a bit too plain.",
+      "suggestion": "Add a friendly emoji or two."
+    }
+  ],
+  "predicted_reaction": "Nice, you made it! 👍",
+  "emotional_impact": "Provides a quick, reassuring update that eases mild stress.",
+  "knowledge_gap_flags": [],
+  "rewritten_message": "Reached college! 🎉✈️",
+  "rewrite_explanation": "Added celebratory and travel emojis to match Pappaa's informal, emoji‑rich style while keeping the message ultra‑short.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-08T12:50:04.349002"
+}

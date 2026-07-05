@@ -1,0 +1,447 @@
+10/2/23, 2:50 PM - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. *Learn more*.
+10/2/23, 5:13 PM - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. *Learn more*.
+10/3/23, 12:53 PM - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. *Learn more*.
+10/3/23, 5:06 PM - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. *Learn more*.
+10/30/23, 7:44 PM - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. *Learn more*.
+1/25/24, 10:44 PM - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. *Learn more*.
+2/9/24, 11:05 AM - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. *Learn more*.
+6/2/24, 1:02 PM - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. *Learn more*.
+7/31/24, 1:53 PM - Neeraj Gupta: #include<stdio.h>
+
+struct Student
+{
+    int rollno;
+    char name[50];
+    float percent;
+    char div;
+};
+
+void display(struct Student stud[], int n);
+void bubblesort(struct Student stud[], int n);
+void selectionsort(struct Student stud[], int n);
+void insertionsort(struct Student stud[], int n);
+
+int main() {
+    int n;
+    printf("Enter no of students ");
+    scanf("%d", &n);
+    struct Student stud[n];
+    for(int i = 0; i < n; i++) {
+        printf("\nEnter name: ");
+        scanf("%s", stud[i].name);
+        printf("Enter roll: ");
+        scanf("%d", &stud[i].rollno);
+        printf("Enter percent: ");
+        scanf("%f", &stud[i].percent);
+        printf("Enter division: ");
+        scanf(" %c", &stud[i].div);
+    }
+    display(stud, n);
+
+    int ch;
+    char z = 'Y';
+    while(z == 'Y' || z == 'y') {
+        printf("Choose the sorting technique \n1. Bubble Sort \n2. Selection Sort \n3. Insertion Sort\n");
+        printf("Enter your Choice ");
+        scanf("%d", &ch);
+
+        switch(ch) {
+            case 1:
+                bubblesort(stud, n); //function call for bubble sort
+                break;
+            case 2:
+                selectionsort(stud, n); //function call for selection sort
+                break;
+            case 3:
+                insertionsort(stud, n); //function call for insertion sort
+                break;
+            default:
+                printf("Invalid choice!\n");
+                break;
+        }
+        printf("Do you want to continue? (y/n): ");
+        scanf(" %c", &z); 
+    }
+
+    return 0;
+}
+
+void display(struct Student stud[], int n) {
+    printf("\n\nRoll \tName \tPercent \tDivision");
+    for(int i = 0; i < n; i++) {
+        printf("\n");
+        printf("%d\t", stud[i].rollno);
+        printf("%s\t", stud[i].name);
+        printf("%f\t", stud[i].percent);
+        printf("%c\t", stud[i].div);
+    }
+    printf("\n\n");
+}
+
+void bubblesort(struct Student stud[], int n) {
+    struct Student temp;
+    for(int i = 0; i < n; i++) {
+        display(stud, n);
+        for(int j = 0; j < n - 1; j++) {
+            if(stud[j].rollno > stud[j + 1].rollno) {
+                temp = stud[j];
+                stud[j] = stud[j + 1];
+                stud[j + 1] = temp;
+            }
+        }
+    }
+    printf("\n(Bubble)The roll numbers in ascending order are: ");
+    display(stud, n);
+}
+
+void selectionsort(struct Student stud[], int n) {
+    struct Student temp;
+    int minno = 0;
+    for(int i = 0; i < n; i++) {
+        display(stud, n);
+        minno = i;
+        for(int j = i + 1; j < n; j++) {
+            if(stud[j].rollno < stud[minno].rollno)
+                minno = j;
+        }
+        if(minno != i) {
+            temp = stud[i];
+            stud[i] = stud[minno];
+            stud[minno] = temp;
+        }
+    }
+    printf("\n(Selection)The roll numbers in ascending order are: ");
+    display(stud, n);
+}
+
+void insertionsort(struct Student stud[], int n) {
+    struct Student key;
+    int j;
+    for(int i = 1; i < n; i++) {
+        key = stud[i];
+        j = i - 1;
+        while(j >= 0 && stud[j].rollno > key.rollno) {
+            stud[j + 1] = stud[j];
+            j--;
+        }
+        stud[j + 1] = key;
+    }
+    printf("\n(Insertion)The roll numbers in ascending order are: ");
+    display(stud, n);
+}
+8/7/24, 10:11 AM - Soham Satpute: Cristiano Ronaldo (born February 5, 1985, Funchal, Madeira, Portugal) is a Portuguese football (soccer) forward who is one of the greatest players of his generation. The winner of five Ballon d’Or awards, he is among the sport’s top goal scorers.Ronaldo’s father, José Dinis Aveiro, was the equipment manager for the local club Andorinha. (The name Ronaldo was added to Cristiano’s name in honor of his father’s favorite movie actor, Ronald Reagan, who was U.S. president at the time of Cristiano’s birth.) At age 15 Ronaldo was diagnosed with a heart condition that necessitated surgery, but he was sidelined only briefly and made a full recovery. He first played for Clube Desportivo Nacional of Madeira and then transferred to Sporting Clube de Portugal (known as Sporting Lisbon), where he played for that club’s various youth teams before making his debut on Sporting’s first team in 2002.
+8/7/24, 10:16 AM - Soham Satpute: <Media omitted>
+8/7/24, 10:16 AM - Soham Satpute: <Media omitted>
+8/7/24, 7:40 PM - Soham Satpute: Hii
+8/7/24, 7:40 PM - Soham Satpute: 
+10/17/24, 2:12 AM - Soham Satpute: Bhai sunna
+10/17/24, 2:12 AM - Soham Satpute: Tera lab 4 bhej na ek baar
+10/17/24, 2:13 AM - Neeraj Gupta: Kar raha hu hote hi bhejta
+10/17/24, 2:27 AM - Neeraj Gupta: <Media omitted>
+10/18/24, 9:59 PM - Neeraj Gupta: <Media omitted>
+10/18/24, 9:59 PM - Neeraj Gupta: <Media omitted>
+11/6/24, 1:49 PM - Soham Satpute: https://www.youtube.com/watch?v=D2cwvpJSBX4&t=115s
+11/6/24, 1:50 PM - Soham Satpute: <Media omitted>
+11/6/24, 1:52 PM - Soham Satpute: <Media omitted>
+11/12/24, 8:57 AM - Soham Satpute: <Media omitted>
+11/13/24, 8:30 AM - Neeraj Gupta: <Media omitted>
+2/21/25, 2:01 PM - Neeraj Gupta: class avl_node
+
+{
+
+int value;
+
+string word, meaning;
+
+avl_node *left, *right;
+
+public:
+
+friend class avlTree;
+
+};
+2/21/25, 2:02 PM - Neeraj Gupta: class avlTree
+
+{ avl_node *root;
+
+public:
+
+int height(avl_node *);
+
+int diff(avl_node *);
+
+avl_node *rr_rotation(avl_node *);
+
+avl_node *ll_rotation(avl_node *);
+
+avl_node *lr_rotation(avl_node *);
+
+avl_node *rl_rotation(avl_node *);
+
+avl_node* balance(avl_node *);
+
+avl_node* insert();
+
+avl_node* insert(avl_node *, avl_node *);
+
+void display(avl_node *, int);
+
+void inorder(avl_node *);
+
+void preorder(avl_node *);
+
+void postorder(avl_node *);
+
+avlTree()
+
+{
+
+root = NULL;
+
+}
+
+};
+3/21/25, 7:13 PM - Soham Satpute: <Media omitted>
+3/21/25, 7:13 PM - Soham Satpute: <Media omitted>
+3/21/25, 7:13 PM - Soham Satpute: <Media omitted>
+3/21/25, 7:13 PM - Soham Satpute: <Media omitted>
+3/21/25, 7:13 PM - Soham Satpute: <Media omitted>
+3/21/25, 7:13 PM - Soham Satpute: <Media omitted>
+3/21/25, 7:13 PM - Soham Satpute: <Media omitted>
+3/21/25, 7:13 PM - Soham Satpute: <Media omitted>
+3/21/25, 7:13 PM - Soham Satpute: <Media omitted>
+3/21/25, 7:13 PM - Soham Satpute: <Media omitted>
+3/21/25, 7:13 PM - Soham Satpute: <Media omitted>
+3/21/25, 7:13 PM - Soham Satpute: <Media omitted>
+3/21/25, 7:13 PM - Soham Satpute: <Media omitted>
+3/21/25, 7:13 PM - Soham Satpute: <Media omitted>
+4/10/25, 11:30 PM - Soham Satpute: from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
+
+mae = mean_absolute_error(y_test_actual, lstm_pred)
+mse = mean_squared_error(y_test_actual, lstm_pred)  
+rmse = np.sqrt(mse)  
+r2 = r2_score(y_test_actual, lstm_pred)
+
+print(f"LSTM Model Performance:")
+print(f"MAE:  {mae:.2f}")
+print(f"RMSE: {rmse:.2f}")
+print(f"R² Score: {r2:.4f}")
+8/1/25, 9:15 AM - Soham Satpute: bhai kya karna hai?
+8/1/25, 9:15 AM - Soham Satpute: aur attendance hui kya
+8/1/25, 9:15 AM - Soham Satpute: ?
+8/1/25, 9:17 AM - Soham Satpute: 
+8/1/25, 9:21 AM - Soham Satpute: #include <stdio.h>
+
+struct Process {
+    int pid;
+    int arrival_time;
+    int burst_time;
+    int waiting_time;
+    int turnaround_time;
+    int completion_time;
+};
+
+int main() {
+    int n, i, j;
+    printf("Enter the number of processes: ");
+    scanf("%d", &n);
+
+    struct Process p[n];
+
+    for (i = 0; i < n; i++) {
+        p[i].pid = i + 1;
+        printf("Enter arrival time for Process %d: ", i + 1);
+        scanf("%d", &p[i].arrival_time);
+        printf("Enter burst time for Process %d: ", i + 1);
+        scanf("%d", &p[i].burst_time);
+    }
+
+    for (i = 0; i < n - 1; i++) {
+        for (j = 0; j < n - i - 1; j++) {
+            if (p[j].arrival_time > p[j + 1].arrival_time) {
+                struct Process temp = p[j];
+                p[j] = p[j + 1];
+                p[j + 1] = temp;
+            }
+        }
+    }
+
+    int current_time = 0;
+    for (i = 0; i < n; i++) {
+        if (current_time < p[i].arrival_time) {
+            current_time = p[i].arrival_time;  
+        }
+
+        p[i].completion_time = current_time + p[i].burst_time;
+        p[i].turnaround_time = p[i].completion_time - p[i].arrival_time;
+        p[i].waiting_time = p[i].turnaround_time - p[i].burst_time;
+        current_time = p[i].completion_time;
+    }
+
+    printf("\nProcess\tAT\tBT\tCT\tTAT\tWT\n");
+    for (i = 0; i < n; i++) {
+        printf("P%d\t%d\t%d\t%d\t%d\t%d\n",
+               p[i].pid,
+               p[i].arrival_time,
+               p[i].burst_time,
+               p[i].completion_time,
+               p[i].turnaround_time,
+               p[i].waiting_time);
+    }
+
+    return 0;
+}
+8/1/25, 9:21 AM - Soham Satpute: yeh sahi hai code?
+8/1/25, 9:22 AM - Neeraj Gupta: Haa yeh complete code hai
+8/1/25, 9:22 AM - Neeraj Gupta: Usko abhi sirf input aur output hi chahiye bas
+8/1/25, 9:23 AM - Soham Satpute: Voh toh user se lene hai na
+8/1/25, 9:23 AM - Neeraj Gupta: Haa
+8/1/25, 9:23 AM - Neeraj Gupta: Completion time turn around aur burst ka logic nhi chahiye
+8/1/25, 9:24 AM - Soham Satpute: Toh?
+8/1/25, 9:24 AM - Neeraj Gupta: Abhi sirf usne process arrival time aur burst time input lene bola hai
+8/1/25, 9:25 AM - Neeraj Gupta: Aur display
+8/1/25, 9:25 AM - Soham Satpute: p[i].completion_time = current_time + p[i].burst_time;
+        p[i].turnaround_time = p[i].completion_time - p[i].arrival_time;
+        p[i].waiting_time = p[i].turnaround_time - p[i].burst_time;
+        current_time = p[i].completion_time;
+8/1/25, 9:25 AM - Soham Satpute: yeh sahi hai?
+8/1/25, 9:25 AM - Neeraj Gupta: Yeh nhi abhi
+9/12/25, 10:05 AM - Soham Satpute: Ma'am kya sabka dekh rahi hai??
+9/12/25, 10:05 AM - Neeraj Gupta: haa bhai
+9/12/25, 10:05 AM - Neeraj Gupta: attendance present karne ke baad hi deri hai
+9/12/25, 10:06 AM - Soham Satpute: Bhej de yaar code
+9/12/25, 10:06 AM - Soham Satpute: 🙏
+9/12/25, 10:06 AM - Neeraj Gupta: #include <stdio.h>
+#include <stdbool.h>
+
+int main() {
+    int n, m;
+    printf("Enter number of processes: ");
+    scanf("%d", &n);
+    printf("Enter number of resources: ");
+    scanf("%d", &m);
+
+    int Allocation[n][m], Max[n][m], Need[n][m], Available[m], Work[m];
+    bool Finish[n];
+
+    printf("\nEnter Allocation matrix:\n");
+    for(int i=0; i<n; i++) {
+        for(int j=0; j<m; j++) {
+            scanf("%d", &Allocation[i][j]);
+        }
+    }
+
+    printf("\nEnter Max matrix:\n");
+    for(int i=0; i<n; i++) {
+        for(int j=0; j<m; j++) {
+            scanf("%d", &Max[i][j]);
+        }
+    }
+
+    printf("\nEnter Available resources:\n");
+    for(int j=0; j<m; j++) {
+        scanf("%d", &Available[j]);
+    }
+
+    for(int i=0; i<n; i++) {
+        for(int j=0; j<m; j++) {
+            Need[i][j] = Max[i][j] - Allocation[i][j];
+        }
+    }
+
+    for(int j=0; j<m; j++) {
+        Work[j] = Available[j];
+    }
+
+    for(int i=0; i<n; i++) {
+        Finish[i] = false;
+    }
+
+    printf("\nNeed Matrix:\n");
+    for(int i=0; i<n; i++) {
+        for(int j=0; j<m; j++) {
+            printf("%d ", Need[i][j]);
+        }
+        printf("\n");
+    }
+
+    printf("\nWork = Available = ");
+    for(int j=0; j<m; j++) {
+        printf("%d", Work[j]);
+    }
+    printf("\n");
+
+    printf("\nFinish array:\n");
+    for(int i=0; i<n; i++) {
+        printf("P%d: %s\n", i, Finish[i] ? "true" : "false");
+    }
+
+    return 0;
+}
+9/12/25, 10:06 AM - Neeraj Gupta: yeh aadha code hai lekin step 1 tak
+9/16/25, 10:26 AM - Soham Satpute: <Media omitted>
+9/22/25, 9:00 AM - Soham Satpute: <Media omitted>
+9/22/25, 1:03 PM - Soham Satpute: 
+9/22/25, 1:04 PM - Soham Satpute: Maat la rehne de
+9/22/25, 1:19 PM - Neeraj Gupta: Thike
+10/14/25, 8:55 PM - Soham Satpute: https://colab.research.google.com/drive/15RIcs-r4l94PBDGXAA_O_NGXpjnQozXc?usp=sharing
+10/14/25, 8:55 PM - Soham Satpute: 
+10/14/25, 8:56 PM - Soham Satpute: Bhai isska dekhle visualization hai
+10/14/25, 8:56 PM - Soham Satpute: Baas dashboard bana de
+10/14/25, 8:57 PM - Neeraj Gupta: Yes dekta hu
+11/4/25, 3:12 PM - Soham Satpute: 
+11/8/25, 8:51 PM - Soham Satpute: This message was deleted
+11/8/25, 8:51 PM - Soham Satpute: bhai issme project ke screen shots add karde na
+11/8/25, 8:51 PM - Soham Satpute: results vale section me
+11/8/25, 8:52 PM - Neeraj Gupta: Yes karta hu
+11/8/25, 8:56 PM - Soham Satpute: <Media omitted>
+11/8/25, 8:57 PM - Soham Satpute: issme kar na formatting thik ki abhi
+11/8/25, 8:58 PM - Neeraj Gupta: Sunn na mere laptop mein property open nhi hora
+11/8/25, 8:59 PM - Neeraj Gupta: Pages pe iska formatting change ho jata
+11/8/25, 8:59 PM - Neeraj Gupta: Teko bhejta sc tu karde na add
+11/8/25, 8:59 PM - Soham Satpute: theke
+11/8/25, 8:59 PM - Neeraj Gupta: <Media omitted>
+11/8/25, 8:59 PM - Neeraj Gupta: <Media omitted>
+11/8/25, 8:59 PM - Neeraj Gupta: <Media omitted>
+11/8/25, 8:59 PM - Neeraj Gupta: <Media omitted>
+11/8/25, 8:59 PM - Neeraj Gupta: <Media omitted>
+11/8/25, 8:59 PM - Neeraj Gupta: <Media omitted>
+11/8/25, 8:59 PM - Neeraj Gupta: <Media omitted>
+11/8/25, 8:59 PM - Neeraj Gupta: <Media omitted>
+11/8/25, 8:59 PM - Neeraj Gupta: <Media omitted>
+11/13/25, 9:02 PM - Soham Satpute: This message was deleted
+2/10/26, 7:00 PM - Neeraj Gupta: 
+2/10/26, 7:03 PM - Neeraj Gupta: 
+2/10/26, 9:47 PM - Neeraj Gupta: 
+2/15/26, 2:01 PM - Soham Satpute: <Media omitted>
+2/18/26, 10:46 PM - Soham Satpute: Bhai
+2/18/26, 10:46 PM - Soham Satpute: CV ke CCA keliye kya poster banana hai ?
+2/18/26, 10:47 PM - Soham Satpute: Topic?
+2/19/26, 9:47 AM - Neeraj Gupta: Fire Detection Using Digital Image Processing
+2/19/26, 9:47 AM - Neeraj Gupta: Mein ppt banata tu poster bana de aaj
+2/19/26, 9:48 AM - Neeraj Gupta: Fhir kar denge upload
+2/19/26, 10:12 AM - Soham Satpute: Okk
+2/19/26, 6:25 PM - Neeraj Gupta: <Media omitted>
+2/19/26, 6:27 PM - Neeraj Gupta: <Media omitted>
+2/19/26, 7:33 PM - Soham Satpute: <Media omitted>
+2/19/26, 7:36 PM - Neeraj Gupta: Ai se banaya kya?
+2/19/26, 7:36 PM - Soham Satpute: Yeahh
+2/19/26, 7:37 PM - Soham Satpute: Baas isska pdf banna hai
+2/19/26, 7:37 PM - Neeraj Gupta: Haa
+2/19/26, 7:38 PM - Neeraj Gupta: Vaise kal PTC ke liye aane wale?
+2/19/26, 7:40 PM - Soham Satpute: Soch hi rahe hai
+2/19/26, 7:40 PM - Soham Satpute: Pata nai
+2/19/26, 7:40 PM - Neeraj Gupta: Acha bata meko
+2/19/26, 7:41 PM - Soham Satpute: Ha kuch decide hone pe batata hu
+2/19/26, 7:41 PM - Neeraj Gupta: Haa
+2/19/26, 10:21 PM - Soham Satpute: Ptc ka toh nhi hone wala
+2/19/26, 10:34 PM - Neeraj Gupta: Acha
+2/20/26, 7:26 PM - Neeraj Gupta: <Media omitted>
+2/20/26, 7:26 PM - Neeraj Gupta: <Media omitted>
+2/20/26, 7:26 PM - Neeraj Gupta: https://drive.google.com/drive/folders/1wg2J_UtADaHV4XW9xicIAeCJOW7r--xg?usp=sharing
+2/20/26, 7:26 PM - Soham Satpute: Kardiya upload?
+2/20/26, 7:26 PM - Neeraj Gupta: Meine kar diya upload tu bhi kar de classroom pe
+2/20/26, 7:26 PM - Soham Satpute: Kisi ek ko hi karna tha ig
+2/20/26, 7:27 PM - Neeraj Gupta: Haa boli thi voh
+2/20/26, 7:27 PM - Neeraj Gupta: Fhir bhi safer side ke liye tu bhi kar hi de
+2/20/26, 7:28 PM - Soham Satpute: Okayy

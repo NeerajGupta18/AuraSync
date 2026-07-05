@@ -1,0 +1,38 @@
+{
+  "recipient_name": "Krishna Renuse",
+  "draft_message": "college aara hai",
+  "friction_score": 8,
+  "friction_level": "high",
+  "alerts": [
+    {
+      "alert_type": "vague_instruction",
+      "severity": "high",
+      "phrase_flagged": "college aara hai",
+      "explanation": "Krishna needs a clear, actionable request. The phrase gives no idea what help is needed, causing confusion and extra effort.",
+      "suggestion": "Specify the exact task or code snippet you need help with."
+    },
+    {
+      "alert_type": "deadline_omission",
+      "severity": "medium",
+      "phrase_flagged": null,
+      "explanation": "Krishna is stressed about the 11 o’clock deadline; not mentioning it may make him think the sender isn’t aware of the urgency.",
+      "suggestion": "Mention the 11 o’clock deadline explicitly."
+    },
+    {
+      "alert_type": "knowledge_gap",
+      "severity": "medium",
+      "phrase_flagged": null,
+      "explanation": "The sender assumes Krishna knows what “college aara hai” refers to, but Krishna may not have that context.",
+      "suggestion": "Provide brief context or reference to the specific assignment."
+    }
+  ],
+  "predicted_reaction": "Yaar, yeh kya? Thoda clear bol, kaun sa kaam hai aur deadline 11 baje tak hai na? Jaldi bata, warna time waste ho jayega.",
+  "emotional_impact": "Frustration and mild annoyance due to vagueness and lack of deadline awareness.",
+  "knowledge_gap_flags": [
+    "sender assumes Krishna knows the specific college task without explanation"
+  ],
+  "rewritten_message": "Hey, college ka kaam aa raha hai, code submit karna hai by 11 o’clock. Kya tum meri current snippet dekh ke quick feedback de sakte ho? Badiya!",
+  "rewrite_explanation": "Added explicit deadline, clarified the request (review code snippet), kept the informal Hindi‑English mix, and used a friendly tone with a quick‑help cue.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-30T07:27:05.898740"
+}

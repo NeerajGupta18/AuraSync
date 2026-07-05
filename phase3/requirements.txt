@@ -1,0 +1,17 @@
+# AuraSync Phase 3 — ToM Simulation Engine
+# Install: pip install -r requirements.txt
+
+# LLM API (same as Phase 2 — reuse your existing key)
+openai>=1.30.0          # works with OpenAI and Groq (OpenAI-compatible)
+
+# Google Gemini (alternative)
+# google-generativeai>=0.7.0
+
+# Data validation
+pydantic>=2.0.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=7.0

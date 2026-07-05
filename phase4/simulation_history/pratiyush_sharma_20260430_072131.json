@@ -1,0 +1,29 @@
+{
+  "recipient_name": "Pratiyush Sharma",
+  "draft_message": "please send notes",
+  "friction_score": 4,
+  "friction_level": "low",
+  "alerts": [
+    {
+      "alert_type": "tone",
+      "severity": "low",
+      "phrase_flagged": "please send notes",
+      "explanation": "The message is polite but a bit too formal for Pratiyush, who prefers a casual Hindi‑English mix.",
+      "suggestion": "Add Hindi slang and a friendly emoji."
+    },
+    {
+      "alert_type": "emoji",
+      "severity": "low",
+      "phrase_flagged": null,
+      "explanation": "Pratiyush likes emojis for positive reinforcement; none are present.",
+      "suggestion": "Include a thumbs‑up or similar emoji."
+    }
+  ],
+  "predicted_reaction": "Sure yaar, notes bhej deta hoon 👍",
+  "emotional_impact": "Neutral to slightly positive; the brief request is fine but could feel a bit stiff.",
+  "knowledge_gap_flags": [],
+  "rewritten_message": "Notes bhej de yaar, thik hai? 👍",
+  "rewrite_explanation": "Switched to a Hindi‑English mix, added casual slang ('de yaar', 'thik hai'), and included a thumbs‑up emoji to match Pratiyush's preferred tone and style.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-30T07:21:31.966213"
+}

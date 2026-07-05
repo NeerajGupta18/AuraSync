@@ -1,0 +1,31 @@
+{
+  "recipient_name": "Krishna Renuse",
+  "draft_message": "dick",
+  "friction_score": 9,
+  "friction_level": "high",
+  "alerts": [
+    {
+      "alert_type": "tone",
+      "severity": "high",
+      "phrase_flagged": "dick",
+      "explanation": "The word is vulgar and can be seen as offensive. Krishna prefers informal but respectful language.",
+      "suggestion": "Replace with a neutral or friendly greeting."
+    },
+    {
+      "alert_type": "vagueness",
+      "severity": "high",
+      "phrase_flagged": null,
+      "explanation": "The message provides no context, request, or deadline acknowledgment, which Krishna dislikes.",
+      "suggestion": "Add a clear, concise request and mention the 11 o’clock deadline."
+    }
+  ],
+  "predicted_reaction": "Arrey yaar, yeh kya? Samajh nahi aaya aur thoda rude lag raha hai. Kuch clear aur friendly likho na, deadline ka bhi dhyan rakho.",
+  "emotional_impact": "Krishna feels confused and slightly offended, increasing stress.",
+  "knowledge_gap_flags": [
+    "Assumes recipient knows why the word 'dick' is being used."
+  ],
+  "rewritten_message": "Hey bro, can you quickly look at my code snippet? Need it working before 11 o’clock. Badiya 🙏",
+  "rewrite_explanation": "Added a friendly greeting, clear request, deadline mention, and a casual Hindi‑English mix with an emoji. Removed vulgar language and vague content.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-28T20:10:23.037510"
+}

@@ -1,0 +1,94 @@
+{
+  "recipient_name": "Raashiii💜",
+  "user_alias": "Neeraj Gupta",
+  "generated_at": "2026-04-01T19:00:47.492082",
+  "source_message_count": 846,
+  "source_date_range": [
+    "2023-08-10",
+    "2026-03-29"
+  ],
+  "confidence": "medium",
+  "formality": {
+    "level": "very_casual",
+    "uses_slang": true,
+    "uses_emoji": true,
+    "avg_message_length": "very_short",
+    "preferred_greeting": "Broo"
+  },
+  "emotional": {
+    "known_stressors": [
+      "upcoming exams",
+      "missed plans or delays",
+      "poor match outcomes"
+    ],
+    "positive_triggers": [
+      "cricket victories",
+      "birthdays",
+      "social gatherings (concerts, sleepovers)",
+      "friendly banter"
+    ],
+    "sensitivity_notes": [
+      "reacts strongly with crying/laughing emojis",
+      "quickly shifts from excitement to disappointment",
+      "needs reassurance when plans are uncertain"
+    ],
+    "current_mood_context": "Excited about cricket and a birthday celebration while feeling anxious about upcoming exams."
+  },
+  "interests": {
+    "primary_interests": [
+      "cricket",
+      "college studies/exams",
+      "social events (concerts, sleepovers)",
+      "friend group dynamics"
+    ],
+    "academic_or_work_context": "Engineering college, 3rd/4th year exams and project deadlines",
+    "recurring_topics": [
+      "cricket match updates",
+      "exam schedules",
+      "plans for meet‑ups",
+      "birthday wishes"
+    ]
+  },
+  "communication": {
+    "responds_well_to": [
+      "enthusiastic cricket talk",
+      "emojis and playful slang",
+      "quick, direct prompts like \"Bol na please\"",
+      "friendly teasing"
+    ],
+    "dislikes": [
+      "boring matches",
+      "delayed responses",
+      "unclear or broken plans"
+    ],
+    "typical_response_speed": "fast",
+    "multi_message_sender": true
+  },
+  "knowledge": {
+    "assumed_shared_knowledge": [
+      "RCB, MI, Virat, Rohit, cricket terminology",
+      "friend names (Ayesha, Mehek)",
+      "college exam pressures"
+    ],
+    "recipient_specific_knowledge": [
+      "upcoming concert timing",
+      "specific exam dates",
+      "sleepover plans on Saturday"
+    ],
+    "potential_knowledge_gaps": [
+      "detailed academic subject matter",
+      "non‑cricket sports statistics"
+    ]
+  },
+  "one_line_summary": "A very casual, emoji‑rich teen who chats fast, lives for cricket thrills and social plans, but feels exam pressure.",
+  "dos": [
+    "Match her cricket excitement with emojis",
+    "Keep tone informal and use slang like \"bro\" or \"bhai\"",
+    "Reply promptly to maintain momentum"
+  ],
+  "donts": [
+    "Use formal or overly serious language",
+    "Ignore or delay responses to her prompts",
+    "Criticize cricket teams or dismiss her excitement"
+  ]
+}

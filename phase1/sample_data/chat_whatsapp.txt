@@ -1,0 +1,56 @@
+12/01/2024, 10:23 AM - Arjun Mehta: Hey bro what's up
+12/01/2024, 10:25 AM - You: all good yaar, how's the semester going
+12/01/2024, 10:26 AM - Arjun Mehta: bhai don't even ask 😭 submissions are killing me
+12/01/2024, 10:27 AM - Arjun Mehta: got 3 assignments due this week and the prof moved the architecture exam to friday
+12/01/2024, 10:28 AM - You: oof that's rough, which prof?
+12/01/2024, 10:29 AM - Arjun Mehta: sharma sir, he's so unpredictable
+12/01/2024, 10:30 AM - You: haha yeah he does that a lot
+12/01/2024, 10:31 AM - Arjun Mehta: btw did you watch the match last night?? india won bro!!
+12/01/2024, 10:32 AM - You: yes yaar kohli was insane!!
+12/01/2024, 10:33 AM - Arjun Mehta: absolute legend fr fr
+12/01/2024, 11:45 AM - Arjun Mehta: hey can you send me the dbms notes
+12/01/2024, 11:46 AM - You: yeah sure give me 5 mins
+12/01/2024, 11:50 AM - You: sent on whatsapp
+12/01/2024, 11:51 AM - Arjun Mehta: thanks bro you're a lifesaver
+13/01/2024, 09:15 AM - You: bhai good morning, ready for the exam?
+13/01/2024, 09:17 AM - Arjun Mehta: not at all 😭 barely slept, was up till 3 studying
+13/01/2024, 09:18 AM - Arjun Mehta: my head is completely blank rn
+13/01/2024, 09:20 AM - You: relax bro you know this stuff, you helped ME understand normalisation
+13/01/2024, 09:21 AM - Arjun Mehta: haha true true, just stress talking
+13/01/2024, 09:22 AM - Arjun Mehta: okay let's go, we got this
+13/01/2024, 02:30 PM - Arjun Mehta: bro that exam was brutal
+13/01/2024, 02:31 PM - You: ikr the last section was unexpected
+13/01/2024, 02:32 PM - Arjun Mehta: i think i did okay though, fingers crossed
+13/01/2024, 02:33 PM - Arjun Mehta: let's go for chai after this? need a break badly
+13/01/2024, 02:34 PM - You: yes 100%, meet at the canteen?
+13/01/2024, 02:35 AM - Arjun Mehta: yeah see you in 10
+14/01/2024, 08:00 PM - Arjun Mehta: bhai the architecture submission deadline got extended!!
+14/01/2024, 08:01 PM - You: wait seriously?? to when
+14/01/2024, 08:02 PM - Arjun Mehta: next tuesday, sharma sir actually has a heart lmao
+14/01/2024, 08:03 PM - You: hahaha okay that's a relief
+14/01/2024, 08:04 AM - Arjun Mehta: yeah now i can actually do it properly instead of just panicking
+14/01/2024, 08:05 PM - Arjun Mehta: hey also are you free this weekend? thinking of going to the cricket ground to watch the practice match
+14/01/2024, 08:06 PM - You: sounds good, saturday afternoon works for me
+14/01/2024, 08:07 PM - Arjun Mehta: perfect let's do it
+15/01/2024, 11:00 AM - Arjun Mehta: bro quick question, do you understand the OSI model properly?
+15/01/2024, 11:02 AM - You: yeah mostly, which layer are you stuck on
+15/01/2024, 11:03 AM - Arjun Mehta: the transport layer, like what exactly does TCP do vs UDP
+15/01/2024, 11:05 AM - You: okay so TCP is like.. it guarantees delivery, UDP just fires and forgets
+15/01/2024, 11:06 AM - Arjun Mehta: ohh okay that makes sense actually
+15/01/2024, 11:07 AM - Arjun Mehta: so TCP is the responsible one and UDP is the chaotic one lol
+15/01/2024, 11:08 AM - You: haha exactly, that's a good way to remember it
+15/01/2024, 11:09 AM - Arjun Mehta: you explain things so well man, genuinely helpful
+15/01/2024, 11:10 AM - You: anytime bro, that's what we're here for
+16/01/2024, 04:00 PM - Arjun Mehta: bro I'm so done with this semester I swear
+16/01/2024, 04:02 PM - You: what happened
+16/01/2024, 04:03 PM - Arjun Mehta: professor rejected my project proposal AGAIN
+16/01/2024, 04:04 PM - Arjun Mehta: third time bro, i don't even know what he wants anymore
+16/01/2024, 04:05 PM - You: that's frustrating yaar, did he give any feedback?
+16/01/2024, 04:06 PM - Arjun Mehta: just said "not novel enough" like okay thanks for the detailed feedback sir 🙄
+16/01/2024, 04:07 PM - You: lol okay classic, what's your topic?
+16/01/2024, 04:08 PM - Arjun Mehta: something to do with ML applied to sports analytics
+16/01/2024, 04:09 PM - You: ooh that's actually cool, maybe frame it as predictive not just descriptive?
+16/01/2024, 04:10 PM - Arjun Mehta: ohh that's a good angle, like predict player performance before a match
+16/01/2024, 04:11 PM - You: exactly, much more novel
+16/01/2024, 04:12 PM - Arjun Mehta: bro you're a genius, i'll rework it tonight
+16/01/2024, 04:13 PM - You: haha stop, good luck with it!

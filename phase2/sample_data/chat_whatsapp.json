@@ -1,0 +1,1505 @@
+{
+  "meta": {
+    "user_alias": "You",
+    "recipient_name": "Arjun Mehta",
+    "total_messages": 56,
+    "user_message_count": 23,
+    "recipient_message_count": 33,
+    "date_start": "2024-01-12T10:23:00",
+    "date_end": "2024-01-16T16:13:00",
+    "parse_warnings": []
+  },
+  "statistics": {
+    "total_messages": 56,
+    "total_turns": 44,
+    "duration_days": 4,
+    "user": {
+      "message_count": 23,
+      "avg_words_per_message": 6.7,
+      "avg_chars_per_message": 37.22,
+      "avg_burst_length": 1.05,
+      "top_words": [
+        "that's",
+        "good",
+        "the",
+        "haha",
+        "yeah",
+        "for",
+        "you",
+        "okay",
+        "yaar,",
+        "which"
+      ]
+    },
+    "recipient": {
+      "message_count": 33,
+      "avg_words_per_message": 8.67,
+      "avg_chars_per_message": 46.3,
+      "avg_burst_length": 1.5,
+      "top_words": [
+        "the",
+        "bro",
+        "you",
+        "this",
+        "okay",
+        "hey",
+        "got",
+        "match",
+        "just",
+        "let's"
+      ]
+    }
+  },
+  "messages": [
+    {
+      "index": 0,
+      "timestamp": "2024-01-12T10:23:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "Hey bro what's up",
+      "char_count": 17,
+      "word_count": 4
+    },
+    {
+      "index": 1,
+      "timestamp": "2024-01-12T10:25:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "all good yaar, how's the semester going",
+      "char_count": 39,
+      "word_count": 7
+    },
+    {
+      "index": 2,
+      "timestamp": "2024-01-12T10:26:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "bhai don't even ask 😭 submissions are killing me",
+      "char_count": 48,
+      "word_count": 9
+    },
+    {
+      "index": 3,
+      "timestamp": "2024-01-12T10:27:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "got 3 assignments due this week and the prof moved the architecture exam to friday",
+      "char_count": 82,
+      "word_count": 15
+    },
+    {
+      "index": 4,
+      "timestamp": "2024-01-12T10:28:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "oof that's rough, which prof?",
+      "char_count": 29,
+      "word_count": 5
+    },
+    {
+      "index": 5,
+      "timestamp": "2024-01-12T10:29:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "sharma sir, he's so unpredictable",
+      "char_count": 33,
+      "word_count": 5
+    },
+    {
+      "index": 6,
+      "timestamp": "2024-01-12T10:30:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "haha yeah he does that a lot",
+      "char_count": 28,
+      "word_count": 7
+    },
+    {
+      "index": 7,
+      "timestamp": "2024-01-12T10:31:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "btw did you watch the match last night?? india won bro!!",
+      "char_count": 56,
+      "word_count": 11
+    },
+    {
+      "index": 8,
+      "timestamp": "2024-01-12T10:32:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "yes yaar kohli was insane!!",
+      "char_count": 27,
+      "word_count": 5
+    },
+    {
+      "index": 9,
+      "timestamp": "2024-01-12T10:33:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "absolute legend fr fr",
+      "char_count": 21,
+      "word_count": 4
+    },
+    {
+      "index": 10,
+      "timestamp": "2024-01-12T11:45:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "hey can you send me the dbms notes",
+      "char_count": 34,
+      "word_count": 8
+    },
+    {
+      "index": 11,
+      "timestamp": "2024-01-12T11:46:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "yeah sure give me 5 mins",
+      "char_count": 24,
+      "word_count": 6
+    },
+    {
+      "index": 12,
+      "timestamp": "2024-01-12T11:50:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "sent on whatsapp",
+      "char_count": 16,
+      "word_count": 3
+    },
+    {
+      "index": 13,
+      "timestamp": "2024-01-12T11:51:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "thanks bro you're a lifesaver",
+      "char_count": 29,
+      "word_count": 5
+    },
+    {
+      "index": 14,
+      "timestamp": "2024-01-13T09:15:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "bhai good morning, ready for the exam?",
+      "char_count": 38,
+      "word_count": 7
+    },
+    {
+      "index": 15,
+      "timestamp": "2024-01-13T09:17:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "not at all 😭 barely slept, was up till 3 studying",
+      "char_count": 49,
+      "word_count": 11
+    },
+    {
+      "index": 16,
+      "timestamp": "2024-01-13T09:18:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "my head is completely blank rn",
+      "char_count": 30,
+      "word_count": 6
+    },
+    {
+      "index": 17,
+      "timestamp": "2024-01-13T09:20:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "relax bro you know this stuff, you helped ME understand normalisation",
+      "char_count": 69,
+      "word_count": 11
+    },
+    {
+      "index": 18,
+      "timestamp": "2024-01-13T09:21:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "haha true true, just stress talking",
+      "char_count": 35,
+      "word_count": 6
+    },
+    {
+      "index": 19,
+      "timestamp": "2024-01-13T09:22:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "okay let's go, we got this",
+      "char_count": 26,
+      "word_count": 6
+    },
+    {
+      "index": 20,
+      "timestamp": "2024-01-13T14:30:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "bro that exam was brutal",
+      "char_count": 24,
+      "word_count": 5
+    },
+    {
+      "index": 21,
+      "timestamp": "2024-01-13T14:31:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "ikr the last section was unexpected",
+      "char_count": 35,
+      "word_count": 6
+    },
+    {
+      "index": 22,
+      "timestamp": "2024-01-13T14:32:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "i think i did okay though, fingers crossed",
+      "char_count": 42,
+      "word_count": 8
+    },
+    {
+      "index": 23,
+      "timestamp": "2024-01-13T14:33:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "let's go for chai after this? need a break badly",
+      "char_count": 48,
+      "word_count": 10
+    },
+    {
+      "index": 24,
+      "timestamp": "2024-01-13T14:34:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "yes 100%, meet at the canteen?",
+      "char_count": 30,
+      "word_count": 6
+    },
+    {
+      "index": 25,
+      "timestamp": "2024-01-13T02:35:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "yeah see you in 10",
+      "char_count": 18,
+      "word_count": 5
+    },
+    {
+      "index": 26,
+      "timestamp": "2024-01-14T20:00:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "bhai the architecture submission deadline got extended!!",
+      "char_count": 56,
+      "word_count": 7
+    },
+    {
+      "index": 27,
+      "timestamp": "2024-01-14T20:01:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "wait seriously?? to when",
+      "char_count": 24,
+      "word_count": 4
+    },
+    {
+      "index": 28,
+      "timestamp": "2024-01-14T20:02:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "next tuesday, sharma sir actually has a heart lmao",
+      "char_count": 50,
+      "word_count": 9
+    },
+    {
+      "index": 29,
+      "timestamp": "2024-01-14T20:03:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "hahaha okay that's a relief",
+      "char_count": 27,
+      "word_count": 5
+    },
+    {
+      "index": 30,
+      "timestamp": "2024-01-14T08:04:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "yeah now i can actually do it properly instead of just panicking",
+      "char_count": 64,
+      "word_count": 12
+    },
+    {
+      "index": 31,
+      "timestamp": "2024-01-14T20:05:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "hey also are you free this weekend? thinking of going to the cricket ground to watch the practice match",
+      "char_count": 103,
+      "word_count": 19
+    },
+    {
+      "index": 32,
+      "timestamp": "2024-01-14T20:06:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "sounds good, saturday afternoon works for me",
+      "char_count": 44,
+      "word_count": 7
+    },
+    {
+      "index": 33,
+      "timestamp": "2024-01-14T20:07:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "perfect let's do it",
+      "char_count": 19,
+      "word_count": 4
+    },
+    {
+      "index": 34,
+      "timestamp": "2024-01-15T11:00:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "bro quick question, do you understand the OSI model properly?",
+      "char_count": 61,
+      "word_count": 10
+    },
+    {
+      "index": 35,
+      "timestamp": "2024-01-15T11:02:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "yeah mostly, which layer are you stuck on",
+      "char_count": 41,
+      "word_count": 8
+    },
+    {
+      "index": 36,
+      "timestamp": "2024-01-15T11:03:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "the transport layer, like what exactly does TCP do vs UDP",
+      "char_count": 57,
+      "word_count": 11
+    },
+    {
+      "index": 37,
+      "timestamp": "2024-01-15T11:05:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "okay so TCP is like.. it guarantees delivery, UDP just fires and forgets",
+      "char_count": 72,
+      "word_count": 13
+    },
+    {
+      "index": 38,
+      "timestamp": "2024-01-15T11:06:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "ohh okay that makes sense actually",
+      "char_count": 34,
+      "word_count": 6
+    },
+    {
+      "index": 39,
+      "timestamp": "2024-01-15T11:07:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "so TCP is the responsible one and UDP is the chaotic one lol",
+      "char_count": 60,
+      "word_count": 13
+    },
+    {
+      "index": 40,
+      "timestamp": "2024-01-15T11:08:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "haha exactly, that's a good way to remember it",
+      "char_count": 46,
+      "word_count": 9
+    },
+    {
+      "index": 41,
+      "timestamp": "2024-01-15T11:09:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "you explain things so well man, genuinely helpful",
+      "char_count": 49,
+      "word_count": 8
+    },
+    {
+      "index": 42,
+      "timestamp": "2024-01-15T11:10:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "anytime bro, that's what we're here for",
+      "char_count": 39,
+      "word_count": 7
+    },
+    {
+      "index": 43,
+      "timestamp": "2024-01-16T16:00:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "bro I'm so done with this semester I swear",
+      "char_count": 42,
+      "word_count": 9
+    },
+    {
+      "index": 44,
+      "timestamp": "2024-01-16T16:02:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "what happened",
+      "char_count": 13,
+      "word_count": 2
+    },
+    {
+      "index": 45,
+      "timestamp": "2024-01-16T16:03:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "professor rejected my project proposal AGAIN",
+      "char_count": 44,
+      "word_count": 6
+    },
+    {
+      "index": 46,
+      "timestamp": "2024-01-16T16:04:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "third time bro, i don't even know what he wants anymore",
+      "char_count": 55,
+      "word_count": 11
+    },
+    {
+      "index": 47,
+      "timestamp": "2024-01-16T16:05:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "that's frustrating yaar, did he give any feedback?",
+      "char_count": 50,
+      "word_count": 8
+    },
+    {
+      "index": 48,
+      "timestamp": "2024-01-16T16:06:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "just said \"not novel enough\" like okay thanks for the detailed feedback sir 🙄",
+      "char_count": 77,
+      "word_count": 14
+    },
+    {
+      "index": 49,
+      "timestamp": "2024-01-16T16:07:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "lol okay classic, what's your topic?",
+      "char_count": 36,
+      "word_count": 6
+    },
+    {
+      "index": 50,
+      "timestamp": "2024-01-16T16:08:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "something to do with ML applied to sports analytics",
+      "char_count": 51,
+      "word_count": 9
+    },
+    {
+      "index": 51,
+      "timestamp": "2024-01-16T16:09:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "ooh that's actually cool, maybe frame it as predictive not just descriptive?",
+      "char_count": 76,
+      "word_count": 12
+    },
+    {
+      "index": 52,
+      "timestamp": "2024-01-16T16:10:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "ohh that's a good angle, like predict player performance before a match",
+      "char_count": 71,
+      "word_count": 12
+    },
+    {
+      "index": 53,
+      "timestamp": "2024-01-16T16:11:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "exactly, much more novel",
+      "char_count": 24,
+      "word_count": 4
+    },
+    {
+      "index": 54,
+      "timestamp": "2024-01-16T16:12:00",
+      "sender": "Arjun Mehta",
+      "sender_role": "recipient",
+      "text": "bro you're a genius, i'll rework it tonight",
+      "char_count": 43,
+      "word_count": 8
+    },
+    {
+      "index": 55,
+      "timestamp": "2024-01-16T16:13:00",
+      "sender": "You",
+      "sender_role": "user",
+      "text": "haha stop, good luck with it!",
+      "char_count": 29,
+      "word_count": 6
+    }
+  ],
+  "conversation_turns": [
+    {
+      "turn_index": 0,
+      "sender_role": "recipient",
+      "sender": "Arjun Mehta",
+      "message_count": 1,
+      "combined_text": "Hey bro what's up",
+      "nlp_text": "hey bro what's up",
+      "messages": [
+        {
+          "index": 0,
+          "timestamp": "2024-01-12T10:23:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "Hey bro what's up",
+          "char_count": 17,
+          "word_count": 4
+        }
+      ]
+    },
+    {
+      "turn_index": 1,
+      "sender_role": "user",
+      "sender": "You",
+      "message_count": 1,
+      "combined_text": "all good yaar, how's the semester going",
+      "nlp_text": "all good yaar, how's the semester going",
+      "messages": [
+        {
+          "index": 1,
+          "timestamp": "2024-01-12T10:25:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "all good yaar, how's the semester going",
+          "char_count": 39,
+          "word_count": 7
+        }
+      ]
+    },
+    {
+      "turn_index": 2,
+      "sender_role": "recipient",
+      "sender": "Arjun Mehta",
+      "message_count": 2,
+      "combined_text": "bhai don't even ask 😭 submissions are killing me got 3 assignments due this week and the prof moved the architecture exam to friday",
+      "nlp_text": "bhai don't even ask submissions are killing me got 3 assignments due this week and the prof moved the architecture exam to friday",
+      "messages": [
+        {
+          "index": 2,
+          "timestamp": "2024-01-12T10:26:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "bhai don't even ask 😭 submissions are killing me",
+          "char_count": 48,
+          "word_count": 9
+        },
+        {
+          "index": 3,
+          "timestamp": "2024-01-12T10:27:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "got 3 assignments due this week and the prof moved the architecture exam to friday",
+          "char_count": 82,
+          "word_count": 15
+        }
+      ]
+    },
+    {
+      "turn_index": 3,
+      "sender_role": "user",
+      "sender": "You",
+      "message_count": 1,
+      "combined_text": "oof that's rough, which prof?",
+      "nlp_text": "oof that's rough, which prof?",
+      "messages": [
+        {
+          "index": 4,
+          "timestamp": "2024-01-12T10:28:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "oof that's rough, which prof?",
+          "char_count": 29,
+          "word_count": 5
+        }
+      ]
+    },
+    {
+      "turn_index": 4,
+      "sender_role": "recipient",
+      "sender": "Arjun Mehta",
+      "message_count": 1,
+      "combined_text": "sharma sir, he's so unpredictable",
+      "nlp_text": "sharma sir, he's so unpredictable",
+      "messages": [
+        {
+          "index": 5,
+          "timestamp": "2024-01-12T10:29:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "sharma sir, he's so unpredictable",
+          "char_count": 33,
+          "word_count": 5
+        }
+      ]
+    },
+    {
+      "turn_index": 5,
+      "sender_role": "user",
+      "sender": "You",
+      "message_count": 1,
+      "combined_text": "haha yeah he does that a lot",
+      "nlp_text": "haha yeah he does that a lot",
+      "messages": [
+        {
+          "index": 6,
+          "timestamp": "2024-01-12T10:30:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "haha yeah he does that a lot",
+          "char_count": 28,
+          "word_count": 7
+        }
+      ]
+    },
+    {
+      "turn_index": 6,
+      "sender_role": "recipient",
+      "sender": "Arjun Mehta",
+      "message_count": 1,
+      "combined_text": "btw did you watch the match last night?? india won bro!!",
+      "nlp_text": "btw did you watch the match last night? india won bro!",
+      "messages": [
+        {
+          "index": 7,
+          "timestamp": "2024-01-12T10:31:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "btw did you watch the match last night?? india won bro!!",
+          "char_count": 56,
+          "word_count": 11
+        }
+      ]
+    },
+    {
+      "turn_index": 7,
+      "sender_role": "user",
+      "sender": "You",
+      "message_count": 1,
+      "combined_text": "yes yaar kohli was insane!!",
+      "nlp_text": "yes yaar kohli was insane!",
+      "messages": [
+        {
+          "index": 8,
+          "timestamp": "2024-01-12T10:32:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "yes yaar kohli was insane!!",
+          "char_count": 27,
+          "word_count": 5
+        }
+      ]
+    },
+    {
+      "turn_index": 8,
+      "sender_role": "recipient",
+      "sender": "Arjun Mehta",
+      "message_count": 2,
+      "combined_text": "absolute legend fr fr hey can you send me the dbms notes",
+      "nlp_text": "absolute legend fr fr hey can you send me the dbms notes",
+      "messages": [
+        {
+          "index": 9,
+          "timestamp": "2024-01-12T10:33:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "absolute legend fr fr",
+          "char_count": 21,
+          "word_count": 4
+        },
+        {
+          "index": 10,
+          "timestamp": "2024-01-12T11:45:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "hey can you send me the dbms notes",
+          "char_count": 34,
+          "word_count": 8
+        }
+      ]
+    },
+    {
+      "turn_index": 9,
+      "sender_role": "user",
+      "sender": "You",
+      "message_count": 2,
+      "combined_text": "yeah sure give me 5 mins sent on whatsapp",
+      "nlp_text": "yeah sure give me 5 mins sent on whatsapp",
+      "messages": [
+        {
+          "index": 11,
+          "timestamp": "2024-01-12T11:46:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "yeah sure give me 5 mins",
+          "char_count": 24,
+          "word_count": 6
+        },
+        {
+          "index": 12,
+          "timestamp": "2024-01-12T11:50:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "sent on whatsapp",
+          "char_count": 16,
+          "word_count": 3
+        }
+      ]
+    },
+    {
+      "turn_index": 10,
+      "sender_role": "recipient",
+      "sender": "Arjun Mehta",
+      "message_count": 1,
+      "combined_text": "thanks bro you're a lifesaver",
+      "nlp_text": "thanks bro you're a lifesaver",
+      "messages": [
+        {
+          "index": 13,
+          "timestamp": "2024-01-12T11:51:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "thanks bro you're a lifesaver",
+          "char_count": 29,
+          "word_count": 5
+        }
+      ]
+    },
+    {
+      "turn_index": 11,
+      "sender_role": "user",
+      "sender": "You",
+      "message_count": 1,
+      "combined_text": "bhai good morning, ready for the exam?",
+      "nlp_text": "bhai good morning, ready for the exam?",
+      "messages": [
+        {
+          "index": 14,
+          "timestamp": "2024-01-13T09:15:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "bhai good morning, ready for the exam?",
+          "char_count": 38,
+          "word_count": 7
+        }
+      ]
+    },
+    {
+      "turn_index": 12,
+      "sender_role": "recipient",
+      "sender": "Arjun Mehta",
+      "message_count": 2,
+      "combined_text": "not at all 😭 barely slept, was up till 3 studying my head is completely blank rn",
+      "nlp_text": "not at all barely slept, was up till 3 studying my head is completely blank rn",
+      "messages": [
+        {
+          "index": 15,
+          "timestamp": "2024-01-13T09:17:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "not at all 😭 barely slept, was up till 3 studying",
+          "char_count": 49,
+          "word_count": 11
+        },
+        {
+          "index": 16,
+          "timestamp": "2024-01-13T09:18:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "my head is completely blank rn",
+          "char_count": 30,
+          "word_count": 6
+        }
+      ]
+    },
+    {
+      "turn_index": 13,
+      "sender_role": "user",
+      "sender": "You",
+      "message_count": 1,
+      "combined_text": "relax bro you know this stuff, you helped ME understand normalisation",
+      "nlp_text": "relax bro you know this stuff, you helped me understand normalisation",
+      "messages": [
+        {
+          "index": 17,
+          "timestamp": "2024-01-13T09:20:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "relax bro you know this stuff, you helped ME understand normalisation",
+          "char_count": 69,
+          "word_count": 11
+        }
+      ]
+    },
+    {
+      "turn_index": 14,
+      "sender_role": "recipient",
+      "sender": "Arjun Mehta",
+      "message_count": 3,
+      "combined_text": "haha true true, just stress talking okay let's go, we got this bro that exam was brutal",
+      "nlp_text": "haha true true, just stress talking okay let's go, we got this bro that exam was brutal",
+      "messages": [
+        {
+          "index": 18,
+          "timestamp": "2024-01-13T09:21:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "haha true true, just stress talking",
+          "char_count": 35,
+          "word_count": 6
+        },
+        {
+          "index": 19,
+          "timestamp": "2024-01-13T09:22:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "okay let's go, we got this",
+          "char_count": 26,
+          "word_count": 6
+        },
+        {
+          "index": 20,
+          "timestamp": "2024-01-13T14:30:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "bro that exam was brutal",
+          "char_count": 24,
+          "word_count": 5
+        }
+      ]
+    },
+    {
+      "turn_index": 15,
+      "sender_role": "user",
+      "sender": "You",
+      "message_count": 1,
+      "combined_text": "ikr the last section was unexpected",
+      "nlp_text": "ikr the last section was unexpected",
+      "messages": [
+        {
+          "index": 21,
+          "timestamp": "2024-01-13T14:31:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "ikr the last section was unexpected",
+          "char_count": 35,
+          "word_count": 6
+        }
+      ]
+    },
+    {
+      "turn_index": 16,
+      "sender_role": "recipient",
+      "sender": "Arjun Mehta",
+      "message_count": 2,
+      "combined_text": "i think i did okay though, fingers crossed let's go for chai after this? need a break badly",
+      "nlp_text": "i think i did okay though, fingers crossed let's go for chai after this? need a break badly",
+      "messages": [
+        {
+          "index": 22,
+          "timestamp": "2024-01-13T14:32:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "i think i did okay though, fingers crossed",
+          "char_count": 42,
+          "word_count": 8
+        },
+        {
+          "index": 23,
+          "timestamp": "2024-01-13T14:33:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "let's go for chai after this? need a break badly",
+          "char_count": 48,
+          "word_count": 10
+        }
+      ]
+    },
+    {
+      "turn_index": 17,
+      "sender_role": "user",
+      "sender": "You",
+      "message_count": 1,
+      "combined_text": "yes 100%, meet at the canteen?",
+      "nlp_text": "yes 100%, meet at the canteen?",
+      "messages": [
+        {
+          "index": 24,
+          "timestamp": "2024-01-13T14:34:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "yes 100%, meet at the canteen?",
+          "char_count": 30,
+          "word_count": 6
+        }
+      ]
+    },
+    {
+      "turn_index": 18,
+      "sender_role": "recipient",
+      "sender": "Arjun Mehta",
+      "message_count": 2,
+      "combined_text": "yeah see you in 10 bhai the architecture submission deadline got extended!!",
+      "nlp_text": "yeah see you in 10 bhai the architecture submission deadline got extended!",
+      "messages": [
+        {
+          "index": 25,
+          "timestamp": "2024-01-13T02:35:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "yeah see you in 10",
+          "char_count": 18,
+          "word_count": 5
+        },
+        {
+          "index": 26,
+          "timestamp": "2024-01-14T20:00:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "bhai the architecture submission deadline got extended!!",
+          "char_count": 56,
+          "word_count": 7
+        }
+      ]
+    },
+    {
+      "turn_index": 19,
+      "sender_role": "user",
+      "sender": "You",
+      "message_count": 1,
+      "combined_text": "wait seriously?? to when",
+      "nlp_text": "wait seriously? to when",
+      "messages": [
+        {
+          "index": 27,
+          "timestamp": "2024-01-14T20:01:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "wait seriously?? to when",
+          "char_count": 24,
+          "word_count": 4
+        }
+      ]
+    },
+    {
+      "turn_index": 20,
+      "sender_role": "recipient",
+      "sender": "Arjun Mehta",
+      "message_count": 1,
+      "combined_text": "next tuesday, sharma sir actually has a heart lmao",
+      "nlp_text": "next tuesday, sharma sir actually has a heart lmao",
+      "messages": [
+        {
+          "index": 28,
+          "timestamp": "2024-01-14T20:02:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "next tuesday, sharma sir actually has a heart lmao",
+          "char_count": 50,
+          "word_count": 9
+        }
+      ]
+    },
+    {
+      "turn_index": 21,
+      "sender_role": "user",
+      "sender": "You",
+      "message_count": 1,
+      "combined_text": "hahaha okay that's a relief",
+      "nlp_text": "hahaha okay that's a relief",
+      "messages": [
+        {
+          "index": 29,
+          "timestamp": "2024-01-14T20:03:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "hahaha okay that's a relief",
+          "char_count": 27,
+          "word_count": 5
+        }
+      ]
+    },
+    {
+      "turn_index": 22,
+      "sender_role": "recipient",
+      "sender": "Arjun Mehta",
+      "message_count": 2,
+      "combined_text": "yeah now i can actually do it properly instead of just panicking hey also are you free this weekend? thinking of going to the cricket ground to watch the practice match",
+      "nlp_text": "yeah now i can actually do it properly instead of just panicking hey also are you free this weekend? thinking of going to the cricket ground to watch the practice match",
+      "messages": [
+        {
+          "index": 30,
+          "timestamp": "2024-01-14T08:04:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "yeah now i can actually do it properly instead of just panicking",
+          "char_count": 64,
+          "word_count": 12
+        },
+        {
+          "index": 31,
+          "timestamp": "2024-01-14T20:05:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "hey also are you free this weekend? thinking of going to the cricket ground to watch the practice match",
+          "char_count": 103,
+          "word_count": 19
+        }
+      ]
+    },
+    {
+      "turn_index": 23,
+      "sender_role": "user",
+      "sender": "You",
+      "message_count": 1,
+      "combined_text": "sounds good, saturday afternoon works for me",
+      "nlp_text": "sounds good, saturday afternoon works for me",
+      "messages": [
+        {
+          "index": 32,
+          "timestamp": "2024-01-14T20:06:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "sounds good, saturday afternoon works for me",
+          "char_count": 44,
+          "word_count": 7
+        }
+      ]
+    },
+    {
+      "turn_index": 24,
+      "sender_role": "recipient",
+      "sender": "Arjun Mehta",
+      "message_count": 2,
+      "combined_text": "perfect let's do it bro quick question, do you understand the OSI model properly?",
+      "nlp_text": "perfect let's do it bro quick question, do you understand the osi model properly?",
+      "messages": [
+        {
+          "index": 33,
+          "timestamp": "2024-01-14T20:07:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "perfect let's do it",
+          "char_count": 19,
+          "word_count": 4
+        },
+        {
+          "index": 34,
+          "timestamp": "2024-01-15T11:00:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "bro quick question, do you understand the OSI model properly?",
+          "char_count": 61,
+          "word_count": 10
+        }
+      ]
+    },
+    {
+      "turn_index": 25,
+      "sender_role": "user",
+      "sender": "You",
+      "message_count": 1,
+      "combined_text": "yeah mostly, which layer are you stuck on",
+      "nlp_text": "yeah mostly, which layer are you stuck on",
+      "messages": [
+        {
+          "index": 35,
+          "timestamp": "2024-01-15T11:02:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "yeah mostly, which layer are you stuck on",
+          "char_count": 41,
+          "word_count": 8
+        }
+      ]
+    },
+    {
+      "turn_index": 26,
+      "sender_role": "recipient",
+      "sender": "Arjun Mehta",
+      "message_count": 1,
+      "combined_text": "the transport layer, like what exactly does TCP do vs UDP",
+      "nlp_text": "the transport layer, like what exactly does tcp do vs udp",
+      "messages": [
+        {
+          "index": 36,
+          "timestamp": "2024-01-15T11:03:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "the transport layer, like what exactly does TCP do vs UDP",
+          "char_count": 57,
+          "word_count": 11
+        }
+      ]
+    },
+    {
+      "turn_index": 27,
+      "sender_role": "user",
+      "sender": "You",
+      "message_count": 1,
+      "combined_text": "okay so TCP is like.. it guarantees delivery, UDP just fires and forgets",
+      "nlp_text": "okay so tcp is like. it guarantees delivery, udp just fires and forgets",
+      "messages": [
+        {
+          "index": 37,
+          "timestamp": "2024-01-15T11:05:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "okay so TCP is like.. it guarantees delivery, UDP just fires and forgets",
+          "char_count": 72,
+          "word_count": 13
+        }
+      ]
+    },
+    {
+      "turn_index": 28,
+      "sender_role": "recipient",
+      "sender": "Arjun Mehta",
+      "message_count": 2,
+      "combined_text": "ohh okay that makes sense actually so TCP is the responsible one and UDP is the chaotic one lol",
+      "nlp_text": "ohh okay that makes sense actually so tcp is the responsible one and udp is the chaotic one lol",
+      "messages": [
+        {
+          "index": 38,
+          "timestamp": "2024-01-15T11:06:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "ohh okay that makes sense actually",
+          "char_count": 34,
+          "word_count": 6
+        },
+        {
+          "index": 39,
+          "timestamp": "2024-01-15T11:07:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "so TCP is the responsible one and UDP is the chaotic one lol",
+          "char_count": 60,
+          "word_count": 13
+        }
+      ]
+    },
+    {
+      "turn_index": 29,
+      "sender_role": "user",
+      "sender": "You",
+      "message_count": 1,
+      "combined_text": "haha exactly, that's a good way to remember it",
+      "nlp_text": "haha exactly, that's a good way to remember it",
+      "messages": [
+        {
+          "index": 40,
+          "timestamp": "2024-01-15T11:08:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "haha exactly, that's a good way to remember it",
+          "char_count": 46,
+          "word_count": 9
+        }
+      ]
+    },
+    {
+      "turn_index": 30,
+      "sender_role": "recipient",
+      "sender": "Arjun Mehta",
+      "message_count": 1,
+      "combined_text": "you explain things so well man, genuinely helpful",
+      "nlp_text": "you explain things so well man, genuinely helpful",
+      "messages": [
+        {
+          "index": 41,
+          "timestamp": "2024-01-15T11:09:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "you explain things so well man, genuinely helpful",
+          "char_count": 49,
+          "word_count": 8
+        }
+      ]
+    },
+    {
+      "turn_index": 31,
+      "sender_role": "user",
+      "sender": "You",
+      "message_count": 1,
+      "combined_text": "anytime bro, that's what we're here for",
+      "nlp_text": "anytime bro, that's what we're here for",
+      "messages": [
+        {
+          "index": 42,
+          "timestamp": "2024-01-15T11:10:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "anytime bro, that's what we're here for",
+          "char_count": 39,
+          "word_count": 7
+        }
+      ]
+    },
+    {
+      "turn_index": 32,
+      "sender_role": "recipient",
+      "sender": "Arjun Mehta",
+      "message_count": 1,
+      "combined_text": "bro I'm so done with this semester I swear",
+      "nlp_text": "bro i'm so done with this semester i swear",
+      "messages": [
+        {
+          "index": 43,
+          "timestamp": "2024-01-16T16:00:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "bro I'm so done with this semester I swear",
+          "char_count": 42,
+          "word_count": 9
+        }
+      ]
+    },
+    {
+      "turn_index": 33,
+      "sender_role": "user",
+      "sender": "You",
+      "message_count": 1,
+      "combined_text": "what happened",
+      "nlp_text": "what happened",
+      "messages": [
+        {
+          "index": 44,
+          "timestamp": "2024-01-16T16:02:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "what happened",
+          "char_count": 13,
+          "word_count": 2
+        }
+      ]
+    },
+    {
+      "turn_index": 34,
+      "sender_role": "recipient",
+      "sender": "Arjun Mehta",
+      "message_count": 2,
+      "combined_text": "professor rejected my project proposal AGAIN third time bro, i don't even know what he wants anymore",
+      "nlp_text": "professor rejected my project proposal again third time bro, i don't even know what he wants anymore",
+      "messages": [
+        {
+          "index": 45,
+          "timestamp": "2024-01-16T16:03:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "professor rejected my project proposal AGAIN",
+          "char_count": 44,
+          "word_count": 6
+        },
+        {
+          "index": 46,
+          "timestamp": "2024-01-16T16:04:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "third time bro, i don't even know what he wants anymore",
+          "char_count": 55,
+          "word_count": 11
+        }
+      ]
+    },
+    {
+      "turn_index": 35,
+      "sender_role": "user",
+      "sender": "You",
+      "message_count": 1,
+      "combined_text": "that's frustrating yaar, did he give any feedback?",
+      "nlp_text": "that's frustrating yaar, did he give any feedback?",
+      "messages": [
+        {
+          "index": 47,
+          "timestamp": "2024-01-16T16:05:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "that's frustrating yaar, did he give any feedback?",
+          "char_count": 50,
+          "word_count": 8
+        }
+      ]
+    },
+    {
+      "turn_index": 36,
+      "sender_role": "recipient",
+      "sender": "Arjun Mehta",
+      "message_count": 1,
+      "combined_text": "just said \"not novel enough\" like okay thanks for the detailed feedback sir 🙄",
+      "nlp_text": "just said \"not novel enough\" like okay thanks for the detailed feedback sir",
+      "messages": [
+        {
+          "index": 48,
+          "timestamp": "2024-01-16T16:06:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "just said \"not novel enough\" like okay thanks for the detailed feedback sir 🙄",
+          "char_count": 77,
+          "word_count": 14
+        }
+      ]
+    },
+    {
+      "turn_index": 37,
+      "sender_role": "user",
+      "sender": "You",
+      "message_count": 1,
+      "combined_text": "lol okay classic, what's your topic?",
+      "nlp_text": "lol okay classic, what's your topic?",
+      "messages": [
+        {
+          "index": 49,
+          "timestamp": "2024-01-16T16:07:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "lol okay classic, what's your topic?",
+          "char_count": 36,
+          "word_count": 6
+        }
+      ]
+    },
+    {
+      "turn_index": 38,
+      "sender_role": "recipient",
+      "sender": "Arjun Mehta",
+      "message_count": 1,
+      "combined_text": "something to do with ML applied to sports analytics",
+      "nlp_text": "something to do with ml applied to sports analytics",
+      "messages": [
+        {
+          "index": 50,
+          "timestamp": "2024-01-16T16:08:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "something to do with ML applied to sports analytics",
+          "char_count": 51,
+          "word_count": 9
+        }
+      ]
+    },
+    {
+      "turn_index": 39,
+      "sender_role": "user",
+      "sender": "You",
+      "message_count": 1,
+      "combined_text": "ooh that's actually cool, maybe frame it as predictive not just descriptive?",
+      "nlp_text": "ooh that's actually cool, maybe frame it as predictive not just descriptive?",
+      "messages": [
+        {
+          "index": 51,
+          "timestamp": "2024-01-16T16:09:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "ooh that's actually cool, maybe frame it as predictive not just descriptive?",
+          "char_count": 76,
+          "word_count": 12
+        }
+      ]
+    },
+    {
+      "turn_index": 40,
+      "sender_role": "recipient",
+      "sender": "Arjun Mehta",
+      "message_count": 1,
+      "combined_text": "ohh that's a good angle, like predict player performance before a match",
+      "nlp_text": "ohh that's a good angle, like predict player performance before a match",
+      "messages": [
+        {
+          "index": 52,
+          "timestamp": "2024-01-16T16:10:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "ohh that's a good angle, like predict player performance before a match",
+          "char_count": 71,
+          "word_count": 12
+        }
+      ]
+    },
+    {
+      "turn_index": 41,
+      "sender_role": "user",
+      "sender": "You",
+      "message_count": 1,
+      "combined_text": "exactly, much more novel",
+      "nlp_text": "exactly, much more novel",
+      "messages": [
+        {
+          "index": 53,
+          "timestamp": "2024-01-16T16:11:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "exactly, much more novel",
+          "char_count": 24,
+          "word_count": 4
+        }
+      ]
+    },
+    {
+      "turn_index": 42,
+      "sender_role": "recipient",
+      "sender": "Arjun Mehta",
+      "message_count": 1,
+      "combined_text": "bro you're a genius, i'll rework it tonight",
+      "nlp_text": "bro you're a genius, i'll rework it tonight",
+      "messages": [
+        {
+          "index": 54,
+          "timestamp": "2024-01-16T16:12:00",
+          "sender": "Arjun Mehta",
+          "sender_role": "recipient",
+          "text": "bro you're a genius, i'll rework it tonight",
+          "char_count": 43,
+          "word_count": 8
+        }
+      ]
+    },
+    {
+      "turn_index": 43,
+      "sender_role": "user",
+      "sender": "You",
+      "message_count": 1,
+      "combined_text": "haha stop, good luck with it!",
+      "nlp_text": "haha stop, good luck with it!",
+      "messages": [
+        {
+          "index": 55,
+          "timestamp": "2024-01-16T16:13:00",
+          "sender": "You",
+          "sender_role": "user",
+          "text": "haha stop, good luck with it!",
+          "char_count": 29,
+          "word_count": 6
+        }
+      ]
+    }
+  ]
+}

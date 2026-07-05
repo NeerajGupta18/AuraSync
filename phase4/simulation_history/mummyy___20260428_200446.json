@@ -1,0 +1,22 @@
+{
+  "recipient_name": "Mummyy❤️",
+  "draft_message": "what are u making for dinner",
+  "friction_score": 2,
+  "friction_level": "low",
+  "alerts": [
+    {
+      "alert_type": "tone",
+      "severity": "low",
+      "phrase_flagged": null,
+      "explanation": "Message is fine but lacks the friendly emoji and Hindi‑English mix that Mummyy❤️ expects.",
+      "suggestion": "Add an emoji and a Hindi word for a more familiar tone."
+    }
+  ],
+  "predicted_reaction": "Arrey, main abhi soch rahi hoon! Jaldi bataungi 😊",
+  "emotional_impact": "Neutral to slightly positive – feels acknowledged but could be warmer.",
+  "knowledge_gap_flags": [],
+  "rewritten_message": "Dinner ke liye kya bana rahe ho? 🍽️😊",
+  "rewrite_explanation": "Added a Hindi phrase and a friendly emoji to match Mummyy❤️'s casual, bilingual style while keeping it concise.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-28T20:04:46.854288"
+}

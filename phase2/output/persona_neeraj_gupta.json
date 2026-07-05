@@ -1,0 +1,96 @@
+{
+  "recipient_name": "Neeraj Gupta",
+  "user_alias": "Raashiii💜",
+  "generated_at": "2026-04-01T15:34:05.102935",
+  "source_message_count": 846,
+  "source_date_range": [
+    "2023-08-10",
+    "2026-03-29"
+  ],
+  "confidence": "medium",
+  "formality": {
+    "level": "very_casual",
+    "uses_slang": true,
+    "uses_emoji": true,
+    "avg_message_length": "very_short",
+    "preferred_greeting": "Hey"
+  },
+  "emotional": {
+    "known_stressors": [
+      "upcoming exams",
+      "low marks",
+      "project deadlines",
+      "parental pressure"
+    ],
+    "positive_triggers": [
+      "cricket victories",
+      "comeback moments",
+      "social plans (dinner, rooftop, badminton)",
+      "celebrations (New Year, birthdays)",
+      "good scores in matches"
+    ],
+    "sensitivity_notes": [
+      "Shows heightened emotional response (crying emojis) when academic stress peaks",
+      "Uses humor and sarcasm to defuse tension",
+      "Quickly shifts to excitement when sports or social events are mentioned"
+    ],
+    "current_mood_context": "Anxious about exam schedules and marks while feeling excited about cricket and upcoming social outings"
+  },
+  "interests": {
+    "primary_interests": [
+      "cricket (teams, matches, scores)",
+      "academic work (projects, exams, viva)",
+      "social gatherings (dinner, rooftop, badminton)",
+      "celebratory events (concerts, New Year)"
+    ],
+    "academic_or_work_context": "Project corrections, practical exams, viva preparation, study leave, exam schedule",
+    "recurring_topics": [
+      "cricket match updates",
+      "exam dates and performance worries",
+      "plans for outings (dinner, rooftop, badminton)",
+      "short affirmations (yes, ok, yesss)"
+    ]
+  },
+  "communication": {
+    "responds_well_to": [
+      "short direct questions",
+      "emoji‑filled excitement",
+      "cricket or sports references",
+      "quick informal greetings"
+    ],
+    "dislikes": [
+      "long, formal paragraphs",
+      "topics unrelated to his core interests (no cricket or exam talk)",
+      "overly serious tone without humor"
+    ],
+    "typical_response_speed": "fast",
+    "multi_message_sender": true
+  },
+  "knowledge": {
+    "assumed_shared_knowledge": [
+      "RCB, Virat, Rohit, cricket terminology (super over, wicket)",
+      "local exam schedule and study leave",
+      "social hangout spots (rooftop, badminton court)"
+    ],
+    "recipient_specific_knowledge": [
+      "planned dinner at 8 pm on rooftop",
+      "Sunday badminton timing at lane 9",
+      "specific exam dates (13th and 15th)"
+    ],
+    "potential_knowledge_gaps": [
+      "detailed academic subjects beyond project work",
+      "non‑cricket sports or cultural topics"
+    ]
+  },
+  "one_line_summary": "A very casual, emoji‑rich teen who mixes cricket chatter with exam worries, responding quickly with short, slang‑filled bursts.",
+  "dos": [
+    "Keep messages short and upbeat",
+    "Include emojis or cricket references",
+    "Acknowledge his exam stress with empathy"
+  ],
+  "donts": [
+    "Send long, formal paragraphs",
+    "Ignore his cricket enthusiasm",
+    "Use overly serious or stiff language"
+  ]
+}

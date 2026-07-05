@@ -1,0 +1,89 @@
+{
+  "recipient_name": "Arjun Mehta",
+  "user_alias": "You",
+  "generated_at": "2026-04-01T14:40:15.094027",
+  "source_message_count": 56,
+  "source_date_range": [
+    "2024-01-12",
+    "2024-01-16"
+  ],
+  "confidence": "high",
+  "formality": {
+    "level": "very_casual",
+    "uses_slang": true,
+    "uses_emoji": true,
+    "avg_message_length": "short",
+    "preferred_greeting": "Hey bro"
+  },
+  "emotional": {
+    "known_stressors": [
+      "academic workload",
+      "professor unpredictability",
+      "project proposal rejections"
+    ],
+    "positive_triggers": [
+      "cricket match victories",
+      "receiving study help",
+      "deadline extensions",
+      "encouraging feedback on ideas"
+    ],
+    "sensitivity_notes": [
+      "Highly reactive to academic setbacks",
+      "Uses humor and emojis to cope with stress"
+    ],
+    "current_mood_context": "optimistic and motivated after receiving encouragement"
+  },
+  "interests": {
+    "primary_interests": [
+      "cricket",
+      "computer science topics (DBMS, OSI model, architecture)",
+      "machine learning applied to sports analytics"
+    ],
+    "academic_or_work_context": "Computer science semester with assignments, architecture exam, DBMS notes, OSI model study, and an ML project proposal",
+    "recurring_topics": [
+      "exam and assignment deadlines",
+      "cricket matches",
+      "requesting study help",
+      "project proposal feedback"
+    ]
+  },
+  "communication": {
+    "responds_well_to": [
+      "casual friendly tone",
+      "offers of help",
+      "shared enthusiasm about cricket"
+    ],
+    "dislikes": [
+      "unpredictable professor changes",
+      "repeated project rejections without constructive detail"
+    ],
+    "typical_response_speed": "fast",
+    "multi_message_sender": true
+  },
+  "knowledge": {
+    "assumed_shared_knowledge": [
+      "Indian cricket and recent matches",
+      "college slang (bro, bhai, lmao, fr)",
+      "basic OSI model concepts"
+    ],
+    "recipient_specific_knowledge": [
+      "DBMS notes location",
+      "transport layer differences between TCP and UDP"
+    ],
+    "potential_knowledge_gaps": [
+      "deep nuances of TCP vs UDP behavior",
+      "criteria for novelty in academic project proposals"
+    ]
+  },
+  "one_line_summary": "A very casual, cricket‑loving CS student who vents academic stress, seeks peer support, and communicates with slang, emojis, and quick, friendly replies.",
+  "dos": [
+    "Use a friendly, informal tone with slang",
+    "Acknowledge his stress and offer concrete help",
+    "Reference cricket or shared cultural cues"
+  ],
+  "donts": [
+    "Be overly formal or stiff",
+    "Ignore his emotional cues or dismiss his frustrations",
+    "Avoid using slang or relatable references"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "recipient_name": "Prakash Bishnoi",
+  "draft_message": "what are you doing",
+  "friction_score": 5,
+  "friction_level": "medium",
+  "alerts": [
+    {
+      "alert_type": "assumption",
+      "severity": "medium",
+      "phrase_flagged": "what are you doing",
+      "explanation": "The message is vague and assumes Prakash knows the context, which can cause confusion and extra effort for him, especially when he's stressed about deadlines.",
+      "suggestion": "Add a friendly greeting, clarify what you need, and include an emoji to match his casual style."
+    }
+  ],
+  "predicted_reaction": "Bhai, thoda vague lag raha hai. Kya chahiye? 😅",
+  "emotional_impact": "Prakash feels mildly confused and may need to ask for clarification, adding a tiny bit of extra stress.",
+  "knowledge_gap_flags": [
+    "sender assumes Prakash knows the context of the request"
+  ],
+  "rewritten_message": "Bhai, kya kar rahe ho? Kuch help chahiye ya file share karna hai? 😎",
+  "rewrite_explanation": "Added the customary 'Bhai' greeting, clarified the purpose of the ask, and inserted an emoji to align with his informal, friendly communication style.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-26T15:26:30.439459"
+}

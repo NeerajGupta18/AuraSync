@@ -1,0 +1,31 @@
+{
+  "recipient_name": "Krishna Renuse",
+  "draft_message": "code ka kaam jaldi complete kar",
+  "friction_score": 3,
+  "friction_level": "low",
+  "alerts": [
+    {
+      "alert_type": "vague_instruction",
+      "severity": "medium",
+      "phrase_flagged": "code ka kaam",
+      "explanation": "Krishna needs to know exactly which code task (e.g., Tutorial 9) to work on; 'code ka kaam' is too generic.",
+      "suggestion": "Specify the task, e.g., 'Tutorial 9 ka code'."
+    },
+    {
+      "alert_type": "urgency",
+      "severity": "low",
+      "phrase_flagged": null,
+      "explanation": "Krishna is stressed about the 11 o’clock deadline; mentioning it would reassure him.",
+      "suggestion": "Add a line about the 11 o’clock deadline."
+    }
+  ],
+  "predicted_reaction": "Thik hai, jaldi kar dete hain. Bas kaunsa code hai bata de, 11 baje se pehle submit karna hai na?",
+  "emotional_impact": "Krishna feels mildly okay but a bit frustrated by the lack of specifics and deadline reminder.",
+  "knowledge_gap_flags": [
+    "sender assumes Krishna knows which code task is meant"
+  ],
+  "rewritten_message": "Bhai, Tutorial 9 ka code jaldi finish kar de, 11 baje se pehle submit karna hai. 🙏",
+  "rewrite_explanation": "Added the specific task (Tutorial 9) and the 11 o’clock deadline, kept the casual Hindi‑English mix, and added a friendly emoji to match Krishna's preferred tone.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-30T07:27:54.598373"
+}

@@ -1,0 +1,1907 @@
+10/2/23, 2:47 PM - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. *Learn more*.
+10/2/23, 7:05 PM - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. *Learn more*.
+7/16/24, 4:26 PM - Pratiyush Sharma is a contact
+7/16/24, 4:26 PM - Pratiyush Sharma: Bhai hamara group ban gaya hai
+Soham
+Krishna
+Tu aur mei (+Rohit ki external help😅)
+7/16/24, 4:28 PM - Neeraj Gupta: Rohit toh bola tha ki tu mein Rohit aur levi hai
+7/16/24, 4:29 PM - Pratiyush Sharma: Rohit aur Levi dono dusre group mein hai
+7/16/24, 4:29 PM - Neeraj Gupta: Acha
+7/16/24, 4:34 PM - Neeraj Gupta: Pbl ka form bharna hai
+7/16/24, 4:35 PM - Pratiyush Sharma: Ruk ja raat tak
+7/16/24, 4:35 PM - Pratiyush Sharma: Topic bhi toh sochna hai
+7/16/24, 4:35 PM - Neeraj Gupta: Haan vahi <This message was edited>
+7/16/24, 4:35 PM - Pratiyush Sharma: 19th tak mam time de rahi hai
+7/16/24, 4:36 PM - Neeraj Gupta: Acha fhir thik hai
+7/22/24, 11:51 AM - Pratiyush Sharma: <Media omitted>
+7/22/24, 11:51 AM - Pratiyush Sharma: <Media omitted>
+7/22/24, 11:51 AM - Pratiyush Sharma: <Media omitted>
+7/22/24, 11:51 AM - Pratiyush Sharma: <Media omitted>
+7/22/24, 11:51 AM - Pratiyush Sharma: <Media omitted>
+7/22/24, 11:51 AM - Pratiyush Sharma: <Media omitted>
+7/22/24, 11:51 AM - Pratiyush Sharma: <Media omitted>
+7/22/24, 11:51 AM - Pratiyush Sharma: <Media omitted>
+7/28/24, 2:52 PM - Pratiyush Sharma: <Media omitted>
+7/28/24, 2:52 PM - Pratiyush Sharma: <Media omitted>
+7/28/24, 2:52 PM - Pratiyush Sharma: Bhai ye file paper pe likhle
+7/28/24, 2:52 PM - Pratiyush Sharma: ER diagram mat banana
+7/28/24, 2:53 PM - Neeraj Gupta: Haan thike
+7/28/24, 2:54 PM - Neeraj Gupta: Yeh kon karra krishna?
+7/28/24, 2:54 PM - Neeraj Gupta: Ya teko jamta rehega toh tu banale
+7/28/24, 2:54 PM - Pratiyush Sharma: Ha
+7/28/24, 2:55 PM - Pratiyush Sharma: Usse pucha hai banaya ho ya bana raha ho toh thik hai
+7/28/24, 2:55 PM - Pratiyush Sharma: Nahi toh mei karta hun raat tak
+7/28/24, 2:55 PM - Neeraj Gupta: Haan badiya
+8/4/24, 12:08 AM - Neeraj Gupta: <Media omitted>
+8/4/24, 12:08 AM - Pratiyush Sharma: Thik hai bhai
+8/4/24, 1:51 PM - Pratiyush Sharma: DBMS ka code bhejde bhai
+8/4/24, 1:52 PM - Pratiyush Sharma: Aur DS ke second assignment ke FAQs likhe ho toh bhej dena
+8/4/24, 1:53 PM - Neeraj Gupta: Bhejta lekin thoda alag karna varna usko pata chal jayega
+8/4/24, 1:53 PM - Pratiyush Sharma: Ok
+8/4/24, 1:53 PM - Neeraj Gupta: <Media omitted>
+8/4/24, 1:54 PM - Neeraj Gupta: Kar raha hu hone ke baad bhejta
+8/4/24, 1:55 PM - Neeraj Gupta: Yeh sirf commands hai isko sql pe executive karke output ke saath submit karna hai
+8/4/24, 2:00 PM - Pratiyush Sharma: Ok
+8/4/24, 4:37 PM - Pratiyush Sharma: Bhai FAQs ho gaye ho toh bhej dena
+8/4/24, 4:39 PM - Neeraj Gupta: Mera pseudo code tak hua faqs karunga abhi
+8/4/24, 4:39 PM - Neeraj Gupta: Hone ke baad bhejta
+8/4/24, 4:39 PM - Pratiyush Sharma: Ok
+8/4/24, 7:01 PM - Neeraj Gupta: <Media omitted>
+8/4/24, 7:01 PM - Neeraj Gupta: <Media omitted>
+8/4/24, 7:02 PM - Neeraj Gupta: <Media omitted>
+8/4/24, 7:02 PM - Neeraj Gupta: <Media omitted>
+8/4/24, 7:02 PM - Neeraj Gupta: <Media omitted>
+8/4/24, 7:02 PM - Neeraj Gupta: <Media omitted>
+8/4/24, 7:02 PM - Neeraj Gupta: <Media omitted>
+8/4/24, 7:03 PM - Neeraj Gupta: <Media omitted>
+8/4/24, 7:03 PM - Pratiyush Sharma: Thanks bhai
+8/5/24, 1:07 AM - Pratiyush Sharma: <Media omitted>
+8/5/24, 1:07 AM - Pratiyush Sharma: <Media omitted>
+8/5/24, 1:07 AM - Pratiyush Sharma: Ye likhna tha last mein
+8/6/24, 2:42 PM - Pratiyush Sharma: #include <iostream>
+#include <string>
+
+using namespace std;
+
+// Base class Employee
+class Employee {
+protected:
+    string Ename;
+    int EmpID;
+public:
+    Employee() : Ename(""), EmpID(0) {}
+    Employee(string name, int id) : Ename(name), EmpID(id) {}
+
+    virtual void display() {
+        cout << "Name: " << Ename << endl;
+        cout << "Employee ID: " << EmpID << endl;
+    }
+
+    virtual double earnings() = 0; // Pure virtual function
+};
+
+// Derived class SalariedEmployee
+class SalariedEmployee : public Employee {
+private:
+    double weeklySalary;
+public:
+    SalariedEmployee() : weeklySalary(0.0) {}
+    SalariedEmployee(string name, int id, double salary) : Employee(name, id), weeklySalary(salary) {}
+
+    void display() override {
+        Employee::display();
+        cout << "Weekly Salary: " << weeklySalary << endl;
+    }
+
+    double earnings() override {
+        return weeklySalary;
+    }
+};
+
+// Derived class HourlyEmployee
+class HourlyEmployee : public Employee {
+private:
+    double hours;
+    double wage;
+public:
+    HourlyEmployee() : hours(0.0), wage(0.0) {}
+    HourlyEmployee(string name, int id, double h, double w) : Employee(name, id), hours(h), wage(w) {}
+
+    void display() override {
+        Employee::display();
+        cout << "Hours: " << hours << endl;
+        cout << "Hourly Wage: " << wage << endl;
+    }
+
+    double earnings() override {
+        if (hours <= 40)
+            return hours * wage;
+        else
+            return 40 * wage + ((hours - 40) * wage * 1.5);
+    }
+};
+
+// Derived class CommissionEmployee
+class CommissionEmployee : public Employee {
+private:
+    double grossSales;
+    double commissionRate;
+public:
+    CommissionEmployee() : grossSales(0.0), commissionRate(0.0) {}
+    CommissionEmployee(string name, int id, double sales, double rate) : Employee(name, id), grossSales(sales), commissionRate(rate) {}
+
+    void display() override {
+        Employee::display();
+        cout << "Gross Sales: " << grossSales << endl;
+        cout << "Commission Rate: " << commissionRate << endl;
+    }
+
+    double earnings() override {
+        return grossSales * commissionRate;
+    }
+};
+
+int main() {
+    string name;
+    int id;
+    double salary, hours, wage, sales, rate;
+
+    // Input for SalariedEmployee
+    cout << "Enter details for Salaried Employee:" << endl;
+    cout << "Name: ";
+    cin >> name;
+    cout << "Employee ID: ";
+    cin >> id;
+    cout << "Weekly Salary: ";
+    cin >> salary;
+    SalariedEmployee salEmp(name, id, salary);
+
+    // Input for HourlyEmployee
+    cout << "\nEnter details for Hourly Employee:" << endl;
+    cout << "Name: ";
+    cin >> name;
+    cout << "Employee ID: ";
+    cin >> id;
+    cout << "Hours Worked: ";
+    cin >> hours;
+    cout << "Hourly Wage: ";
+    cin >> wage;
+    HourlyEmployee hourEmp(name, id, hours, wage);
+
+    // Input for CommissionEmployee
+    cout << "\nEnter details for Commission Employee:" << endl;
+    cout << "Name: ";
+    cin >> name;
+    cout << "Employee ID: ";
+    cin >> id;
+    cout << "Gross Sales: ";
+    cin >> sales;
+    cout << "Commission Rate: ";
+    cin >> rate;
+    CommissionEmployee commEmp(name, id, sales, rate);
+
+    // Array of pointers to base class
+    Employee* employees[] = { &salEmp, &hourEmp, &commEmp };
+
+    // Display earnings for each employee
+    for (Employee* emp : employees) {
+        emp->display();
+        cout << "Earnings: $" << emp->earnings() << endl << endl;
+    }
+
+    return 0;
+}
+8/7/24, 1:35 AM - Pratiyush Sharma: <Media omitted>
+8/7/24, 1:35 AM - Pratiyush Sharma: <Media omitted>
+8/7/24, 1:36 AM - Pratiyush Sharma: Bhai agar mere liye tribute website jo banana tha PBL mein banana ho toh bana dena🙏🏻
+8/7/24, 7:15 AM - Neeraj Gupta: Chalega bhai bana dunga 👍🏻
+8/7/24, 5:21 PM - Neeraj Gupta: <Media omitted>
+8/7/24, 5:21 PM - Neeraj Gupta: Second wala badiya lagra
+8/7/24, 5:21 PM - Pratiyush Sharma: Ok
+8/7/24, 5:21 PM - Neeraj Gupta: Ultimate Cricket portal wala
+8/7/24, 6:59 PM - Pratiyush Sharma: Theory:
+
+1. Basic structure of HTML program
+
+2. CSS Box Model
+8/7/24, 7:00 PM - Pratiyush Sharma: Bhai theory mein kya likh raha hai?
+8/7/24, 7:26 PM - Neeraj Gupta: Chatgpt se likhunga
+8/7/24, 7:26 PM - Pratiyush Sharma: Bhai likhke Krishna ko dede print out karwa lega wo
+8/7/24, 7:32 PM - Neeraj Gupta: Haan
+8/7/24, 7:58 PM - Neeraj Gupta: Bhai sunn na yeh theory tu karta kya?
+8/7/24, 7:58 PM - Neeraj Gupta: Mein code and output karta sabka
+8/7/24, 7:59 PM - Neeraj Gupta: Tu bas word pe theory bana le
+8/7/24, 8:03 PM - Pratiyush Sharma: Krishna kardega
+8/7/24, 8:22 PM - Neeraj Gupta: Usko bol code nhi karega mein karta voh
+8/8/24, 10:26 PM - Neeraj Gupta: Bhai dml ho gaya kya?
+8/8/24, 10:27 PM - Neeraj Gupta: Meko reference ke liye bhej na
+8/8/24, 10:31 PM - Pratiyush Sharma: Nahi bhai
+8/9/24, 7:35 PM - Neeraj Gupta: #include <iostream>
+#include <string>
+using namespace std;
+
+class Student {
+private:
+    string name;
+    int rollNumber;
+    string studentClass;
+    char division;
+    string dob;
+    string aadharNumber;
+    string bloodGroup;
+    string contactAddress;
+    string telephoneNumber;
+
+public:
+    // Default constructor
+    Student()
+        : name("N/A"), rollNumber(0), studentClass("N/A"), division('N'), dob("N/A"), aadharNumber("N/A"), bloodGroup("N/A"), contactAddress("N/A"), telephoneNumber("N/A") {}
+
+    // Parameterized constructor
+    Student(string n, int r, string c, char d, string birthDate, string aadhar, string blood, string address, string phone)
+        : name(n), rollNumber(r), studentClass(c), division(d), dob(birthDate), aadharNumber(aadhar), bloodGroup(blood), contactAddress(address), telephoneNumber(phone) {}
+
+    // Copy constructor
+    Student(const Student& student)
+        : name(student.name), rollNumber(student.rollNumber), studentClass(student.studentClass), division(student.division), dob(student.dob), aadharNumber(student.aadharNumber),
+          bloodGroup(student.bloodGroup), contactAddress(student.contactAddress), telephoneNumber(student.telephoneNumber) {}
+
+    // Inline member function to display student information
+    void displayStudentInfo() const {
+        cout << "Name: " << name << endl;
+        cout << "Roll Number: " << rollNumber << endl;
+        cout << "Class: " << studentClass << endl;
+        cout << "Division: " << division << endl;
+        cout << "Date of Birth: " << dob << endl;
+        cout << "Aadhar Number: " << aadharNumber << endl;
+        cout << "Blood Group: " << bloodGroup << endl;
+        cout << "Contact Address: " << contactAddress << endl;
+        cout << "Telephone Number: " << telephoneNumber << endl;
+    }
+};
+
+int main() {
+    string name, studentClass, dob, aadharNumber, bloodGroup, contactAddress, telephoneNumber;
+    int rollNumber;
+    char division;
+
+    // Creating student objects using different constructors
+    // Default constructor
+    Student student1;
+
+    // Parameterized constructor: Accepting input from user
+    cout << "Enter details for Student 2:" << endl;
+    cout << "Name: ";
+    getline(cin, name);
+
+    cout << "Roll Number: ";
+    cin >> rollNumber;
+    cin.ignore(); // Ignore leftover newline character
+
+    cout << "Class: ";
+    getline(cin, studentClass);
+
+    cout << "Division (single character): ";
+    cin >> division;
+    cin.ignore(); // Ignore leftover newline character
+
+    cout << "Date of Birth (DD-MM-YYYY): ";
+    getline(cin, dob);
+
+    cout << "Aadhar Number: ";
+    getline(cin, aadharNumber);
+
+    cout << "Blood Group: ";
+    getline(cin, bloodGroup);
+
+    cout << "Contact Address: ";
+    getline(cin, contactAddress);
+
+    cout << "Telephone Number: ";
+    getline(cin, telephoneNumber);
+
+    // Create student2 object using parameterized constructor
+    Student student2(name, rollNumber, studentClass, division, dob, aadharNumber, bloodGroup, contactAddress, telephoneNumber);
+
+    // Create student3 object using copy constructor
+    Student student3(student2);
+
+    // Displaying student information
+    cout << "\nStudent 1 Information (Default Constructor):" << endl;
+    student1.displayStudentInfo();
+
+    cout << "\nStudent 2 Information (Parameterized Constructor):" << endl;
+    student2.displayStudentInfo();
+
+    cout << "\nStudent 3 Information (Copy Constructor):" << endl;
+    student3.displayStudentInfo();
+
+    return 0;
+}
+8/9/24, 7:42 PM - Pratiyush Sharma: Thanks bhai
+8/12/24, 4:06 PM - Pratiyush Sharma: Bhai DBMS ke notes ho toh bhej de
+8/12/24, 4:16 PM - Neeraj Gupta: Ghar jake bhejta
+8/12/24, 4:16 PM - Pratiyush Sharma: Ok
+8/12/24, 6:03 PM - Neeraj Gupta: <Media omitted>
+8/12/24, 6:04 PM - Neeraj Gupta: <Media omitted>
+8/12/24, 6:04 PM - Neeraj Gupta: <Media omitted>
+8/12/24, 6:04 PM - Neeraj Gupta: <Media omitted>
+8/12/24, 6:04 PM - Neeraj Gupta: <Media omitted>
+8/12/24, 6:04 PM - Neeraj Gupta: <Media omitted>
+8/12/24, 6:05 PM - Neeraj Gupta: <Media omitted>
+8/12/24, 6:05 PM - Neeraj Gupta: <Media omitted>
+8/12/24, 6:05 PM - Neeraj Gupta: <Media omitted>
+8/12/24, 6:06 PM - Neeraj Gupta: <Media omitted>
+8/12/24, 6:06 PM - Neeraj Gupta: <Media omitted>
+8/12/24, 6:06 PM - Neeraj Gupta: <Media omitted>
+8/12/24, 6:06 PM - Neeraj Gupta: <Media omitted>
+8/15/24, 2:41 PM - Pratiyush Sharma: DBMS ke mini project mein relationships add kiye kya?
+8/15/24, 5:24 PM - Neeraj Gupta: Chatgpt se nikala hai
+8/15/24, 5:30 PM - Neeraj Gupta: Venue, Sponsor, Umpire, Coach, Mathch Result, Ticket and Broadcast
+8/15/24, 5:30 PM - Neeraj Gupta: Yeh 7 aur kar sakte add
+8/15/24, 5:49 PM - Neeraj Gupta: Meko ekh bar bol de fhir mein inke relationships likh ke send karta grp pe fhir tu erd aur schema bana lena
+8/15/24, 7:01 PM - Pratiyush Sharma: Thik hai bana de
+8/17/24, 7:45 PM - Pratiyush Sharma: Tu topics dekhle Hackathon ke aur jo sahi lage batana phir group banate hai
+8/17/24, 7:51 PM - Neeraj Gupta: Chalega
+8/17/24, 7:51 PM - Neeraj Gupta: 6 log ka grp banana hai
+8/17/24, 7:51 PM - Pratiyush Sharma: Tu, mein, Neel, Raj, Rohit aur Vani
+8/17/24, 7:52 PM - Neeraj Gupta: Soham ne mana kiya kya?
+8/17/24, 7:53 PM - Pratiyush Sharma: Uska yaad hi nahi raha while abhi kisi se purchase nahi except Neel aur em ladki honi chahiye bad isiliye Vani ka bola
+8/17/24, 7:54 PM - Neeraj Gupta: Acha
+8/17/24, 7:54 PM - Pratiyush Sharma: Ha
+8/18/24, 11:40 AM - Neeraj Gupta: Bhai Tuesday ko Ride ke baad movie jaana hai kya??
+8/18/24, 11:40 AM - Pratiyush Sharma: Bhai 5-6 baje tak toh ride hi hai phir pata nahi kaun rukega kaun nahi
+8/18/24, 11:44 AM - Neeraj Gupta: Jo mam ne bheja hai usmein toh 12 1 baje tak ka hi diya hai
+8/18/24, 11:44 AM - Pratiyush Sharma: Pucha hai sab se agar sab taiyar ho gaye toh chalte hai
+8/18/24, 11:44 AM - Neeraj Gupta: Badiya
+8/23/24, 7:30 PM - Pratiyush Sharma: PDF banake rakh jaise hi Krishna bheje photo add kar ke upload kar dena
+8/23/24, 7:42 PM - Neeraj Gupta: Bhai kal raat ko hi bana liya tha
+8/23/24, 7:42 PM - Pratiyush Sharma: Badhiya
+8/23/24, 7:42 PM - Neeraj Gupta: Apna grp 2 hai
+8/23/24, 7:43 PM - Pratiyush Sharma: Ok
+8/23/24, 7:43 PM - Pratiyush Sharma: Ha dekha
+8/24/24, 8:35 PM - Neeraj Gupta: https://chatgpt.com/share/444806e5-0323-44ce-9c57-17c4843862bf
+8/24/24, 8:35 PM - Neeraj Gupta: Bhai ispe kaam karre kya Smart india hackathon mein
+8/24/24, 8:52 PM - Pratiyush Sharma: Bohot common topic hai bhai Neel ke Co-Creation mein bhi discuss ho chuka hai
+8/24/24, 9:03 PM - Neeraj Gupta: Acha
+8/24/24, 9:03 PM - Neeraj Gupta: Dusra dekhta phir
+8/24/24, 9:18 PM - Neeraj Gupta: https://chatgpt.com/share/96fb80cc-88c9-4f48-9fe9-729667d56f9f
+8/24/24, 9:18 PM - Neeraj Gupta: Yeh wala thoda tough hoga lekin try kar sakte kya bolta
+8/24/24, 9:24 PM - Neeraj Gupta: https://chatgpt.com/share/b4758a5a-be03-4559-872b-ec45645c5062
+8/24/24, 9:26 PM - Neeraj Gupta: Yeh bhi kar sakte for women safety abhi jo incident hua tha uske baad yeh bahot imp hai like need of hour hai yeh toh apne select hone ke chances bhi baad jayenge
+8/24/24, 10:11 PM - Pratiyush Sharma: Bhai ye thoda practical kam lagta hai
+8/24/24, 10:37 PM - Neeraj Gupta: Fhir kya karre bhai
+8/28/24, 10:38 PM - Neeraj Gupta: Bhai sunn na apna ooc ka topic karte hai change
+8/28/24, 10:39 PM - Neeraj Gupta: Meine Air Taxi ka code nikala hai uspe banate hai
+8/28/24, 10:40 PM - Neeraj Gupta: SkyRideX : The AI-powered Air Taxi Navigator (Future of Travel)
+8/28/24, 10:40 PM - Neeraj Gupta: Apna naya topic ooc ka
+8/28/24, 10:41 PM - Pratiyush Sharma: Kal use samjhana padega evaluation mein
+8/28/24, 10:41 PM - Neeraj Gupta: Haan vahi tayar kar raha hu
+8/28/24, 10:41 PM - Neeraj Gupta: <Media omitted>
+8/28/24, 10:41 PM - Pratiyush Sharma: Karke group pe bhejde
+8/28/24, 10:42 PM - Neeraj Gupta: Tu bas synopsis karde edit
+8/28/24, 10:43 PM - Pratiyush Sharma: Content bhej de wo toh kal college mein bhi ho jayega aur research papers ka reference dena
+8/28/24, 10:44 PM - Neeraj Gupta: Voh kaise denge
+8/28/24, 10:44 PM - Pratiyush Sharma: Dhundh na padega
+8/28/24, 10:44 PM - Neeraj Gupta: Acha
+8/28/24, 10:45 PM - Neeraj Gupta: Tu kar dena bhai synopsis ka content aur research papers ka
+8/28/24, 10:45 PM - Neeraj Gupta: Mein jab tak code aur output ka dekhta hu
+8/28/24, 10:47 PM - Pratiyush Sharma: Ok dekhta hun
+8/28/24, 10:52 PM - Pratiyush Sharma: Bhai tracking system add karna hai toh ye toh flights ke liye bhi add kar sakte hai
+8/28/24, 10:53 PM - Neeraj Gupta: Haan lekin flights bahot common hai and Air taxi is the Future
+8/28/24, 10:54 PM - Neeraj Gupta: Yeh zyada better rehega
+8/28/24, 10:54 PM - Pratiyush Sharma: Bhai tax de rahe log kaha se isme se baithayega🤣🤣
+8/28/24, 10:54 PM - Neeraj Gupta: Baki logic vaigare sab same rakhenge
+8/28/24, 10:54 PM - Neeraj Gupta: 😂😂
+8/28/24, 11:46 PM - Pratiyush Sharma: <Media omitted>
+8/28/24, 11:46 PM - Pratiyush Sharma: Bhai dollar mat rakh rupees mein change karde
+8/28/24, 11:47 PM - Neeraj Gupta: Laptop mein rupees ka option nhi hai
+8/28/24, 11:47 PM - Pratiyush Sharma: ₹ copy marde ise
+8/28/24, 11:48 PM - Neeraj Gupta: Chalega karta
+8/28/24, 11:48 PM - Neeraj Gupta: Baki sahi hai na
+8/28/24, 11:48 PM - Pratiyush Sharma: Ha
+8/28/24, 11:53 PM - Neeraj Gupta: <Media omitted>
+8/29/24, 12:01 AM - Pratiyush Sharma: Bhai ye itni sasti service de rahe hai ₹2 mein ek mile🤣
+8/29/24, 12:02 AM - Neeraj Gupta: Meine sirf dollar sign ki jagah rupees daala hai 😂😂
+8/29/24, 12:02 AM - Neeraj Gupta: Usko INR mein convert nhi kiya 😂😂
+8/29/24, 12:02 AM - Pratiyush Sharma: Bhai price change kar dena aur miles ko km kar dena
+8/29/24, 12:03 AM - Neeraj Gupta: Haan karta hu voh
+9/1/24, 3:06 PM - Pratiyush Sharma: <Media omitted>
+9/1/24, 3:24 PM - Neeraj Gupta: Mein bhi teko yahi puchne wala tha
+9/4/24, 5:43 PM - Pratiyush Sharma: Kal design dikhana hai Mini Project ka OOC mein
+9/4/24, 6:20 PM - Neeraj Gupta: Nhi shayad usne next week bola tha
+9/4/24, 6:21 PM - Neeraj Gupta: Kal bas ekh bar mam se discuss kar lenge ki kaisa banana hai aur next week karke dikhate hai
+9/4/24, 7:38 PM - Pratiyush Sharma: Kal Kal kaboli hai
+9/4/24, 7:40 PM - Neeraj Gupta: Final design thodi
+9/4/24, 7:40 PM - Neeraj Gupta: Mein login page kar raha hu voh dikhate hai bas
+9/4/24, 8:01 PM - Pratiyush Sharma: Ok
+9/4/24, 8:15 PM - Neeraj Gupta: Usko website dikhana hai na
+9/4/24, 8:27 PM - Pratiyush Sharma: Ha
+9/4/24, 8:27 PM - Neeraj Gupta: Voh boli thi kya
+9/4/24, 8:27 PM - Neeraj Gupta: Meko yaad nhi aara
+9/4/24, 8:27 PM - Pratiyush Sharma: Usne kaha tha hum jis side baithe the waha ake ki design dikhana hai
+9/4/24, 8:28 PM - Neeraj Gupta: Acha
+9/4/24, 8:28 PM - Neeraj Gupta: Apna bana diya hai mene <This message was edited>
+9/4/24, 8:29 PM - Pratiyush Sharma: Ok
+9/4/24, 8:30 PM - Neeraj Gupta: <Media omitted>
+9/4/24, 8:33 PM - Pratiyush Sharma: Bhaisahab
+9/4/24, 8:33 PM - Pratiyush Sharma: Badhiya hai bhai
+9/6/24, 11:10 PM - Pratiyush Sharma: <Media omitted>
+9/6/24, 11:10 PM - Pratiyush Sharma: 26-50
+9/6/24, 11:11 PM - Pratiyush Sharma: Assignment 5
+9/6/24, 11:26 PM - Neeraj Gupta: <Media omitted>
+9/6/24, 11:26 PM - Neeraj Gupta: <Media omitted>
+9/6/24, 11:27 PM - Neeraj Gupta: mere ismein aisa pdf bana hai
+9/8/24, 8:33 PM - Pratiyush Sharma: Bhai PBL mein PHP pe jo kaam kar rahe the vo ho gaya kya?
+9/8/24, 8:35 PM - Neeraj Gupta: Bhai mene toh attend hi nhi kiya tha toh malum nhi exactly karna kya hai
+9/8/24, 8:44 PM - Neeraj Gupta: Meko ekh bar bata de na karna kya hai
+9/8/24, 8:54 PM - Pratiyush Sharma: Krishna ko puchle vo kar raha tha
+9/8/24, 9:21 PM - Neeraj Gupta: Acha thike
+9/18/24, 6:02 PM - Neeraj Gupta: Bhai tu theory ka file bana ke bhej de grp pe
+9/18/24, 6:02 PM - Pratiyush Sharma: Ok
+9/18/24, 6:02 PM - Neeraj Gupta: Mein code aur output ka karke bhejta hu
+9/18/24, 6:02 PM - Pratiyush Sharma: Ha
+9/18/24, 6:02 PM - Neeraj Gupta: Fhir kal cllg mein print le lenge
+9/18/24, 6:02 PM - Pratiyush Sharma: College ke bahar hi lena hoga
+9/18/24, 6:03 PM - Neeraj Gupta: Haan
+9/18/24, 6:37 PM - Pratiyush Sharma: https://1drv.ms/w/c/6ead05c1c00ecad3/ETfgBgol0LBMtq3xno-o3-wBZfEyQXW6lPTROuZR6HEQ_g?e=DCblG2
+9/19/24, 2:12 PM - Neeraj Gupta: <Media omitted>
+9/19/24, 8:56 PM - Neeraj Gupta: Bhai tutorial 9 ke ans honge toh bhej na
+9/19/24, 9:07 PM - Pratiyush Sharma: Nahi kiya hai bhai
+9/19/24, 9:11 PM - Neeraj Gupta: Agar ans mile toh bhej na mujze
+9/19/24, 9:34 PM - Pratiyush Sharma: Ok
+9/21/24, 1:58 PM - Pratiyush Sharma: DML or PL/SQL ka kara kya project review 2 mein?
+9/21/24, 2:00 PM - Neeraj Gupta: Nhi part 1 kiya hai start bas
+9/21/24, 2:00 PM - Pratiyush Sharma: Ok mein dekhta hun
+9/21/24, 2:00 PM - Neeraj Gupta: Dml ka mein teko bolra tha karne ko
+9/21/24, 2:00 PM - Pratiyush Sharma: Ha
+9/21/24, 2:00 PM - Neeraj Gupta: Ddl wala tables aur data voh mein kar lunga
+9/21/24, 2:01 PM - Pratiyush Sharma: Ok
+9/21/24, 9:57 PM - Pratiyush Sharma: DML commands ussi hisaab se chahiye na jaisa user Frontend pe detail maangega?
+9/21/24, 9:57 PM - Pratiyush Sharma: Jaise highest average, highest win streak etc
+9/21/24, 10:00 PM - Neeraj Gupta: Haan barobar
+9/21/24, 10:00 PM - Pratiyush Sharma: Ok
+9/21/24, 10:01 PM - Neeraj Gupta: 10 queries chahiye waise
+9/21/24, 10:03 PM - Neeraj Gupta: Agar 1 haad zyada rehega toh better hoga jaise 12-15 queries kar de mast
+9/21/24, 10:08 PM - Pratiyush Sharma: Theek hai
+9/25/24, 9:37 AM - Neeraj Gupta: Here's the story in a more conversational Hindi using English script:
+
+Title: "Gayab File"
+
+Characters:
+
+1. Neeraj - Team leader jo kaafi dedicated hai.
+
+
+2. Pratiyush - Tech-savvy assistant, har cheez ko organized rakhne wala.
+
+
+3. Adit - Woh funny guy jo mazaak mazaak mein problems create kar deta hai.
+
+
+4. Krishna - Shaant aur hamesha solution nikaalne wala.
+
+
+5. Levinesh - Perfectionist jo rules strictly follow karta hai.
+
+
+6. Abhishek - Naya intern, thoda clueless lekin kaafi eager.
+
+
+
+Scene 1: Office Ka Hangaama
+
+Scene office ke mess se shuru hota hai. Sab darwaze ke aas-paas tension mein ghoom rahe hain, papers bikhre hain.
+
+Neeraj: (gusse mein) “File gayab kaise ho gayi yaar? Kal yahin rakhi thi!”
+
+Pratiyush: (papers ko idhar-udhar dekhte hue) “Neeraj, tension mat lo. Step by step dekhenge. Adit, kal last mein tu hi tha, kuch yaad hai?”
+
+Adit: (halki smile ke saath) “Kal raat ko mujhe laga maine bhoot dekha... shayad woh hi le gaya file ko!”
+
+Krishna: (annoyed) “Adit, serious ho jaa yaar. Presentation mein bas ek ghanta bacha hai!”
+
+Scene 2: Blame Game
+
+Sab file dhoondhne lagte hain. Pratiyush table ke neeche dekhta hai, Levinesh almari mein phase jaata hai, aur Adit jokes maarne lagta hai jo team ko irritate karta hai.
+
+Levinesh: (chidh kar) “Adit, yeh jokes ka time nahi hai! Yeh presentation hum sabki mehnat hai!”
+
+Abhishek: (ghabraya hua) “Main bas help kar raha tha... desk organize kiya tha kal raat ko.”
+
+Sab Abhishek ki taraf palat kar dekhte hain.
+
+Neeraj: (suspiciously) “Abhishek, organize ka matlab kya hai? File ko kidhar rakh diya?”
+
+Abhishek: (guilt mein) “Maine sab papers ko ek folder mein daal diya aur galti se shredder box mein daal diya...”
+
+Sab shocked reh jaate hain.
+
+Scene 3: Problem Ka Solution
+
+Team fatafat shredder box ki taraf bhaagti hai. File ko crumpled condition mein lekin safe mil jaati hai. Neeraj file nikaalta hai aur sab sigh of relief karte hain.
+
+Neeraj: “Abhishek, dhyan se cheezein rakhna next time. Par safai ke liye accha kaam kiya.”
+
+Pratiyush: (muskurate hue) “Aur Adit, thoda focus, ghost stories baad mein sunenge.”
+
+Adit: (hans kar) “Pakka, ab se off time pe hi bhoot ki baatein.”
+
+Krishna: “Okay team, time hai abhi. Presentation ready karte hain.”
+
+Levinesh: “Galtiyan hoti hain, lekin teamwork se sab kuch sambhal sakte hain.”
+
+Sab presentation ki tayari mein jud jaate hain aur teamwork ka best example set karte hain.
+
+Message: Galtiyan sabse hoti hain, par milkar kaam karne se aur dhyaan rakhne se har problem ka solution mil jaata hai
+9/25/24, 11:38 AM - Pratiyush Sharma: Bhai teri 10 Queries bhej de
+9/25/24, 11:55 AM - Neeraj Gupta: 1. Display the details of all matches played at a particular venue (e.g., Eden Gardens).
+
+Frontend Request: User selects a venue, such as Eden Gardens, and requests to see all matches held there.
+SQL Query:
+sql
+Copy code
+SELECT * FROM Match WHERE VenueID = (SELECT VenueID FROM Venue WHERE VenueName = 'Eden Gardens');
+2. Show the list of players who scored more than 50 runs in a specific match.
+
+Frontend Request: User inputs a match ID, and requests a list of players who scored over 50 runs in that match.
+SQL Query:
+sql
+Copy code
+SELECT PlayerID, Runs FROM PlayerPerformance WHERE MatchID = 10 AND Runs > 50;
+3. Retrieve the name of the team that won a specific match.
+
+Frontend Request: User selects a match, and wants to know which team won.
+SQL Query:
+sql
+Copy code
+SELECT TeamName FROM Team WHERE TeamID = (SELECT WinningTeamID FROM MatchResult WHERE MatchID = 15);
+4. Find the top 3 highest run-scorers in the season.
+
+Frontend Request: User wants to know which players scored the most runs in a particular season.
+SQL Query:
+sql
+Copy code
+SELECT PlayerID, SUM(Runs) AS TotalRuns FROM PlayerPerformance 
+WHERE MatchID IN (SELECT MatchID FROM Match WHERE SeasonID = 17) 
+GROUP BY PlayerID ORDER BY TotalRuns DESC LIMIT 3;
+5. Show the matches played between two specific teams in a particular season.
+
+Frontend Request: User selects two teams and a season, and wants to know how many times they played against each other.
+SQL Query:
+sql
+Copy code
+SELECT * FROM Match WHERE (Team1ID = 1 AND Team2ID = 2 OR Team1ID = 2 AND Team2ID = 1) 
+AND SeasonID = 17;
+6. Display the man of the match for all matches in a particular season.
+
+Frontend Request: User selects a season and requests to see the man of the match for each match.
+SQL Query:
+sql
+Copy code
+SELECT MatchID, PlayerID FROM PlayerPerformance WHERE MatchID IN 
+(SELECT MatchID FROM Match WHERE SeasonID = 17) 
+AND PerformanceID IN (SELECT MAX(PerformanceID) FROM PlayerPerformance GROUP BY MatchID);
+7. Show the total revenue generated from ticket sales for a particular match.
+
+Frontend Request: User selects a match and requests the total ticket revenue generated.
+SQL Query:
+sql
+Copy code
+SELECT SUM(Price) AS TotalRevenue FROM Ticket WHERE MatchID = 5;
+8. Retrieve the number of matches won by a particular team in a season.
+
+Frontend Request: User selects a team and season, and requests to see how many matches the team won.
+SQL Query:
+sql
+Copy code
+SELECT COUNT(*) AS MatchesWon FROM MatchResult WHERE WinningTeamID = 3 
+AND MatchID IN (SELECT MatchID FROM Match WHERE SeasonID = 17);
+9. Show the performance of a specific player across all matches in a season.
+
+Frontend Request: User inputs a player’s name and season, and wants to see that player's runs, wickets, and catches in each match.
+SQL Query:
+sql
+Copy code
+SELECT MatchID, Runs, Wickets, Catches FROM PlayerPerformance WHERE PlayerID = 7 
+AND MatchID IN (SELECT MatchID FROM Match WHERE SeasonID = 17);
+10. List the buyers who purchased tickets for a specific match.
+
+Frontend Request: User selects a match, and requests to see all the buyers who purchased tickets for that match.
+SQL Query:
+sql
+Copy code
+SELECT BuyerName FROM Ticket WHERE MatchID = 12;
+9/25/24, 6:07 PM - Pratiyush Sharma: 1. Creating the PlayerPerformance Table (DDL)
+Problem Statement: Write a query to create a table named PlayerPerformance that records the performance of players in each match, including their runs, wickets, and catches. The table should have foreign keys referencing both the Match and Player tables.
+
+2. Updating Duplicate Records (DML)
+Problem Statement: Identify and update the records of a player who appears more than once in the Player table with the same name and date of birth, correcting one of the entries.
+
+3. Inserting Multiple Records into the Player Table (DML)
+Problem Statement: Insert multiple player records into the Player table, ensuring that each player belongs to a specific team and has a unique player ID.
+
+4. Identifying Duplicate Players (DML)
+Problem Statement: Find players who have the same name and date of birth in the Player table and display their player IDs and other details.
+
+5. Foreign Key Creation in Match Table (DDL)
+Problem Statement: Create a table Match to record matches between teams. Ensure foreign key references to the Season, Team, and Venue tables.
+
+6. Calculating Duplicate Count of Players (DML)
+Problem Statement: Count how many times a player appears in the Player table with the same name and date of birth.
+
+7. Inserting Season Data (DML)
+Problem Statement: Insert data into the Season table for each IPL season, recording the year and the team that won the championship.
+
+8. Venue Table Creation (DDL)
+Problem Statement: Create the Venue table to store information about cricket venues including their capacity and location.
+
+9. Displaying All Player Details (DML)
+Problem Statement: Write a query to display all columns and records from the Player table, listing every player’s information such as player name, DOB, role, and associated team.
+
+10. Inserting Team Data (DML)
+Problem Statement: Insert multiple team records into the Team table, including team ID, name, and home ground.
+9/25/24, 6:07 PM - Pratiyush Sharma: Bhai Soham ne ye bheja hai
+9/25/24, 6:07 PM - Pratiyush Sharma: Tu bhi bhej de
+9/25/24, 6:08 PM - Pratiyush Sharma: Ya dekhle apne aur iske me se kaunse 10 chahiye
+9/25/24, 6:11 PM - Pratiyush Sharma: Procedures
+1. Add Player
+CREATE PROCEDURE AddPlayer(
+    IN playerName VARCHAR(100),
+    IN teamName VARCHAR(100),
+    IN playerStats VARCHAR(255)
+)
+BEGIN
+    INSERT INTO Players (name, team, stats)
+    VALUES (playerName, teamName, playerStats);
+END;
+
+2. Update Match Scores
+CREATE PROCEDURE UpdateMatchScores(
+    IN matchId INT,
+    IN teamAScore INT,
+    IN teamBScore INT
+)
+BEGIN
+    UPDATE Matches
+    SET team_a_score = teamAScore, team_b_score = teamBScore
+    WHERE id = matchId;
+END;
+
+3. Generate Team Report
+CREATE PROCEDURE GenerateTeamReport(
+    IN teamName VARCHAR(100)
+)
+BEGIN
+    SELECT * FROM Players WHERE team = teamName;
+END;
+
+4. Schedule Match
+CREATE PROCEDURE ScheduleMatch(
+    IN matchDate DATE,
+    IN teamA VARCHAR(100),
+    IN teamB VARCHAR(100)
+)
+BEGIN
+    INSERT INTO Matches (match_date, team_a, team_b)
+    VALUES (matchDate, teamA, teamB);
+END;
+
+5. Delete Player
+CREATE PROCEDURE DeletePlayer(
+    IN playerId INT
+)
+BEGIN
+    DELETE FROM Players WHERE id = playerId;
+END;
+
+Functions
+1. Get Player Stats
+CREATE FUNCTION GetPlayerStats(
+    IN playerId INT
+) RETURNS VARCHAR(255)
+BEGIN
+    DECLARE playerStatistics VARCHAR(255);
+    SELECT stats INTO playerStatistics FROM Players WHERE id = playerId;
+    RETURN playerStatistics;
+END;
+
+2. Calculate Team Rankings
+CREATE FUNCTION CalculateTeamRankings()
+RETURNS TABLE (teamName VARCHAR(100), wins INT, losses INT)
+BEGIN
+    RETURN (
+        SELECT team, 
+               SUM(CASE WHEN result = 'Win' THEN 1 ELSE 0 END) AS wins,
+               SUM(CASE WHEN result = 'Loss' THEN 1 ELSE 0 END) AS losses
+        FROM Matches
+        GROUP BY team
+    );
+END;
+
+3. Fetch Upcoming Matches
+CREATE FUNCTION FetchUpcomingMatches()
+RETURNS TABLE (matchId INT, matchDate DATE, teamA VARCHAR(100), teamB VARCHAR(100))
+BEGIN
+    RETURN (
+        SELECT id, match_date, team_a, team_b
+        FROM Matches
+        WHERE match_date > CURDATE()
+        ORDER BY match_date
+    );
+END;
+
+4. Search Player
+CREATE FUNCTION SearchPlayer(
+    IN playerName VARCHAR(100)
+) RETURNS TABLE (playerId INT, playerName VARCHAR(100), team VARCHAR(100))
+BEGIN
+    RETURN (
+        SELECT id, name, team
+        FROM Players
+        WHERE name LIKE CONCAT('%', playerName, '%')
+    );
+END;
+
+5. Calculate Win Percentage
+CREATE FUNCTION CalculateWinPercentage(
+    IN teamName VARCHAR(100)
+) RETURNS DECIMAL(5,2)
+BEGIN
+    DECLARE totalMatches INT;
+    DECLARE wins INT;
+    
+    SELECT COUNT(*) INTO totalMatches FROM Matches WHERE team_a = teamName OR team_b = teamName;
+    SELECT COUNT(*) INTO wins FROM Matches WHERE (team_a = teamName AND result = 'Win') OR (team_b = teamName AND result = 'Loss');
+
+    RETURN IF(totalMatches = 0, 0, (wins / totalMatches) * 100);
+END;
+
+
+Triggers
+1. After Insert Player
+CREATE TRIGGER AfterInsertPlayer
+AFTER INSERT ON Players
+FOR EACH ROW
+BEGIN
+    INSERT INTO Notifications (message) VALUES (CONCAT('Welcome ', NEW.name, ' to the IPL!'));
+END;
+
+2. Before Update Match Scores
+CREATE TRIGGER BeforeUpdateMatchScores
+BEFORE UPDATE ON Matches
+FOR EACH ROW
+BEGIN
+    IF NEW.team_a_score < 0 OR NEW.team_b_score < 0 THEN
+        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Scores cannot be negative.';
+    END IF;
+END;
+
+3. After Delete Player
+CREATE TRIGGER AfterDeletePlayer
+AFTER DELETE ON Players
+FOR EACH ROW
+BEGIN
+    DELETE FROM PlayerStatistics WHERE player_id = OLD.id;
+END;
+
+4. Before Insert Match
+CREATE TRIGGER BeforeInsertMatch
+BEFORE INSERT ON Matches
+FOR EACH ROW
+BEGIN
+    IF EXISTS (SELECT * FROM Matches WHERE team_a = NEW.team_a AND team_b = NEW.team_b AND match_date = NEW.match_date) THEN
+        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Teams have already played on this date.';
+    END IF;
+END;
+
+5. After Update Team Rankings
+CREATE TRIGGER AfterUpdateTeamRankings
+AFTER UPDATE ON Matches
+FOR EACH ROW
+BEGIN
+    INSERT INTO Notifications (message) VALUES (CONCAT('Updated rankings for ', NEW.team_a, ' and ', NEW.team_b));
+END;
+9/25/24, 6:11 PM - Pratiyush Sharma: Ye bhi database mein try karke dekh agar sahi lage toh
+9/25/24, 7:07 PM - Neeraj Gupta: <Media omitted>
+9/25/24, 7:07 PM - Neeraj Gupta: yes as it is add karde file mein mast hai query with english statemant
+9/25/24, 7:17 PM - Neeraj Gupta: <Media omitted>
+9/25/24, 7:18 PM - Neeraj Gupta: yeah bhi mast hai ekdam as it is copy paste kar de ismein bas 2 files karna create english statements aur ekh with code <This message was edited>
+9/25/24, 7:19 PM - Pratiyush Sharma: Ok
+9/25/24, 8:00 PM - Pratiyush Sharma: <Media omitted>
+9/26/24, 10:00 PM - Pratiyush Sharma: Ye kiya tha kya subimt 
+9/26/24, 10:00 PM - Pratiyush Sharma: <Media omitted>
+9/26/24, 10:04 PM - Neeraj Gupta: Haan kabka
+9/26/24, 10:04 PM - Neeraj Gupta: August mein hi kar diya tha
+9/26/24, 10:04 PM - Pratiyush Sharma: Bhaisahab
+9/26/24, 10:04 PM - Neeraj Gupta: Tera miss ho gaya kya
+9/26/24, 10:04 PM - Pratiyush Sharma: Ha
+9/26/24, 10:04 PM - Neeraj Gupta: Areee
+9/28/24, 10:04 PM - Pratiyush Sharma: This message was deleted
+9/30/24, 12:07 PM - Pratiyush Sharma: Hackerrank kiya kya?
+9/30/24, 3:54 PM - Pratiyush Sharma: <Media omitted>
+10/1/24, 2:48 PM - Pratiyush Sharma: https://codersdaily.in/courses/hackerrank-cpp-solutions
+10/1/24, 2:48 PM - Pratiyush Sharma: template <bool... digits>
+int reversed_binary_value() {
+    int value = 0;
+    int power = 1;
+    int array[] = { digits... };
+    for (size_t i = 0; i < sizeof...(digits); ++i) {
+        value += array[i] * power;
+        power *= 2;
+    }
+    return value;
+}
+10/1/24, 2:48 PM - Pratiyush Sharma: Variadics
+10/1/24, 2:48 PM - Pratiyush Sharma: #include <cmath>
+#include <vector>
+#include <iostream>
+#include <algorithm>
+
+using namespace std;
+
+#define f(x, p, q) ( (x * p) + q )
+
+typedef unsigned long long ULONG;
+
+int main() {
+    int n, s, p, q;
+    cin >> n >> s >> p >> q;
+
+    ULONG p_231 = static_cast<ULONG>(pow(2, 31));
+
+    ULONG x0 = s % p_231;
+    ULONG vals = 1;
+
+    ULONG tort = f(x0, p, q) % p_231;
+    ULONG hare = f(x0, p, q) % p_231;
+    hare = f(hare, p, q) % p_231;
+
+    while (tort != hare) {
+        if (vals >= n) {
+            cout << vals << endl;
+            return 0;
+        } else {
+            vals++;
+        }
+        tort = f(tort, p, q) % p_231;
+        hare = f(hare, p, q) % p_231;
+        hare = f(hare, p, q) % p_231;
+    }
+
+    ULONG mu = 0;
+    tort = x0;
+    while (tort != hare) {
+        tort = f(tort, p, q) % p_231;
+        hare = f(hare, p, q) % p_231;
+        mu++;
+    }
+
+    ULONG lam = 1;
+    hare = f(tort, p, q) % p_231;
+    while (tort != hare) {
+        hare = f(hare, p, q) % p_231;
+        lam++;
+    }
+
+    cout << lam + mu << endl;
+
+    return 0;
+}
+10/1/24, 2:48 PM - Pratiyush Sharma: bit array
+10/3/24, 11:38 PM - Pratiyush Sharma: Bhai tere paas meri OOC ki file ayi hai kya?
+10/3/24, 11:38 PM - Neeraj Gupta: Nhi
+10/3/24, 11:39 PM - Pratiyush Sharma: Ek baar dekh lena bhai
+10/3/24, 11:39 PM - Neeraj Gupta: Check karta rukh
+10/3/24, 11:39 PM - Pratiyush Sharma: Ha
+10/3/24, 11:41 PM - Neeraj Gupta: Nhi hai bhai
+10/3/24, 11:41 PM - Pratiyush Sharma: Ok
+10/10/24, 11:13 PM - Pratiyush Sharma: Bhai bata de frontend aur connectivity kaise kiya?
+10/10/24, 11:14 PM - Neeraj Gupta: Simple jaise pbl mein kiya tha mysql i use karke
+10/10/24, 11:15 PM - Neeraj Gupta: Mysql improved
+10/10/24, 11:15 PM - Pratiyush Sharma: Uska code bhej dega kya
+10/10/24, 11:15 PM - Neeraj Gupta: Haan bhejta rukh
+10/10/24, 11:18 PM - Neeraj Gupta: <Media omitted>
+10/11/24, 11:18 AM - Pratiyush Sharma: Bhai waha samjhana kya hai mam ko?
+10/11/24, 11:18 AM - Neeraj Gupta: Call pe batata rukh
+10/11/24, 4:51 PM - Pratiyush Sharma: Bhai Neel ko bhi tag karde
+10/11/24, 4:53 PM - Neeraj Gupta: Haan bhai kiya
+10/13/24, 1:07 PM - Neeraj Gupta: Bhai ds assignment 6 mein jo pseudo code likh ne hai voh galat diye hai na
+10/13/24, 1:07 PM - Neeraj Gupta: Assignment 7 ke diye hai 6 mein bhi
+10/13/24, 1:08 PM - Pratiyush Sharma: Unit V ki ppts mein dekhle <This message was edited>
+10/13/24, 1:09 PM - Pratiyush Sharma: Sahi toh hai shayad mene dekha nahi hai sahi se
+10/13/24, 1:10 PM - Neeraj Gupta: 6th assignment mein apne ko creation of binary and inorder preorder postorder traversal using recursive and non recursive karna hai
+10/13/24, 1:10 PM - Pratiyush Sharma: Ha uski ppts mein sahi diya hai ye
+10/13/24, 1:10 PM - Neeraj Gupta: Haan
+10/13/24, 1:10 PM - Neeraj Gupta: Write up mein bas galat hai
+10/13/24, 1:11 PM - Pratiyush Sharma: Ha shayad
+10/13/24, 1:11 PM - Neeraj Gupta: Vahi
+10/17/24, 12:49 AM - Pratiyush Sharma: #include <iostream>
+#include <list>
+#include <string>
+#include <limits> // For numeric_limits
+using namespace std;
+
+// Item class definition
+class Item {
+public:
+    int itemCode;
+    string itemName;
+    int itemQuantity;
+    double itemPrice;
+
+    // Constructor
+    Item(int code, string name, int quantity, double price)
+        : itemCode(code), itemName(name), itemQuantity(quantity), itemPrice(price) {}
+
+    // Display item details
+    void display() const { // Marked as const
+        cout << "Item Code: " << itemCode << endl;
+        cout << "Item Name: " << itemName << endl;
+        cout << "Item Quantity: " << itemQuantity << endl;
+        cout << "Item Price: " << itemPrice << endl;
+    }
+};
+
+// Function to search for an item by code or name
+list<Item>::iterator searchItem(list<Item>& inventory, int code, string name) {
+    for (auto it = inventory.begin(); it != inventory.end(); ++it) {
+        if (it->itemCode == code || it->itemName == name) {
+            return it;
+        }
+    }
+    return inventory.end(); // Return end iterator if not found
+}
+
+// Function to display the menu
+void displayMenu() {
+    cout << "\n--- Inventory System ---\n";
+    cout << "1. Add Item\n";
+    cout << "2. Purchase Item\n";
+    cout << "3. Display All Items\n";
+    cout << "4. Exit\n";
+    cout << "Enter your choice: ";
+}
+
+int main() {
+    list<Item> inventory;
+    int choice;
+
+    do {
+        displayMenu();
+        cin >> choice;
+
+        switch (choice) {
+            case 1: {
+                // Add Item
+                int code, quantity;
+                string name;
+                double price;
+                cout << "Enter Item Code: ";
+                cin >> code;
+                cin.ignore(numeric_limits<streamsize>::max(), '\n'); // Clear the input buffer
+                cout << "Enter Item Name: ";
+                getline(cin, name);
+                cout << "Enter Item Quantity: ";
+                cin >> quantity;
+                cout << "Enter Item Price: ";
+                cin >> price;
+                inventory.emplace_back(code, name, quantity, price);
+                cout << "Item added successfully.\n";
+                break;
+            }
+            case 2: {
+                // Purchase Item
+                int code, quantityRequested;
+                string name;
+                cout << "Enter Item Code (or 0 to search by name): ";
+                cin >> code;
+                if (code == 0) {
+                    cin.ignore(numeric_limits<streamsize>::max(), '\n'); // Clear the input buffer
+                    cout << "Enter Item Name: ";
+                    getline(cin, name);
+                }
+                auto it = searchItem(inventory, code, name);
+                if (it != inventory.end()) {
+                    it->display(); // Display item details
+                    cout << "Enter quantity to purchase: ";
+                    cin >> quantityRequested;
+                    if (quantityRequested <= it->itemQuantity) {
+                        double totalCost = quantityRequested * it->itemPrice;
+                        it->itemQuantity -= quantityRequested;
+                        cout << "Total cost: " << totalCost << endl;
+                        cout << "Purchase successful.\n";
+                    } else {
+                        cout << "Required item's quantity is not in stock.\n";
+                    }
+                } else {
+                    cout << "Requested item is not available.\n";
+                }
+                break;
+            }
+            case 3: {
+                // Display all items
+                if (inventory.empty()) {
+                    cout << "Inventory is empty.\n";
+                } else {
+                    for (const auto& item : inventory) {
+                        item.display(); // Display each item
+                        cout << "----------------------\n";
+                    }
+                }
+                break;
+            }
+            case 4:
+                cout << "Exiting the program.\n";
+                break;
+            default:
+                cout << "Invalid choice. Please try again.\n";
+        }
+    } while (choice != 4);
+
+    return 0;
+}
+10/17/24, 12:53 AM - Pratiyush Sharma: <Media omitted>
+10/17/24, 12:53 AM - Pratiyush Sharma: <Media omitted>
+10/17/24, 12:54 AM - Pratiyush Sharma: <Media omitted>
+10/17/24, 12:54 AM - Pratiyush Sharma: <Media omitted>
+10/17/24, 12:54 AM - Pratiyush Sharma: <Media omitted>
+10/17/24, 12:54 AM - Pratiyush Sharma: <Media omitted>
+10/17/24, 1:16 AM - Pratiyush Sharma: Also add the snapshots of the window which comes right after downloading WordPress, category creation and slug creation
+10/17/24, 1:16 AM - Pratiyush Sharma: Bhai iska screenshot ho toh bhej de
+10/17/24, 1:17 AM - Neeraj Gupta: Mere ismein toh nhi aaya yeh category and slug
+10/17/24, 1:22 AM - Pratiyush Sharma: Ok
+10/17/24, 7:34 AM - Neeraj Gupta: Bhai sunn na tu ya krishna dono mein se koi print nikal lo na sabke
+10/17/24, 7:34 AM - Neeraj Gupta: Mein mera wala bhejta
+10/17/24, 7:34 AM - Neeraj Gupta: <Media omitted>
+10/19/24, 6:28 PM - Pratiyush Sharma: <Media omitted>
+10/20/24, 8:44 PM - Pratiyush Sharma: Bhai iska kuch hua kya?
+10/21/24, 7:34 PM - Pratiyush Sharma: <Media omitted>
+10/21/24, 7:37 PM - Pratiyush Sharma: <Media omitted>
+10/21/24, 7:38 PM - Pratiyush Sharma: DBMS aur connectivity ka code hai sath mein
+10/21/24, 7:38 PM - Neeraj Gupta: Badiya bhai
+10/21/24, 7:39 PM - Neeraj Gupta: Mein karta hu yeh execute
+10/21/24, 7:40 PM - Pratiyush Sharma: Ok
+10/21/24, 8:47 PM - Pratiyush Sharma: Run kar raha hai kya?
+10/21/24, 8:47 PM - Neeraj Gupta: Kiya nhi abhi tak khane ke baad karta hu
+10/21/24, 8:47 PM - Pratiyush Sharma: Thik hai
+10/21/24, 10:35 PM - Neeraj Gupta: <Media omitted>
+10/21/24, 10:35 PM - Neeraj Gupta: <Media omitted>
+10/21/24, 10:35 PM - Neeraj Gupta: <Media omitted>
+10/21/24, 10:35 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 2:55 PM - Pratiyush Sharma: <Media omitted>
+10/22/24, 2:56 PM - Pratiyush Sharma: <Media omitted>
+10/22/24, 11:18 PM - Neeraj Gupta: Pdf clear nhi hai teko sc leke hi bhejta ooc ka
+10/22/24, 11:19 PM - Pratiyush Sharma: Video call kar raha ek minutes dekh toh
+10/22/24, 11:19 PM - Pratiyush Sharma: 
+10/22/24, 11:30 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:30 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:30 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:30 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:30 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:30 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:30 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:30 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:30 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:30 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:30 PM - Neeraj Gupta: Design
+10/22/24, 11:30 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:30 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:30 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:30 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:30 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:30 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:30 PM - Neeraj Gupta: Terminal
+10/22/24, 11:44 PM - Pratiyush Sharma: PBL ka bhejde
+10/22/24, 11:48 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:48 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:48 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:48 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:48 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:48 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:48 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:48 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:48 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:48 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:48 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:48 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:48 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:48 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:48 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:48 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:48 PM - Neeraj Gupta: <Media omitted>
+10/22/24, 11:51 PM - Pratiyush Sharma: ERD bhi bhejde
+10/22/24, 11:52 PM - Neeraj Gupta: <Media omitted>
+10/23/24, 2:14 PM - Neeraj Gupta: <Media omitted>
+11/1/24, 8:22 PM - Pratiyush Sharma: Vo timer jo live update kab hua hai aakhri baar usko hata dena
+11/1/24, 8:23 PM - Pratiyush Sharma: Aur ho sake toh home page design badal dena nahi toh sabko doubt toh hoga hi
+11/5/24, 1:34 PM - Pratiyush Sharma: Krishna ko OOC ka code bhejde aur usse zip file banane ka bolde
+11/5/24, 1:34 PM - Pratiyush Sharma: Tab tak tu baki kisi ka code mein kuch karna hai toh wo karle <This message was edited>
+11/5/24, 1:34 PM - Neeraj Gupta: Thike
+11/5/24, 1:35 PM - Neeraj Gupta: Code mein backend ka baki hai voh karta abhi
+11/5/24, 11:54 PM - Neeraj Gupta: <Media omitted>
+11/5/24, 11:56 PM - Pratiyush Sharma: <Media omitted>
+11/5/24, 11:57 PM - Neeraj Gupta: Kal laptop se hi kar le na
+11/6/24, 10:55 AM - Pratiyush Sharma: <Media omitted>
+11/6/24, 2:29 PM - Pratiyush Sharma: Bhai kal ke DBMS ka viva aur signing ka timing batana
+11/6/24, 2:30 PM - Neeraj Gupta: Viva : 10 to 12.30
+Index : 2 to 3
+11/9/24, 8:01 AM - Pratiyush Sharma: This message was deleted
+11/9/24, 8:01 AM - Pratiyush Sharma: Apne tak hi rakhna bhai
+11/9/24, 8:01 AM - Pratiyush Sharma: Abhi mila hai
+11/9/24, 8:02 AM - Neeraj Gupta: Yes
+11/10/24, 12:11 PM - Neeraj Gupta: Bhai dbms mein apne ko sirf sql and pl sql hi hai na lab 1 erd aur lab 10 connectivity nhi aayega na??
+11/10/24, 1:01 PM - Pratiyush Sharma: Ha wo nahi hai
+11/12/24, 1:42 PM - Neeraj Gupta: Bhai meri ds ki file liya kya kisne?
+11/12/24, 2:00 PM - Pratiyush Sharma: Ha le li
+11/12/24, 2:00 PM - Neeraj Gupta: Aur stamp
+11/12/24, 2:01 PM - Pratiyush Sharma: Adit leke aa raha
+11/12/24, 2:01 PM - Pratiyush Sharma: Lagta toh nahi hai ki liya hoga
+11/12/24, 2:01 PM - Neeraj Gupta: Voh toh kal bhi le sakte
+11/12/24, 2:01 PM - Pratiyush Sharma: Ha
+11/12/24, 2:01 PM - Neeraj Gupta: Bas jaldi aana hoga thoda
+11/12/24, 2:01 PM - Pratiyush Sharma: Ha
+11/12/24, 2:02 PM - Neeraj Gupta: Btw meri file kiske pass hai
+11/12/24, 2:02 PM - Neeraj Gupta: Adit?
+11/12/24, 2:02 PM - Pratiyush Sharma: Ha
+11/12/24, 2:02 PM - Neeraj Gupta: Thike
+11/12/24, 6:37 PM - Neeraj Gupta: Bhai meko ds 8 ve ka code bhej na
+11/12/24, 6:42 PM - Pratiyush Sharma: Dekhta hun bhai abhi toh khud dhundh raha hun <This message was edited>
+11/12/24, 6:43 PM - Neeraj Gupta: Acha😂
+11/13/24, 6:40 PM - Neeraj Gupta: Bhai modi ji se lekar meko 7-12 tutorial bhej de na pls
+11/13/24, 6:40 PM - Neeraj Gupta: Aaj hi ho sake toh kar lunga complete raat mein
+11/13/24, 6:40 PM - Neeraj Gupta: 9 tak bhej na try kariyo
+11/13/24, 6:41 PM - Pratiyush Sharma: Bhai bahar hai wo kal subah bhejta hun
+11/13/24, 7:12 PM - Neeraj Gupta: Thike bhai koi na
+11/13/24, 7:12 PM - Neeraj Gupta: Abhi mein 10 tak rohit se leta hu fhir tu mujhe kal 11 12 bhej dena
+11/13/24, 11:06 PM - Pratiyush Sharma: <Media omitted>
+11/13/24, 11:06 PM - Pratiyush Sharma: <Media omitted>
+11/13/24, 11:06 PM - Pratiyush Sharma: <Media omitted>
+11/13/24, 11:06 PM - Pratiyush Sharma: <Media omitted>
+11/13/24, 11:06 PM - Pratiyush Sharma: <Media omitted>
+11/13/24, 11:06 PM - Pratiyush Sharma: <Media omitted>
+11/13/24, 11:06 PM - Neeraj Gupta: Bhai baki bhi bhej de
+11/13/24, 11:07 PM - Neeraj Gupta: Rohit ne nhi bheja bahar hai voh
+11/13/24, 11:07 PM - Pratiyush Sharma: Abhi ye photos mili hai bhai
+11/13/24, 11:07 PM - Pratiyush Sharma: Hamare sath hi tha vo bhi
+11/13/24, 11:07 PM - Neeraj Gupta: Acha
+11/13/24, 11:07 PM - Pratiyush Sharma: Ha
+11/14/24, 3:11 PM - Pratiyush Sharma: <Media omitted>
+11/15/24, 10:23 AM - Pratiyush Sharma: This message was deleted
+11/15/24, 10:23 AM - Pratiyush Sharma: Bhai apne tak hi rakhna
+11/15/24, 10:23 AM - Pratiyush Sharma: Mila hai abhi ye
+11/15/24, 10:24 AM - Neeraj Gupta: Yes
+11/15/24, 10:34 AM - Neeraj Gupta: Bhai meko kafi galat lag rahe hai answer <This message was edited>
+11/15/24, 10:34 AM - Pratiyush Sharma: ChatGPT pe check karle
+11/15/24, 10:34 AM - Neeraj Gupta: Haan karta rukh
+11/15/24, 10:35 AM - Pratiyush Sharma: Questions mil gaye na ho toh jayega hi phir
+11/15/24, 10:35 AM - Neeraj Gupta: Lekin same hi aayega na
+11/15/24, 10:35 AM - Pratiyush Sharma: Kuch toh aa hi jayenge
+11/15/24, 10:35 AM - Neeraj Gupta: Haan
+11/18/24, 6:38 AM - Pratiyush Sharma: IEEE papers bhai tumhi logon ko banana hoga
+11/18/24, 6:38 AM - Pratiyush Sharma: Mei kaam mein hi reh gaya
+11/18/24, 6:38 AM - Pratiyush Sharma: Aur wo bana hi nahi paya
+11/18/24, 8:38 AM - Neeraj Gupta: Chalega mein dekta hu voh
+12/5/24, 10:45 AM - Neeraj Gupta: Bhai sunn na apne ko Z transform inverse mein sirf Partial Fraction Method hi hai na?
+12/5/24, 10:46 AM - Neeraj Gupta: Power Series aur Inversion Integral Method nhi hai na
+12/5/24, 11:15 AM - Pratiyush Sharma: Pata nahi bhai dekhna padega
+12/5/24, 11:15 AM - Pratiyush Sharma: Adit se puchle
+12/5/24, 11:17 AM - Neeraj Gupta: Cause pdf mein power series nhi kiya hai
+12/5/24, 11:18 AM - Neeraj Gupta: Inversion integral method syllabus mein nahi hai
+12/5/24, 11:18 AM - Neeraj Gupta: Aue yeh vaidehi ne bheja tha
+12/5/24, 11:18 AM - Pratiyush Sharma: Toh nahi hoga
+12/5/24, 11:18 AM - Neeraj Gupta: Vahi
+12/6/24, 10:01 PM - Neeraj Gupta: Bhai peace ka kuch aaya hai kya tere pass
+12/6/24, 10:02 PM - Neeraj Gupta: Question bank wagare
+12/6/24, 10:02 PM - Pratiyush Sharma: <Media omitted>
+12/6/24, 10:02 PM - Neeraj Gupta: Dhanyawad
+12/6/24, 10:03 PM - Neeraj Gupta: Yeh official hai ?
+12/6/24, 10:03 PM - Pratiyush Sharma: Pata nahi
+12/6/24, 10:03 PM - Neeraj Gupta: Acha
+12/10/24, 7:29 PM - Neeraj Gupta: Bhai sunn na jo mam heap ka ppt daali hai classroom pe voh sirf application tak hi karna hai na
+12/10/24, 7:29 PM - Neeraj Gupta: Symbol table fhir optimal binary search tree aur uske niche ka nhi hai na kuch
+12/10/24, 9:42 PM - Pratiyush Sharma: Bhai Vaidehi se puchle mujhe bhi nahi pata hai
+12/10/24, 9:45 PM - Neeraj Gupta: Mam ne sikhaya tha kya?
+12/10/24, 9:45 PM - Pratiyush Sharma: Kya pata
+12/10/24, 9:45 PM - Neeraj Gupta: Meko toh nhi lagta
+12/31/24, 11:47 AM - Neeraj Gupta: Bhai yeh kaha phass gaye mujhe laga tha tech ka kaam hoga kuch
+12/31/24, 11:48 AM - Neeraj Gupta: Yeh toh apan se call karvayenge
+12/31/24, 11:48 AM - Pratiyush Sharma: Ha
+12/31/24, 11:48 AM - Neeraj Gupta: Teko pata tha
+12/31/24, 11:48 AM - Pratiyush Sharma: Sure nahi tha kya karna hai exactly
+12/31/24, 11:48 AM - Neeraj Gupta: Acha
+12/31/24, 11:48 AM - Pratiyush Sharma: Parr ab karna padega
+12/31/24, 11:49 AM - Neeraj Gupta: Haa na
+12/31/24, 12:04 PM - Neeraj Gupta: Tu karra?
+12/31/24, 12:06 PM - Pratiyush Sharma: Ha bhai
+12/31/24, 12:07 PM - Neeraj Gupta: Chat pe daal de naam
+12/31/24, 12:07 PM - Pratiyush Sharma: Daal diya
+1/14/25, 1:34 PM - Neeraj Gupta: <Media omitted>
+1/14/25, 1:34 PM - Neeraj Gupta: <Media omitted>
+2/11/25, 1:43 PM - Pratiyush Sharma: DEC ka bharde title excel sheet mein
+2/11/25, 1:55 PM - Pratiyush Sharma: Excel Sheet pe enter karde
+2/11/25, 1:55 PM - Neeraj Gupta: Haa karta
+2/11/25, 1:56 PM - Pratiyush Sharma: Group 6 hai apna C1 mein
+2/11/25, 2:01 PM - Neeraj Gupta: Kardiya dekh
+2/12/25, 2:09 PM - Pratiyush Sharma: Code bhej bhai
+2/12/25, 2:11 PM - Neeraj Gupta: import math
+
+def print_board(board):
+    for row in board:
+        print(" ".join(row))
+    print()
+
+def check_winner(board):
+    for row in board:
+        if row[0] == row[1] == row[2] and row[0] != " ":
+            return row[0]
+
+    for col in range(3):
+        if board[0][col] == board[1][col] == board[2][col] and board[0][col] != " ":
+            return board[0][col]
+
+    if board[0][0] == board[1][1] == board[2][2] and board[0][0] != " ":
+        return board[0][0]
+
+    if board[0][2] == board[1][1] == board[2][0] and board[0][2] != " ":
+        return board[0][2]
+
+    for row in board:
+        for cell in row:
+            if cell == " ":
+                return None
+
+    return "Draw"
+
+def minimax(board, depth, is_maximizing):
+    winner = check_winner(board)
+    if winner == "X":
+        return -1
+    elif winner == "O":
+        return 1
+    elif winner == "Draw":
+        return 0
+
+    if is_maximizing:
+        best_score = -math.inf
+        for i in range(3):
+            for j in range(3):
+                if board[i][j] == " ":
+                    board[i][j] = "O"
+                    score = minimax(board, depth + 1, False)
+                    board[i][j] = " "
+                    best_score = max(score, best_score)
+        return best_score
+    else:
+        best_score = math.inf
+        for i in range(3):
+            for j in range(3):
+                if board[i][j] == " ":
+                    board[i][j] = "X"
+                    score = minimax(board, depth + 1, True)
+                    board[i][j] = " "
+                    best_score = min(score, best_score)
+        return best_score
+
+def best_move(board):
+    best_score = -math.inf
+    move = (-1, -1)
+    for i in range(3):
+        for j in range(3):
+            if board[i][j] == " ":
+                board[i][j] = "O"
+                score = minimax(board, 0, False)
+                board[i][j] = " "
+                if score > best_score:
+                    best_score = score
+                    move = (i, j)
+    return move
+
+def play_game():
+    board = [[" " for _ in range(3)] for _ in range(3)]
+    print("Tic Tac Toe - You (X) vs AI (O)")
+    print_board(board)
+
+    for _ in range(9):
+        if check_winner(board):
+            break
+
+        if _ % 2 == 0:
+            while True:
+                try:
+                    row, col = map(int, input("Enter your move (row col): ").split())
+                    if board[row][col] == " ":
+                        board[row][col] = "X"
+                        break
+                    else:
+                        print("Cell already taken. Try again.")
+                except:
+                    print("Invalid input. Enter row and column (0-2).")
+        else:
+            print("AI's Turn:")
+            row, col = best_move(board)
+            board[row][col] = "O"
+
+        print_board(board)
+
+        winner = check_winner(board)
+        if winner:
+            if winner == "Draw":
+                print("It's a draw!")
+            else:
+                print(f"{winner} wins!")
+            return
+
+if __name__ == "__main__":
+    play_game()
+2/12/25, 2:18 PM - Pratiyush Sharma: Sirf itna hi hai?
+2/12/25, 2:31 PM - Pratiyush Sharma: 
+3/24/25, 9:30 PM - Pratiyush Sharma: Krishna ko batao wo nahi hai apne sath
+3/24/25, 9:30 PM - Pratiyush Sharma: Active learning mein
+3/24/25, 9:30 PM - Neeraj Gupta: Mein nhi bolta bhai tu hi bol de
+3/24/25, 9:34 PM - Pratiyush Sharma: Kyun
+3/24/25, 9:34 PM - Pratiyush Sharma: Mei kyu bolu bhai
+3/24/25, 9:35 PM - Pratiyush Sharma: Mei bolta hun tumlog baat ko kaat dete ho mei nahi bol raha
+3/24/25, 9:35 PM - Neeraj Gupta: Konsi baat <This message was edited>
+3/24/25, 9:36 PM - Pratiyush Sharma: Pehle bola apna apna karte bole nahi phir bola sath karte toh bole apna apna karte hai meet pe
+3/24/25, 9:36 PM - Pratiyush Sharma: Meri toh maar hi li
+3/24/25, 9:36 PM - Pratiyush Sharma: Ab nahi bhai maaf karo
+3/24/25, 9:37 PM - Neeraj Gupta: Aree
+3/24/25, 9:37 PM - Pratiyush Sharma: Tumhe jaisa thik lage batado
+3/24/25, 9:37 PM - Pratiyush Sharma: Parr mei usse kuch na bol raha
+3/24/25, 9:38 PM - Neeraj Gupta: Chal thik hai
+3/24/25, 9:38 PM - Neeraj Gupta: Kal karte baat cllg mein
+3/24/25, 9:38 PM - Pratiyush Sharma: Karte nahi bhai mei involve nahi hun🙅‍♂️
+3/24/25, 9:38 PM - Pratiyush Sharma: I'm out
+3/24/25, 9:38 PM - Pratiyush Sharma: Tumhi log decide karke bata dena
+3/24/25, 9:39 PM - Pratiyush Sharma: Chalega mere ko jo bhi karna ho
+3/24/25, 9:39 PM - Neeraj Gupta: Aisa nhi karo bhai mil ke karo
+3/24/25, 9:39 PM - Pratiyush Sharma: Mei na bol raha bhai ab kuch pichle sem bhi hua ab nahi bhai
+3/24/25, 9:40 PM - Neeraj Gupta: Chal thik hai
+3/24/25, 9:40 PM - Neeraj Gupta: Koi na
+3/24/25, 9:40 PM - Neeraj Gupta: Mein karta baat kal
+3/26/25, 11:07 AM - Pratiyush Sharma: Bhai kya chal raha hai?
+3/26/25, 11:49 AM - Neeraj Gupta: Mein just aaya cllg
+4/1/25, 8:11 PM - Pratiyush Sharma: Job scheduling ka solution bhej de
+4/1/25, 8:39 PM - Neeraj Gupta: Kiya nhi abhi tak
+4/1/25, 8:40 PM - Pratiyush Sharma: Solution kispe hai? Site?
+4/1/25, 8:41 PM - Neeraj Gupta: Matlab
+4/1/25, 8:54 PM - Pratiyush Sharma: Solution kaha se nikalega?
+4/1/25, 8:54 PM - Neeraj Gupta: Chatgpt
+4/2/25, 9:20 PM - Pratiyush Sharma: Japika ko bhi access dede Google colab ka
+4/2/25, 9:20 PM - Neeraj Gupta: Deta rukh
+4/3/25, 1:21 AM - Pratiyush Sharma: Japkeerat.kaur@mitwpu.edu.in
+4/9/25, 10:40 PM - Pratiyush Sharma: https://chatgpt.com/share/67f6a940-d94c-8006-8590-89fd913b3d51
+4/11/25, 11:03 AM - Pratiyush Sharma: 
+7/15/25, 9:01 AM - Pratiyush Sharma: Bhai kya chal raha hai ye lab mein?
+7/15/25, 9:02 AM - Pratiyush Sharma: 
+7/15/25, 9:02 AM - Neeraj Gupta: Call mat kar phone pe karra hu attend
+7/15/25, 9:02 AM - Neeraj Gupta: Screen share karke puch rahi hai
+7/15/25, 9:02 AM - Neeraj Gupta: Sabse
+7/15/25, 9:03 AM - Pratiyush Sharma: Code hai tere paas?
+7/15/25, 9:03 AM - Neeraj Gupta: Raj ne bheja hai
+7/15/25, 9:03 AM - Neeraj Gupta: Unofficial pe
+7/15/25, 9:10 AM - Pratiyush Sharma: Attendance ho gayi kya?
+7/15/25, 9:10 AM - Pratiyush Sharma: 
+7/15/25, 9:10 AM - Neeraj Gupta: Nhi
+7/15/25, 9:11 AM - Neeraj Gupta: Screen share karre tabhi laga rahi hai
+7/15/25, 9:46 AM - Neeraj Gupta: Badiya natak kiya bhai 😂😂
+7/15/25, 9:46 AM - Pratiyush Sharma: 😅😂
+7/15/25, 9:46 AM - Neeraj Gupta: Mujse toh puch hi nhi kuch mast bahar hone ka bahana bana diya
+7/22/25, 9:31 AM - Neeraj Gupta: <Media omitted>
+7/22/25, 9:55 AM - Pratiyush Sharma: import pandas as pd
+from sklearn.preprocessing import LabelEncoder, StandardScaler
+from sklearn.impute import SimpleImputer
+
+ 
+file_path1 = 'San_Francisco_AI_Use_Inventory_Chapter_22J.csv'  
+file_path2 = 'MTA_NYCT_Safety_Data__Beginning_2019.csv'  
+
+df1 = pd.read_csv(file_path1)
+df2 = pd.read_csv(file_path2)
+
+df = pd.concat([df1, df2], ignore_index=True)
+print("Combined Data Shape:", df.shape)
+
+num_cols = df.select_dtypes(include=['number']).columns
+cat_cols = df.select_dtypes(include=['object', 'category']).columns
+
+num_imputer = SimpleImputer(strategy='mean')
+df[num_cols] = num_imputer.fit_transform(df[num_cols])
+
+cat_imputer = SimpleImputer(strategy='most_frequent')
+df[cat_cols] = cat_imputer.fit_transform(df[cat_cols])
+
+scaler = StandardScaler()
+df[num_cols] = scaler.fit_transform(df[num_cols])
+
+output_path = 'preprocessed_combined.csv'
+df.to_csv(output_path, index=False)
+print(f"Preprocessed combined data saved to: {output_path}")
+7/22/25, 9:55 AM - Pratiyush Sharma: import pandas as pd
+from sklearn.preprocessing import MinMaxScaler
+import matplotlib.pyplot as plt
+7/22/25, 9:55 AM - Pratiyush Sharma: df1 = pd.read_csv('MTA_NYCT_Safety_Data__Beginning_2019.csv')
+df2 = pd.read_csv('San_Francisco_AI_Use_Inventory__Chapter_22J_.csv')
+df1 = pd.read_csv('MTA_NYCT_Safety_Data__Beginning_2019.csv')
+df2 = pd.read_csv('San_Francisco_AI_Use_Inventory__Chapter_22J_.csv')
+7/22/25, 9:55 AM - Pratiyush Sharma: print(df.isnull().sum())
+df.fillna(method='ffill', inplace=True)
+7/22/25, 9:55 AM - Pratiyush Sharma: df.drop_duplicates(inplace=True)
+7/22/25, 9:55 AM - Pratiyush Sharma: cat_cols = df.select_dtypes(include='object').columns.tolist()
+df = pd.get_dummies(df, columns=cat_cols)
+7/22/25, 9:55 AM - Pratiyush Sharma: numeric_cols = df.select_dtypes(include='number').columns.tolist()
+scaler = MinMaxScaler()
+df[numeric_cols] = scaler.fit_transform(df[numeric_cols])
+7/22/25, 9:55 AM - Pratiyush Sharma: df.to_csv('cleaned_data.csv', index=False)
+7/22/25, 9:55 AM - Pratiyush Sharma: df.hist(figsize=(12, 8))
+plt.tight_layout()
+plt.show()
+8/6/25, 8:48 PM - Pratiyush Sharma: <Media omitted>
+8/6/25, 8:48 PM - Pratiyush Sharma: <Media omitted>
+8/6/25, 8:48 PM - Pratiyush Sharma: <Media omitted>
+8/6/25, 8:48 PM - Pratiyush Sharma: <Media omitted>
+8/6/25, 8:48 PM - Pratiyush Sharma: <Media omitted>
+8/6/25, 8:48 PM - Pratiyush Sharma: <Media omitted>
+8/6/25, 8:49 PM - Pratiyush Sharma: Ye dekhle bhai aur koi merge karne ho toh kar le kal tere laptop pe hi dataset aur objective dikha denge
+8/6/25, 8:49 PM - Pratiyush Sharma: 
+8/6/25, 8:53 PM - Pratiyush Sharma: https://www.kaggle.com/datasets?search=disease+outbreak
+8/6/25, 8:54 PM - Pratiyush Sharma: https://www.kaggle.com/datasets/nelgiriyewithana/countries-of-the-world-2023
+8/6/25, 9:25 PM - Neeraj Gupta: Chalega
+8/8/25, 8:17 PM - Pratiyush Sharma: Why Dengue is the best choice:
+1. Climatic Dependency
+Dengue is highly sensitive to temperature, rainfall, and humidity.
+
+Climate change and urbanization have expanded the breeding grounds of Aedes mosquitoes, which transmit dengue.
+
+Warmer temperatures and stagnant water from rainfall lead to mosquito population booms and frequent outbreaks.
+
+2. Population Density
+Dengue spreads faster in densely populated urban areas due to:
+
+More human-mosquito contact.
+
+Poor sanitation and water storage practices.
+
+Urban slums and tropical cities are especially at risk.
+
+3. Global & Regional Spread
+Dengue is now endemic in over 100 countries, with India, Brazil, Philippines, and Vietnam being highly affected.
+
+WHO and national health bodies constantly monitor dengue outbreaks.
+
+Seasonal and geographical data for dengue is readily available for ML modeling.
+
+4. Data Availability for ML
+Rich datasets are available from:
+
+WHO
+
+Kaggle
+
+Government health portals (e.g., India’s NVBDCP)
+
+Meteorological data (rainfall, temperature)
+
+5. Project Potential
+ML models can predict dengue outbreaks using:
+
+Weather data (temperature, humidity, rainfall)
+
+Population density
+
+Historical outbreak data
+
+Models like Random Forest, LSTM, SVM, and XGBoost have been successfully applied.
+
+🔍 Why NOT COVID-19 or Malaria?
+a) COVID-19:
+Transmission is person-to-person, not vector-borne.
+
+Less directly affected by climatic conditions.
+
+Declining pandemic concern as vaccines and immunity have increased.
+
+Complex dynamics (e.g., mutations, policy changes) make ML modeling harder.
+
+b) Malaria:
+Also climate-dependent, but more controlled in many regions through medication and mosquito control.
+
+Transmission is more rural, whereas dengue affects urban and semi-urban areas more prominently.
+
+In some countries, malaria is less frequently reported than dengue now.
+
+📌 Final Recommendation
+For an ML project involving climatic and demographic factors, choose:
+
+✅ Dengue: "Dengue Outbreak Prediction Using Climate and Population Data"
+
+This gives you:
+
+A relevant public health problem
+
+Strong climate-population correlation
+
+Plenty of datasets
+
+Scope to use time-series, classification, or regression models
+8/8/25, 8:17 PM - Pratiyush Sharma: Dengue ka Dataset ho toh bhejna
+8/8/25, 8:24 PM - Neeraj Gupta: Voh tu dekh lena prompt deke issi mein jis mein tune yeh nikala
+8/8/25, 8:25 PM - Pratiyush Sharma: Wo toh ab Kaggle se hi nikalna padega
+8/8/25, 8:25 PM - Neeraj Gupta: Haa gpt teko suggest kar dega kaggle se hi
+8/8/25, 8:25 PM - Neeraj Gupta: Usko prompt dede bas from kaggle
+8/8/25, 8:25 PM - Pratiyush Sharma: Ha
+8/18/25, 11:36 AM - Pratiyush Sharma: flowchart LR
+    subgraph Sources
+        S1[climate_disease_dataset]:::ds
+        S2[world-data-2023]:::ds
+        S3[final.csv (dengue)]:::ds
+    end
+
+    subgraph Data_Engine
+        E1[Ingestion & Schema Standardization]
+        E2[Cleaning<br/>NA handling<br/>Duplicate removal<br/>IQR outlier capping]
+        E3[Integration & Feature Engineering]
+        E4[Auto Feature Selection<br/>(Random Forest Importances)]
+        FS[(Feature Store / Clean Datasets)]
+    end
+
+    subgraph Modeling
+        M1[RF]
+        M2[XGBoost]
+        M3[LSTM]
+        M4[Logistic Regression]
+        EV[Evaluation<br/>Accuracy / Precision / Recall]
+        REG[(Model Registry)]
+    end
+
+    subgraph Serving & UX
+        API[Prediction Service / Batch Scorer]
+        VB[Visualization & Dashboard<br/>Risk Levels / Reports]
+        ST[(Storage: predictions & logs)]
+    end
+
+    S1 --> E1
+    S2 --> E1
+    S3 --> E1
+    E1 --> E2 --> E3 --> E4 --> FS
+    FS --> M1
+    FS --> M2
+    FS --> M3
+    FS --> M4
+    M1 --> EV
+    M2 --> EV
+    M3 --> EV
+    M4 --> EV
+    EV --> REG
+    REG --> API --> VB
+    API --> ST
+    FS -. data for EDA/metrics .-> VB
+
+    classDef ds fill:#eef,stroke:#447,stroke-width:1px;
+9/11/25, 9:16 AM - Neeraj Gupta: ML LAB 6 
+
+PROBLEM STATEMENT :
+
+Implementation and comparison of various clustering techniques such as spectral and dbscan
+9/24/25, 12:25 PM - Pratiyush Sharma: Teri attendance laga di hai sheet pe
+9/24/25, 12:26 PM - Pratiyush Sharma: Tere SIH group walon ki nahi lagi hai shayad bolde unhe
+9/24/25, 12:26 PM - Neeraj Gupta: Seema mam ko bhi di humne
+9/24/25, 12:26 PM - Pratiyush Sharma: Ok
+9/25/25, 8:40 PM - Pratiyush Sharma: Bhai teri team ka name kya tha
+9/25/25, 8:40 PM - Pratiyush Sharma: SIH mein?
+9/25/25, 9:18 PM - Neeraj Gupta: VedTech
+9/25/25, 9:18 PM - Neeraj Gupta: Nhi hua bhai hamara 😭
+9/25/25, 9:19 PM - Pratiyush Sharma: Ohk
+9/27/25, 9:22 AM - Neeraj Gupta: <Media omitted>
+9/27/25, 9:22 AM - Neeraj Gupta: Bhai kon bheja yeh pata hai kya?
+9/27/25, 12:31 PM - Pratiyush Sharma: Nahi
+9/27/25, 12:34 PM - Neeraj Gupta: Acha
+9/27/25, 12:34 PM - Neeraj Gupta: Lekin jisne ne bhi banaya yeh kafi sahi dimag laga ke banaya hai
+10/8/25, 9:11 AM - Pratiyush Sharma: 
+10/14/25, 11:00 AM - Pratiyush Sharma: AISA Lab Assignment 5&6 ka Code aur Dataset file bhej de
+10/15/25, 5:03 PM - Pratiyush Sharma: Bhai kal ana laptop leke
+10/15/25, 5:03 PM - Pratiyush Sharma: Jo bhi faculty mili usse dikha denge Projects kal
+10/15/25, 5:06 PM - Neeraj Gupta: Yes sir 🫡
+10/31/25, 10:09 PM - Pratiyush Sharma: ₹22 bhejde bhai aaj ke printout ke
+10/31/25, 10:24 PM - Neeraj Gupta: Kisko karu?
+10/31/25, 10:25 PM - Pratiyush Sharma: Mujhe
+10/31/25, 10:25 PM - Neeraj Gupta: Karta
+11/4/25, 8:18 AM - Pratiyush Sharma: 
+11/4/25, 3:10 PM - Neeraj Gupta: 
+11/4/25, 3:11 PM - Neeraj Gupta: Kidhar hai?
+11/4/25, 5:10 PM - Pratiyush Sharma: <Media omitted>
+11/12/25, 9:44 PM - Neeraj Gupta: 
+11/12/25, 9:44 PM - Neeraj Gupta: <Media omitted>
+11/12/25, 9:44 PM - Neeraj Gupta: <Media omitted>
+11/12/25, 9:44 PM - Neeraj Gupta: <Media omitted>
+11/12/25, 9:45 PM - Neeraj Gupta: Dekh phone mein photos katre hai
+11/12/25, 9:45 PM - Pratiyush Sharma: Mere mein toh sahi aa raha hai
+11/12/25, 9:45 PM - Pratiyush Sharma: Laaptop pe <This message was edited>
+11/12/25, 9:46 PM - Neeraj Gupta: Haa lekin jab yeh apan google form pe karenge upload toh mam ko bhi aisa hi dikhega kate hue sab
+11/12/25, 9:46 PM - Pratiyush Sharma: Nahi Laptop se kar mam bhi Laptop pe hi dekhengi
+11/12/25, 9:47 PM - Neeraj Gupta: Haa fhir thik hai
+11/12/25, 9:47 PM - Neeraj Gupta: Kardete yeh upload final
+11/12/25, 9:47 PM - Pratiyush Sharma: Ha
+11/13/25, 10:50 PM - Pratiyush Sharma: Bhai Dashboard Creation wo Assignment 6 aur Assignment 7 kaha se padhe?
+11/13/25, 10:50 PM - Neeraj Gupta: YouTube se
+11/13/25, 10:51 PM - Pratiyush Sharma: Uspe kaunse channel ya video se
+11/13/25, 10:51 PM - Neeraj Gupta: Link bhejta hu rukh
+11/13/25, 10:51 PM - Pratiyush Sharma: Ha bhej
+11/13/25, 10:52 PM - Neeraj Gupta: https://youtu.be/4TNC32Vrrl8?si=AlNW-6n4AWyVbYJ7
+11/13/25, 10:53 PM - Neeraj Gupta: https://youtu.be/WV6X0rol5To?si=TvQTJOpvw1gJpfk2
+11/14/25, 5:09 PM - Pratiyush Sharma: Here is a 2–3 minute project explanation script you can speak over your video.
+It is written clearly, smoothly, and based directly on the project report you shared.
+
+
+---
+
+🎥 2–3 Minute Project Explanation Script
+
+Hello everyone!
+In this video, I’m going to explain our project: an IoT-based Smart Agricultural Rover, designed to help automate soil monitoring and small-scale farming activities.
+
+
+---
+
+🌱 Project Overview
+
+Traditional farming requires a lot of manual effort—checking soil moisture, moving around the field, and performing repetitive tasks. Our goal was to create a low-cost, portable, and standalone rover that can do these tasks automatically without needing internet.
+
+To achieve this, we built a smart rover using the Raspberry Pi Pico W, which creates its own Wi-Fi hotspot. This means any smartphone can directly connect to the rover and control it using a simple web interface.
+
+
+---
+
+🛠️ Hardware Used
+
+Our system brings together multiple components into one platform:
+
+Raspberry Pi Pico W – the brain of our rover. It handles sensors, motors, and also hosts the mobile web interface.
+
+L298N motor driver – controls the two DC gear motors used for forward, backward, left, and right movement.
+
+SG90 Servo motor – used for sweeping or spreading seeds, and it can also be used for inspecting different angles.
+
+DVD Stepper Motor with L293D – provides very precise linear motion, useful for lifting or pushing small objects.
+
+Capacitive Soil Moisture Sensor – gives accurate and stable moisture readings compared to resistive sensors.
+
+
+
+---
+
+🧠 Software & Control Interface
+
+We programmed the Pico W using MicroPython.
+The code manages:
+
+Motor control
+
+Servo sweeping
+
+Stepper movement
+
+Moisture sensing with noise reduction
+
+And hosting the web dashboard
+
+
+When the user connects to the rover’s Wi-Fi hotspot, they see a clean HTML control panel on their phone. From there, they can move the rover, check moisture levels, or activate the servo and stepper motor in real time.
+
+
+---
+
+⚙️ How It Works in the Field
+
+As shown in the prototype:
+
+The rover drives over the soil using its 4-wheel chassis.
+
+The moisture sensor continuously measures soil conditions.
+
+Users get real-time data and can decide whether the soil needs irrigation.
+
+The servo and stepper motors can perform small agricultural tasks depending on the attachment—such as sweeping, seeding, or precision movement.
+
+
+Everything happens wirelessly, with no external internet required.
+
+
+---
+
+📊 Experimental Results
+
+Our testing showed:
+
+Stable moisture readings with less than 2% noise
+
+Smooth rover movement with quick response times
+
+Accurate servo rotation between 0° and 180°
+
+Consistent linear motion from the stepper motor
+
+Reliable Wi-Fi range of around 8–12 meters outdoors
+
+
+
+---
+
+📌 Conclusion
+
+In summary, this Smart Agricultural Rover demonstrates how affordable IoT components can automate essential farming tasks. It’s ideal for small-scale farmers, students, and research labs. In the future, we plan to add autonomous navigation, camera-based crop analysis, and machine-learning-powered irrigation predictions.
+
+Thank you for watching!
+
+
+---
+
+If you want, I can also:
+✅ shorten this into a 1-minute version
+✅ create a more informal or more professional script
+✅ rewrite it to match exactly what is happening in your video
+
+Just tell me!
+11/14/25, 5:16 PM - Neeraj Gupta: <Media omitted>
+12/7/25, 7:43 PM - Pratiyush Sharma: Apne jitne bhi projects kare hai humne unke codes hot toh code ki file bhejde
+12/7/25, 7:43 PM - Pratiyush Sharma: Jo bhi ho jis bhi semester ka ho
+12/7/25, 7:43 PM - Pratiyush Sharma: Bas code
+12/7/25, 7:46 PM - Neeraj Gupta: Code ka folder hai toh zip file banake bhejta
+12/7/25, 7:46 PM - Neeraj Gupta: Btw kyu chahiye?
+12/7/25, 7:47 PM - Pratiyush Sharma: Ha thik hai chalega
+12/7/25, 7:47 PM - Pratiyush Sharma: GitHub aur Resume ke liye bhai
+12/7/25, 7:48 PM - Neeraj Gupta: Acha
+12/7/25, 8:08 PM - Neeraj Gupta: <Media omitted>
+12/7/25, 8:08 PM - Neeraj Gupta: <Media omitted>
+12/7/25, 8:09 PM - Neeraj Gupta: ML ka toh tere pass hi hai
+12/7/25, 8:09 PM - Pratiyush Sharma: Ha
+12/7/25, 8:09 PM - Neeraj Gupta: baki bacha dec aur aies sem 4 ka
+12/7/25, 8:09 PM - Pratiyush Sharma: Ha
+12/7/25, 8:10 PM - Neeraj Gupta: aur sem 3 ka ooc dbms aur pbl
+12/7/25, 8:10 PM - Pratiyush Sharma: DEC ka bhejde
+12/7/25, 8:10 PM - Pratiyush Sharma: AIES rehnede
+12/7/25, 8:10 PM - Pratiyush Sharma: DBMS ka bhejde
+12/7/25, 8:10 PM - Pratiyush Sharma: Bas yahi do
+12/7/25, 8:10 PM - Neeraj Gupta: thike bhejta rukh
+12/7/25, 8:11 PM - Pratiyush Sharma: OOC bhi bhai
+12/7/25, 8:11 PM - Neeraj Gupta: Haa
+12/7/25, 8:18 PM - Neeraj Gupta: <Media omitted>
+12/7/25, 8:38 PM - Neeraj Gupta: <Media omitted>
+12/7/25, 8:42 PM - Neeraj Gupta: <Media omitted>
+12/7/25, 9:16 PM - Pratiyush Sharma: Thanks bhai
+12/10/25, 6:23 PM - Pratiyush Sharma: <Media omitted>
+12/10/25, 6:24 PM - Pratiyush Sharma: Mere mein invalid dikha raha hai
+12/10/25, 6:25 PM - Neeraj Gupta: Dekhta hu rukh
+12/10/25, 6:29 PM - Neeraj Gupta: <Media omitted>
+12/10/25, 7:21 PM - Pratiyush Sharma: Ha ho gaya
+12/30/25, 11:18 AM - Pratiyush Sharma: Bhai iski code files dataset files nahi hai kya GitHub ke liye
+12/30/25, 11:18 AM - Pratiyush Sharma: Ho toh bhej
+12/30/25, 11:48 AM - Neeraj Gupta: Zip file mein nhi hai code aur dataset
+12/30/25, 11:49 AM - Neeraj Gupta: Acha haa ismein report output aur poster hai bas
+12/30/25, 11:49 AM - Neeraj Gupta: Code aur dataset ka bhejta hu zip banake
+12/30/25, 11:54 AM - Pratiyush Sharma: Ha
+12/30/25, 12:16 PM - Neeraj Gupta: <Media omitted>
+1/13/26, 3:58 PM - Pratiyush Sharma: 
+1/27/26, 7:53 AM - Pratiyush Sharma: Bhai sun
+1/27/26, 7:53 AM - Pratiyush Sharma: Aaj jo bhi lectures mein attendance lag sake usme hum logon ki laga dena
+1/27/26, 7:53 AM - Pratiyush Sharma: Levinesh
+Rohit
+Pratiyush
+Soham
+Neel
+Pushpak
+Raj
+Prakash
+1/27/26, 7:53 AM - Pratiyush Sharma: Apne sath Yash Pathrikar, Kunal, Ayush Bhalerao ko bhi bolna toh tumlog milke laga dena
+1/27/26, 7:53 AM - Pratiyush Sharma: Goral ka bhi
+1/27/26, 7:53 AM - Pratiyush Sharma: <Media omitted>
+1/27/26, 7:53 AM - Pratiyush Sharma: <Media omitted>
+1/27/26, 7:53 AM - Pratiyush Sharma: Goral ka Valid reason hai mam ko ye message dikhana uska RuIP ka Back hai toh wo uspe gaya hai
+1/27/26, 8:14 AM - Neeraj Gupta: Bhai mein khudh nhi gaya 😂😂
+1/31/26, 5:36 PM - Pratiyush Sharma: 
+2/4/26, 1:39 AM - Pratiyush Sharma: https://chatgpt.com/share/698255e3-e27c-8006-bd3a-96a88932ecd6
+2/4/26, 1:39 AM - Pratiyush Sharma: Synopsis Idea sir ke format pe
+2/4/26, 1:40 AM - Pratiyush Sharma: Ab Title dekhna hoga toh uske hisaab se change karenge
+2/4/26, 1:40 AM - Pratiyush Sharma: Nahi toh GPT ne kuch toh de diya hai Title bhi
+2/7/26, 9:14 PM - Pratiyush Sharma: ₹100
+2/21/26, 12:19 PM - Pratiyush Sharma: <Media omitted>
+2/24/26, 5:19 PM - Pratiyush Sharma: DLM ka Mini Project ka bharde bhai <This message was edited>
+2/24/26, 5:23 PM - Neeraj Gupta: Haa
+2/24/26, 5:25 PM - Neeraj Gupta: Nhi hora bhai abhi bhi
+2/24/26, 5:25 PM - Neeraj Gupta: Same issue aara save nhi hore changes
+2/24/26, 5:40 PM - Pratiyush Sharma: Bhej kaha bhar raha
+2/24/26, 5:59 PM - Pratiyush Sharma: https://docs.google.com/spreadsheets/d/1eTKBMO8vZ9oAEHnA_kupLRB9KcclMSKD/edit?usp=sharing&ouid=101034201902240563630&rtpof=true&sd=true
+2/26/26, 3:34 PM - Pratiyush Sharma: 1. DL - Intelligent Multi-Platform Price Comparison and Recommendation System using Deep Learning
+2. PBL - Design and Development of an Intelligent Multi-Platform Price Comparison & Recommendation System
+3. CCNLP and CV - AI-Based Detection of Misinformation in Social Media Images Using Image Processing and Natural Language Processing
+4. MPJ - AI Customer Support Ticket Classification & Resolution Prediction System
+2/26/26, 3:34 PM - Pratiyush Sharma: Bhai PBL-IV aur DLM same hi hai
+2/26/26, 4:13 PM - Neeraj Gupta: Haa
+2/26/26, 4:14 PM - Neeraj Gupta: Bas service alag karenge ekh mein e commerce Amazon Flipkart wagare aur ekh mein food delivery Zomato Swiggy aur Rides ka bhi kar sakte Ola uber Rapido
+2/26/26, 5:25 PM - Pratiyush Sharma: Group pe daal de Community wale
+2/26/26, 5:25 PM - Pratiyush Sharma: Options de de kis pe karna hai batao
+2/26/26, 8:02 PM - Neeraj Gupta: Haa
+3/2/26, 12:01 PM - Neeraj Gupta: <Media omitted>
+3/4/26, 8:21 AM - Pratiyush Sharma: Bhai hum college nahi aa rahe CV ke time toh mam ko bol dena bhai ki club ke kaam se nahi aye
+3/4/26, 8:21 AM - Pratiyush Sharma: Aur ye pehle hi khud se mam ko boldena
+3/4/26, 8:22 AM - Pratiyush Sharma: Club puche kaunsa toh bolna nahi pata
+3/4/26, 8:38 AM - Neeraj Gupta: Thike
+3/4/26, 8:39 AM - Pratiyush Sharma: LCA pe rahi hai kya mam?
+3/4/26, 8:39 AM - Neeraj Gupta: Pata nhi abhi just aaya hu
+3/4/26, 8:40 AM - Pratiyush Sharma: Thik hai
+3/4/26, 8:40 AM - Pratiyush Sharma: Dekh ke batana pehle ki kya kara rahi
+3/4/26, 8:45 AM - Neeraj Gupta: Haa
+3/4/26, 8:46 AM - Neeraj Gupta: Dlm ko aare kya?
+3/4/26, 9:02 AM - Pratiyush Sharma: Kya ho raha hai?
+3/4/26, 9:02 AM - Pratiyush Sharma: Ha
+3/4/26, 9:13 AM - Neeraj Gupta: Next assignment
+3/4/26, 9:14 AM - Neeraj Gupta: Hough Transform
+3/4/26, 1:03 PM - Pratiyush Sharma: Kya kya puch rahi hai mam CV mein?
+3/4/26, 1:15 PM - Neeraj Gupta: Concepts puch rahi hai sab
+3/4/26, 1:15 PM - Neeraj Gupta: Code mein jo kiya hai usi ke concepts
+3/16/26, 9:11 AM - Pratiyush Sharma: 
+3/16/26, 9:30 AM - Neeraj Gupta: Good morning
+3/16/26, 9:33 AM - Pratiyush Sharma: Good morning bhai
+3/16/26, 9:34 AM - Neeraj Gupta: DLM ka kal nhi ho sakta kya lab mein
+3/16/26, 9:34 AM - Neeraj Gupta: Sirf uske liye aana padega itna
+3/16/26, 9:38 AM - Pratiyush Sharma: This message was deleted
+3/16/26, 9:47 AM - Neeraj Gupta: Raj ko bol na baat karega mam se
+3/16/26, 9:47 AM - Pratiyush Sharma: De rahe bhai aaj sab
+3/16/26, 9:47 AM - Pratiyush Sharma: Aja
+3/16/26, 9:47 AM - Pratiyush Sharma: Khatam karte hai
+3/16/26, 9:47 AM - Neeraj Gupta: Acha
+3/16/26, 10:38 AM - Pratiyush Sharma: Hum bhi mostly nahi ja rahe ab
+3/16/26, 10:38 AM - Neeraj Gupta: Aree bc mein uniform pehenke ready ho gaya 😂
+3/16/26, 10:38 AM - Pratiyush Sharma: Hum khud pehenke baithe hai
+3/16/26, 10:39 AM - Neeraj Gupta: Le
+3/16/26, 10:39 AM - Neeraj Gupta: Kya karneka bol
+3/16/26, 10:39 AM - Pratiyush Sharma: Ruk ja 5 minutes
+3/16/26, 10:39 AM - Neeraj Gupta: Agar dena hai lca toh meko nikalna padega 10 min mein
+3/16/26, 10:39 AM - Neeraj Gupta: Haa bata
+3/16/26, 10:46 AM - Pratiyush Sharma: Mat aa bhai
+3/16/26, 10:47 AM - Pratiyush Sharma: Dekhte hai kal ab Lab mein
+3/16/26, 10:47 AM - Neeraj Gupta: Chalega
+3/17/26, 7:56 PM - Pratiyush Sharma: Bhai CV mein kya kya puch rahi mam wo tune note kiya tha na
+3/17/26, 7:56 PM - Pratiyush Sharma: Wo bhejde
+3/17/26, 8:21 PM - Neeraj Gupta: 1. What all operations u performed in lab 1 
+2. Why do we convert bgr to rgb
+3. Why do we convert rgb to Ycrcb, Cmyk, Hsv
+4. Application or use of all the conversions performed 
+5. Properties or difference between grayscale bgr rgb ycrcb cmyk hsv any
+6. Operations performed in lab 2
+7. What is image addition subtraction AND OR XOR NOT operations
+8. Why do we perform it use or applications
+9. What is image cropping resizing and rotation (need application and difference)
+10. Operations performed in lab 3
+11. What is Histogram equalization, AHE, CLAHE 
+12. Explain proper steps involved in Histogram equalization how it is performed step by step
+13. Difference AHE CLAHE which works better and Applications
+14. What is Contrast stretching and brightness enhancement
+3/22/26, 9:04 PM - Pratiyush Sharma: 
+3/27/26, 12:04 PM - Neeraj Gupta: Bhai aaj jare ho kya fhir seminar ke liye?
+3/27/26, 12:05 PM - Pratiyush Sharma: Mera ho gaya bhai
+3/27/26, 12:05 PM - Neeraj Gupta: Nhi toh sir ko ekh bar Monday ka bol na 3.30 ke baad jamega toh
+3/27/26, 12:05 PM - Pratiyush Sharma: Mei Calfus ka test dene aya tha
+3/27/26, 12:05 PM - Pratiyush Sharma: Toh mene de diya
+3/27/26, 12:05 PM - Neeraj Gupta: Acha
+3/27/26, 12:05 PM - Pratiyush Sharma: Group pe likho sab
+3/27/26, 12:06 PM - Pratiyush Sharma: Aur Online rakhne ka bhi bolo
+3/27/26, 12:06 PM - Neeraj Gupta: Tera usne kya pucha
+3/27/26, 12:07 PM - Pratiyush Sharma: Kuch nahi
+3/27/26, 12:07 PM - Pratiyush Sharma: Sirf algorithm use kiye hai toh batao
+3/27/26, 12:07 PM - Pratiyush Sharma: Nahi toh boldo next time bhi PPT present karni hai usme in depth dikhana hai
+3/27/26, 12:07 PM - Pratiyush Sharma: Mene bol diya yahi
+3/27/26, 12:07 PM - Pratiyush Sharma: Bole Ok
+3/27/26, 12:07 PM - Neeraj Gupta: Acha badiya
+3/27/26, 12:08 PM - Neeraj Gupta: Mein dekhta aaj hi jake nipta deta best rehega
+3/27/26, 12:08 PM - Pratiyush Sharma: Kar sake toh karle
+3/27/26, 12:08 PM - Neeraj Gupta: Vahi jaata aaj hi
+3/27/26, 12:09 PM - Pratiyush Sharma: Ok
+3/27/26, 12:14 PM - Pratiyush Sharma: <Media omitted>
+3/27/26, 12:15 PM - Pratiyush Sharma: Tuesday karne ki baat ho rahi hai
+3/27/26, 12:15 PM - Pratiyush Sharma: Rohit se puchlena
+3/27/26, 12:28 PM - Neeraj Gupta: Badiya hai fhir nhi jaata aaj
+3/27/26, 12:29 PM - Neeraj Gupta: Mon Tue kar lenge
+3/27/26, 12:30 PM - Pratiyush Sharma: Hmm

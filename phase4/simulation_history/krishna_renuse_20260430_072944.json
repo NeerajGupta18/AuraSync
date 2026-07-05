@@ -1,0 +1,31 @@
+{
+  "recipient_name": "Krishna Renuse",
+  "draft_message": "Why haven't you responded? I messaged you 3 times already",
+  "friction_score": 8,
+  "friction_level": "high",
+  "alerts": [
+    {
+      "alert_type": "tone",
+      "severity": "high",
+      "phrase_flagged": "Why haven't you responded? I messaged you 3 times already",
+      "explanation": "The message sounds accusatory and impatient, which clashes with Krishna's preference for friendly, informal communication and can increase his stress about the deadline.",
+      "suggestion": "Add a brief apology, mention the deadline, and use casual Hindi‑English mix with an emoji."
+    },
+    {
+      "alert_type": "emotional_trigger",
+      "severity": "medium",
+      "phrase_flagged": null,
+      "explanation": "Krishna is already stressed about the upcoming 11 o’clock deadline; a confrontational tone adds pressure.",
+      "suggestion": null
+    }
+  ],
+  "predicted_reaction": "Arre yaar, thoda busy tha, sorry! Kya help chahiye? Badiya if you can check my last msg 🙏",
+  "emotional_impact": "Makes Krishna feel pressured and slightly annoyed.",
+  "knowledge_gap_flags": [
+    "Assumes Krishna is ignoring without considering his tight deadline and workload"
+  ],
+  "rewritten_message": "Hey, sorry for the nag 🙏. I’m stuck and need your quick help before 11 o’clock. Can you check my last msg? Badiya!",
+  "rewrite_explanation": "Replaced the accusatory question with a brief apology, added the 11 o’clock deadline context, used a short informal Hindi‑English mix and an emoji to match Krishna’s style, and kept the request concise.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-30T07:29:44.006006"
+}

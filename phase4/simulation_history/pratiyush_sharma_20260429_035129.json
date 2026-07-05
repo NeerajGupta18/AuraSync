@@ -1,0 +1,29 @@
+{
+  "recipient_name": "Pratiyush Sharma",
+  "draft_message": "send me notes",
+  "friction_score": 4,
+  "friction_level": "low",
+  "alerts": [
+    {
+      "alert_type": "tone",
+      "severity": "medium",
+      "phrase_flagged": "send me notes",
+      "explanation": "The message is very abrupt and lacks the informal, friendly Hindi‑English mix Pratiyush expects.",
+      "suggestion": "Add a casual greeting and Hindi slang, e.g., \"Bhai, notes bhej de na\""
+    },
+    {
+      "alert_type": "emoji",
+      "severity": "low",
+      "phrase_flagged": null,
+      "explanation": "Pratiyush responds well to emojis for positive reinforcement, which are missing.",
+      "suggestion": "Include a thumbs‑up or 🙏 emoji"
+    }
+  ],
+  "predicted_reaction": "Bhai, thoda informal likh de na, notes bhej de 🙏👍",
+  "emotional_impact": "Feels a bit brushed off because the request is too blunt.",
+  "knowledge_gap_flags": [],
+  "rewritten_message": "Bhai, notes bhej de na 🙏👍",
+  "rewrite_explanation": "Added casual Hindi slang \"Bhai\", included a friendly emoji, and kept the request concise to match Pratiyush's preferred informal style.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-29T03:51:29.772618"
+}

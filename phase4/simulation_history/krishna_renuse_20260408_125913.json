@@ -1,0 +1,31 @@
+{
+  "recipient_name": "Krishna Renuse",
+  "draft_message": "ccnlp ka write up likes kya",
+  "friction_score": 7,
+  "friction_level": "high",
+  "alerts": [
+    {
+      "alert_type": "vague_instruction",
+      "severity": "high",
+      "phrase_flagged": "ccnlp ka write up likes kya",
+      "explanation": "Krishna needs a clear, specific request. The phrase is ambiguous and doesn't explain what information is being asked for.",
+      "suggestion": "Specify exactly what you need (e.g., number of likes, link, screenshot)."
+    },
+    {
+      "alert_type": "urgency_missing",
+      "severity": "medium",
+      "phrase_flagged": null,
+      "explanation": "Krishna is stressed about the 11 o’clock deadline, but the message doesn't acknowledge it, which may be seen as insensitive.",
+      "suggestion": "Mention the deadline to show you respect his time pressure."
+    }
+  ],
+  "predicted_reaction": "Yaar, yeh kya pooch rahe ho? Thoda clear likho, deadline bhi yaad rakhna, varna time waste ho jayega.",
+  "emotional_impact": "Krishna feels mildly annoyed and pressured to ask for clarification.",
+  "knowledge_gap_flags": [
+    "sender assumes Krishna knows what 'ccnlp' and 'write up likes' refer to"
+  ],
+  "rewritten_message": "Hey 🙏, ccnlp write‑up ke likes kitne hain? Please share the count or link ASAP – need it before 11 o’clock. Badiya!",
+  "rewrite_explanation": "Added a friendly greeting and emoji, clarified the request (likes count or link), acknowledged the 11 o’clock deadline, and kept the tone informal and concise as Krishna prefers.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-08T12:59:13.968734"
+}

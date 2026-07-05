@@ -1,0 +1,14 @@
+{
+  "recipient_name": "Pratiyush Sharma",
+  "draft_message": "kal project dikhana hai na ",
+  "friction_score": 2,
+  "friction_level": "low",
+  "alerts": [],
+  "predicted_reaction": "Haan bhai, kal project dikhata hoon! 👍",
+  "emotional_impact": "Keeps the tone friendly and motivating, reinforcing collaboration.",
+  "knowledge_gap_flags": [],
+  "rewritten_message": "Kal project dikhana hai na? Badiya, 👍",
+  "rewrite_explanation": "Added a confirming question mark and a friendly word \"Badiya\" plus a thumbs‑up emoji to match Pratiyush's casual, emoji‑rich style while keeping it concise.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-08T13:48:22.691311"
+}

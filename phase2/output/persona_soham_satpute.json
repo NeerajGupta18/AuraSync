@@ -1,0 +1,96 @@
+{
+  "recipient_name": "Soham Satpute",
+  "user_alias": "Neeraj Gupta",
+  "generated_at": "2026-04-01T19:08:38.935018",
+  "source_message_count": 71,
+  "source_date_range": [
+    "2024-07-31",
+    "2026-02-20"
+  ],
+  "confidence": "medium",
+  "formality": {
+    "level": "very_casual",
+    "uses_slang": true,
+    "uses_emoji": false,
+    "avg_message_length": "short",
+    "preferred_greeting": "Hii Bhai"
+  },
+  "emotional": {
+    "known_stressors": [
+      "project deadlines",
+      "need for correct code",
+      "formatting and upload tasks",
+      "uncertainty about PTC attendance"
+    ],
+    "positive_triggers": [
+      "receiving code or resources quickly",
+      "friendly acknowledgment (e.g., \"Bhai\")",
+      "successful upload or completion of a task"
+    ],
+    "sensitivity_notes": [
+      "gets frustrated when code is unclear or when tasks stall",
+      "prefers concise, direct replies",
+      "responds better to informal, supportive tone"
+    ],
+    "current_mood_context": "cooperative but mildly stressed about pending project work"
+  },
+  "interests": {
+    "primary_interests": [
+      "C programming and data structures",
+      "Python machine‑learning code (sklearn, LSTM)",
+      "project visualization/dashboard creation",
+      "academic lab assignments",
+      "CV/CCA poster design"
+    ],
+    "academic_or_work_context": "college lab assignments and project deliverables",
+    "recurring_topics": [
+      "code debugging and verification",
+      "visualization/dashboard requests",
+      "formatting and document preparation",
+      "uploading assignments",
+      "PTC attendance"
+    ]
+  },
+  "communication": {
+    "responds_well_to": [
+      "clear, task‑oriented requests",
+      "friendly informal language",
+      "direct code snippets or links"
+    ],
+    "dislikes": [
+      "vague instructions",
+      "delayed or overly formal replies",
+      "lack of concrete help"
+    ],
+    "typical_response_speed": "moderate",
+    "multi_message_sender": true
+  },
+  "knowledge": {
+    "assumed_shared_knowledge": [
+      "C struct syntax",
+      "Python sklearn metrics",
+      "college terminology (bhai, lab, PTC)",
+      "basic project workflow"
+    ],
+    "recipient_specific_knowledge": [
+      "specific lab 4 code",
+      "project colab notebook link",
+      "CV/CCA poster requirements"
+    ],
+    "potential_knowledge_gaps": [
+      "advanced algorithmic optimization",
+      "formal documentation standards"
+    ]
+  },
+  "one_line_summary": "A very casual, friendly peer who frequently asks for code help and project assistance, using an informal Hindi‑English mix.",
+  "dos": [
+    "Reply promptly with concise code or resource links",
+    "Maintain an informal, supportive tone",
+    "Acknowledge task progress"
+  ],
+  "donts": [
+    "Use overly formal language",
+    "Delay responses or ignore the request",
+    "Provide vague or unrelated information"
+  ]
+}

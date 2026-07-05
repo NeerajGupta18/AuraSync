@@ -1,0 +1,31 @@
+{
+  "recipient_name": "Prakash Bishnoi",
+  "draft_message": "tera dada mar gaya",
+  "friction_score": 9,
+  "friction_level": "high",
+  "alerts": [
+    {
+      "alert_type": "tone",
+      "severity": "high",
+      "phrase_flagged": "tera dada mar gaya",
+      "explanation": "The phrase is a harsh, insulting statement that is disrespectful and likely to offend Prakash, violating his preference for friendly, supportive communication.",
+      "suggestion": "Replace with a casual greeting and the requested resource, e.g., \"Bhai, yeh file le le 🙌\"."
+    },
+    {
+      "alert_type": "emotional_trigger",
+      "severity": "high",
+      "phrase_flagged": "tera dada mar gaya",
+      "explanation": "The message triggers a negative emotional response (anger, hurt) because it attacks a family member, which is a strong cultural taboo.",
+      "suggestion": null
+    }
+  ],
+  "predicted_reaction": "Bhai, yeh kya? Bahut bura laga yaar. Abhi reply nahi karunga.",
+  "emotional_impact": "Prakash feels insulted and upset.",
+  "knowledge_gap_flags": [
+    "sender assumes Prakash will find a harsh joke funny"
+  ],
+  "rewritten_message": "Bhai, maine jo file maangi thi wo yahan attach kar di hai 📎. Agar aur kuch chahiye toh bata dena! 👍",
+  "rewrite_explanation": "Changed the hostile phrase to a friendly greeting, added the promised resource, used emojis and slang to match Prakash's style, and kept the message concise and helpful.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-16T06:34:08.602369"
+}

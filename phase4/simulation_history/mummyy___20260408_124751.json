@@ -1,0 +1,29 @@
+{
+  "recipient_name": "Mummyy❤️",
+  "draft_message": "Reached college",
+  "friction_score": 4,
+  "friction_level": "low",
+  "alerts": [
+    {
+      "alert_type": "tone",
+      "severity": "low",
+      "phrase_flagged": null,
+      "explanation": "The message is very neutral and lacks the casual, affectionate tone Mummyy❤️ expects (Hindi slang, emojis).",
+      "suggestion": "Add a friendly emoji and a Hindi slang phrase."
+    },
+    {
+      "alert_type": "emoji",
+      "severity": "low",
+      "phrase_flagged": null,
+      "explanation": "Mummyy❤️ responds better to messages that include emojis to convey affection and urgency.",
+      "suggestion": "Include a thumbs‑up or smiley emoji."
+    }
+  ],
+  "predicted_reaction": "Ok, college pahunch gaya! 👍😊",
+  "emotional_impact": "The brief note is acknowledged but feels a bit bland, missing the usual warmth.",
+  "knowledge_gap_flags": [],
+  "rewritten_message": "College pahunch gaya! 👍😊",
+  "rewrite_explanation": "Added Hindi slang ('pahunch gaya'), a thumbs‑up emoji, and a smiley to match Mummyy❤️'s casual, affectionate style and to signal urgency and acknowledgement.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-08T12:47:51.573583"
+}

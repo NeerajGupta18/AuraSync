@@ -1,0 +1,22 @@
+{
+  "recipient_name": "Krishna Renuse",
+  "draft_message": "are u coming to college today",
+  "friction_score": 3,
+  "friction_level": "low",
+  "alerts": [
+    {
+      "alert_type": "emotional_trigger",
+      "severity": "medium",
+      "phrase_flagged": "are u coming to college today",
+      "explanation": "Krishna is stressed about a tight deadline; a casual meetup question can feel like a distraction from urgent coding work.",
+      "suggestion": "Add a brief note acknowledging the deadline or ask after confirming code status."
+    }
+  ],
+  "predicted_reaction": "Haan, aa raha hoon, lekin deadline tight hai, 11 baje tak code submit karna hai, thoda busy hoon.",
+  "emotional_impact": "Mild annoyance due to distraction, but tone stays friendly.",
+  "knowledge_gap_flags": [],
+  "rewritten_message": "Hey, aa raha hoon, lekin 11 baje tak code submit karna hai, thoda busy hoon—phir milte hain!",
+  "rewrite_explanation": "Kept the informal Hindi‑English mix and short style, but added acknowledgment of the 11 o’clock deadline to align with Krishna's current stress and show respect for his time.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-30T07:28:15.634241"
+}

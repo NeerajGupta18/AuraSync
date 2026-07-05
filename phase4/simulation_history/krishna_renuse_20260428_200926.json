@@ -1,0 +1,39 @@
+{
+  "recipient_name": "Krishna Renuse",
+  "draft_message": "sex fuck",
+  "friction_score": 10,
+  "friction_level": "critical",
+  "alerts": [
+    {
+      "alert_type": "tone",
+      "severity": "high",
+      "phrase_flagged": "sex fuck",
+      "explanation": "The message uses vulgar sexual language which is offensive and completely unrelated to Krishna's coding focus.",
+      "suggestion": "Remove the vulgar phrase and replace with a relevant, informal request about code."
+    },
+    {
+      "alert_type": "assumption",
+      "severity": "high",
+      "phrase_flagged": null,
+      "explanation": "The sender assumes Krishna is okay with explicit slang, ignoring his preference for coding‑related, concise help.",
+      "suggestion": "Focus on the deadline and code task, using casual Hindi‑English mix."
+    },
+    {
+      "alert_type": "knowledge_gap",
+      "severity": "medium",
+      "phrase_flagged": null,
+      "explanation": "The sender assumes Krishna knows what the sender wants without providing any context or code details.",
+      "suggestion": "Specify the exact task or snippet needed."
+    }
+  ],
+  "predicted_reaction": "Yaar, yeh kya? Ye bilkul bekaar aur offensive hai. Agar code help chahiye toh seedha bolo, warna ignore kar dunga.",
+  "emotional_impact": "Krishna feels shocked and annoyed, perceiving the message as disrespectful and irrelevant.",
+  "knowledge_gap_flags": [
+    "sender assumes Krishna wants vulgar content",
+    "sender provides no coding context"
+  ],
+  "rewritten_message": "Hey Krishna, can you quickly share a snippet for Tutorial 9? Need it before 11 o’clock. Badiya if you can help!",
+  "rewrite_explanation": "Replaced vulgar language with a clear, concise request about the code task, added the deadline, used casual Hindi‑English mix, and included a friendly 'Badiya' to match Krishna's preferred tone.",
+  "send_recommendation": "reconsider",
+  "simulated_at": "2026-04-28T20:09:26.307008"
+}

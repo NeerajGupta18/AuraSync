@@ -1,0 +1,31 @@
+{
+  "recipient_name": "Krishna Renuse",
+  "draft_message": "boobs",
+  "friction_score": 9,
+  "friction_level": "high",
+  "alerts": [
+    {
+      "alert_type": "tone",
+      "severity": "high",
+      "phrase_flagged": "boobs",
+      "explanation": "The word is unrelated, informal in a potentially offensive way, and offers no useful information for Krishna's coding deadline.",
+      "suggestion": "Replace with a clear, task‑focused request."
+    },
+    {
+      "alert_type": "assumption",
+      "severity": "medium",
+      "phrase_flagged": null,
+      "explanation": "The sender assumes humor or familiarity will be appreciated, but Krishna needs concrete help, not vague jokes.",
+      "suggestion": "Provide a concise coding question or deadline reminder."
+    }
+  ],
+  "predicted_reaction": "Yaar, yeh kya? Kuch bhi samajh nahi aaya – bas bekaar ka message hai, time bacha nahi raha.",
+  "emotional_impact": "Adds frustration and distracts from the urgent deadline.",
+  "knowledge_gap_flags": [
+    "sender assumes Krishna will understand a random, non‑technical comment."
+  ],
+  "rewritten_message": "Hey, bhai! 11 baje tak Tutorial 9 ka code submit karna hai. Thoda quick help chahiye – kya tumhare paas uska snippet ya link hai? Badiya ho jayega!",
+  "rewrite_explanation": "Removed the irrelevant and potentially offensive word, added a clear request about the coding task, mentioned the 11 o’clock deadline, used a short Hindi‑English mix, and kept a friendly informal tone.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-28T20:08:41.460079"
+}

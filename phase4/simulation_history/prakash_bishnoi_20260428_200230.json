@@ -1,0 +1,31 @@
+{
+  "recipient_name": "Prakash Bishnoi",
+  "draft_message": "where are you",
+  "friction_score": 6,
+  "friction_level": "medium",
+  "alerts": [
+    {
+      "alert_type": "tone",
+      "severity": "medium",
+      "phrase_flagged": "where are you",
+      "explanation": "The message is abrupt, missing the usual friendly 'Bhai' greeting and emojis that Prakash expects.",
+      "suggestion": "Add a casual greeting and an emoji."
+    },
+    {
+      "alert_type": "clarity",
+      "severity": "medium",
+      "phrase_flagged": "where are you",
+      "explanation": "It's unclear why the sender is asking for the location; Prakash prefers direct, purpose‑filled requests.",
+      "suggestion": "Specify the reason (e.g., need a file, meet up, etc.)."
+    }
+  ],
+  "predicted_reaction": "Yo Bhai, what's up? Need something? I'm kinda swamped 😅",
+  "emotional_impact": "A bit of mild irritation due to abruptness, but he'll respond quickly if clarified.",
+  "knowledge_gap_flags": [
+    "assumes Prakash knows why the location is being asked"
+  ],
+  "rewritten_message": "Bhai, where are you? Need the notes ASAP 🙏",
+  "rewrite_explanation": "Added the casual 'Bhai' greeting, an emoji, and a brief reason to match Prakash's preferred informal, clear style.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-28T20:02:30.243521"
+}

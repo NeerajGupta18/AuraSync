@@ -1,0 +1,29 @@
+{
+  "recipient_name": "Pratiyush Sharma",
+  "draft_message": "aaj rcb jeetengi ",
+  "friction_score": 8,
+  "friction_level": "high",
+  "alerts": [
+    {
+      "alert_type": "off_topic",
+      "severity": "high",
+      "phrase_flagged": "aaj rcb jeetengi",
+      "explanation": "The message talks about cricket, which is unrelated to Pratiyush's current focus on collaborative coding and hackathon tasks.",
+      "suggestion": "Replace with a concise, task‑related note and add a friendly emoji."
+    },
+    {
+      "alert_type": "missing_emoji",
+      "severity": "low",
+      "phrase_flagged": null,
+      "explanation": "Pratiyush expects informal messages to include emojis for positive reinforcement.",
+      "suggestion": "Add a thumbs‑up or smiley."
+    }
+  ],
+  "predicted_reaction": "Bhai, cricket ka update achha lag raha hai, lekin abhi hum code pe dhyaan de rahe hain. Thik hai, next time share karna 😅",
+  "emotional_impact": "Mild annoyance due to irrelevance, but tone stays friendly.",
+  "knowledge_gap_flags": [],
+  "rewritten_message": "Aaj ka code sprint thik se chal raha hai, badiya! 👍",
+  "rewrite_explanation": "Switched from a cricket comment to a concise, task‑focused update, kept the informal Hindi‑English mix, added a thumbs‑up emoji for positive reinforcement, and removed unrelated content.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-16T06:35:40.461886"
+}

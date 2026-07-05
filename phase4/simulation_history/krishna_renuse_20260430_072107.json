@@ -1,0 +1,39 @@
+{
+  "recipient_name": "Krishna Renuse",
+  "draft_message": "send notes",
+  "friction_score": 8,
+  "friction_level": "high",
+  "alerts": [
+    {
+      "alert_type": "vague_instruction",
+      "severity": "high",
+      "phrase_flagged": "send notes",
+      "explanation": "Krishna hates unclear requests; he needs to know which notes and why, especially with a tight deadline.",
+      "suggestion": "Specify the exact notes (e.g., Tutorial 9) and mention the 11 o’clock deadline."
+    },
+    {
+      "alert_type": "missing_deadline",
+      "severity": "high",
+      "phrase_flagged": null,
+      "explanation": "Krishna is stressed about the 11 o’clock deadline; not mentioning it reduces urgency for him.",
+      "suggestion": "Add a line about the deadline."
+    },
+    {
+      "alert_type": "tone",
+      "severity": "medium",
+      "phrase_flagged": null,
+      "explanation": "Message is too terse and lacks the informal Hindi‑English mix Krishna expects.",
+      "suggestion": "Add a friendly, casual greeting or emoji."
+    }
+  ],
+  "predicted_reaction": "Yaar, yeh kya? Thoda clear bol, kaunse notes chahiye aur deadline 11 baje tak hai, tabhi help kar paunga.",
+  "emotional_impact": "Frustration and increased stress due to vague request and missing deadline cue.",
+  "knowledge_gap_flags": [
+    "assumes the receiver knows which notes are needed (e.g., Tutorial 9)",
+    "assumes the receiver knows the urgency without being told"
+  ],
+  "rewritten_message": "Bhai, please send the Tutorial 9 notes ASAP, need them before 11 o’clock. 🙏",
+  "rewrite_explanation": "Added the specific note reference (Tutorial 9), mentioned the 11 o’clock deadline, used casual Hindi‑English mix, and added an emoji to match Krishna's informal style.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-30T07:21:07.085476"
+}

@@ -1,0 +1,32 @@
+{
+  "recipient_name": "Krishna Renuse",
+  "draft_message": "bro please send code",
+  "friction_score": 4,
+  "friction_level": "low",
+  "alerts": [
+    {
+      "alert_type": "vague_instruction",
+      "severity": "medium",
+      "phrase_flagged": "please send code",
+      "explanation": "Krishna doesn't know which code you need; the request is too generic for his stressed state.",
+      "suggestion": "Specify the exact code or task you need."
+    },
+    {
+      "alert_type": "deadline_omission",
+      "severity": "low",
+      "phrase_flagged": null,
+      "explanation": "The message ignores the 11 o’clock deadline Krishna is worried about.",
+      "suggestion": "Mention the deadline to signal urgency."
+    }
+  ],
+  "predicted_reaction": "Bro, kaun sa code chahiye? Deadline 11 baje hai, jaldi batao.",
+  "emotional_impact": "Mild frustration due to vagueness, but tone stays friendly.",
+  "knowledge_gap_flags": [
+    "which code is being requested",
+    "deadline awareness"
+  ],
+  "rewritten_message": "Bro, kya tum Tutorial 9 ka final code bhej sakte ho? 11 baje tak submit karna hai. Badiya!",
+  "rewrite_explanation": "Added a specific reference to the needed code (Tutorial 9) and the 11 o’clock deadline, kept the casual Hindi‑English mix and friendly tone, and retained brevity.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-26T15:28:10.182768"
+}

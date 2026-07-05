@@ -1,0 +1,24 @@
+{
+  "recipient_name": "Prakash Bishnoi",
+  "draft_message": "Bhai, kya kar rahe ho? Kuch help chahiye ya file share karna hai? 😎",
+  "friction_score": 2,
+  "friction_level": "low",
+  "alerts": [
+    {
+      "alert_type": "assumption",
+      "severity": "low",
+      "phrase_flagged": "Kuch help chahiye ya file share karna hai?",
+      "explanation": "Prakash may be stressed about deadlines and wants a clear, specific request. The phrase is vague about which help or file is needed, causing minor friction.",
+      "suggestion": "Specify the exact file or type of help being offered."
+    }
+  ],
+  "predicted_reaction": "Bhai, thik hai! Mujhe XYZ file chahiye thi, ya phir assignment me thodi help chahiye thi. Thanks!",
+  "emotional_impact": "Keeps the tone friendly and upbeat, causing a slight positive boost without adding stress.",
+  "knowledge_gap_flags": [
+    "sender assumes Prakash knows which file or help is being referred to"
+  ],
+  "rewritten_message": "Bhai, koi specific file chahiye ya assignment me koi help chahiye? Bata de, turant bhej dunga! 😎",
+  "rewrite_explanation": "Added specificity about the file or help needed while retaining the informal greeting, slang, and emoji. This reduces ambiguity and aligns with Prakash's preference for clear, direct requests.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-26T15:27:15.392740"
+}

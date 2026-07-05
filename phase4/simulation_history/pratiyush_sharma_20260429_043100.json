@@ -1,0 +1,22 @@
+{
+  "recipient_name": "Pratiyush Sharma",
+  "draft_message": "send notes",
+  "friction_score": 4,
+  "friction_level": "low",
+  "alerts": [
+    {
+      "alert_type": "tone",
+      "severity": "low",
+      "phrase_flagged": null,
+      "explanation": "The message is very terse and lacks the informal Hindi‑English mix and emoji that Pratiyush expects in casual peer communication.",
+      "suggestion": "Add a friendly Hindi word and an emoji."
+    }
+  ],
+  "predicted_reaction": "Thik hai, notes bhej dunga 👍",
+  "emotional_impact": "Neutral to mildly positive; feels acknowledged but could be more friendly.",
+  "knowledge_gap_flags": [],
+  "rewritten_message": "Notes bhej do, badiya! 👍",
+  "rewrite_explanation": "Added Hindi slang \"badiya\" and a thumbs‑up emoji to match Pratiyush's casual, emoji‑rich style while keeping the request concise.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-29T04:31:00.339353"
+}

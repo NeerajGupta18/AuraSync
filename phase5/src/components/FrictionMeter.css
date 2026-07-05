@@ -1,0 +1,17 @@
+.fm { margin-bottom:1.25rem; }
+.fm-top { display:flex; align-items:center; justify-content:space-between; margin-bottom:10px; }
+.fm-score-wrap { display:flex; align-items:baseline; gap:2px; }
+.fm-score { font-size:2.25rem; font-weight:800; line-height:1; }
+.fm-score--green  { color:#15803d; }
+.fm-score--teal   { color:var(--teal); }
+.fm-score--amber  { color:var(--amber); }
+.fm-score--coral  { color:var(--coral); }
+.fm-score--red    { color:var(--red); }
+.fm-denom { font-size:1rem; color:var(--text3); margin-right:4px; }
+.fm-track { height:7px; background:var(--bg4); border-radius:4px; overflow:hidden; border:1px solid var(--border); }
+.fm-fill  { height:100%; border-radius:3px; transition:width 0.6s cubic-bezier(0.4,0,0.2,1); }
+.fm-fill--green  { background:#16a34a; }
+.fm-fill--teal   { background:var(--teal); }
+.fm-fill--amber  { background:var(--amber); }
+.fm-fill--coral  { background:var(--coral); }
+.fm-fill--red    { background:var(--red); }

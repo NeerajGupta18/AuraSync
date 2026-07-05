@@ -1,0 +1,22 @@
+{
+  "recipient_name": "Prakash Bishnoi",
+  "draft_message": "kal college jane wala hai kya",
+  "friction_score": 3,
+  "friction_level": "low",
+  "alerts": [
+    {
+      "alert_type": "tone",
+      "severity": "low",
+      "phrase_flagged": "kal college jane wala hai kya",
+      "explanation": "Message is informal but misses the typical greeting \"Bhai\" and an emoji that Prakash expects in casual chats.",
+      "suggestion": "Add \"Bhai\" at the start and include a friendly emoji."
+    }
+  ],
+  "predicted_reaction": "Bhai, haan kal jaaunga, attendance ke liye! 👍",
+  "emotional_impact": "Feels a bit neutral‑friendly but could be warmer with the usual greeting and emoji.",
+  "knowledge_gap_flags": [],
+  "rewritten_message": "Bhai, kal college jaane wala hai kya? 😊",
+  "rewrite_explanation": "Added the customary greeting \"Bhai\" and a smiley emoji to match Prakash's preferred informal style while keeping the original question unchanged.",
+  "send_recommendation": "revise",
+  "simulated_at": "2026-04-08T13:39:47.309014"
+}

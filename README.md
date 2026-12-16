@@ -1,101 +1,101 @@
-# 🧠 AuraSync: LLM-powered Cognitive Persona Extraction & Conversational AI
+<h1 align="center">🧠 AuraSync — Theory of Mind Message Checker</h1>
 
-<div align="center">
+<p align="center"><em>Know how your message will land before you hit send.</em></p>
 
-### 💬 Theory of Mind-Driven Framework for Predictive Conversational Modelling in Instant Messaging
-
-![PYTHON](https://img.shields.io/badge/PYTHON-3.12-blue?style=flat-square&logo=python)
-![FASTAPI](https://img.shields.io/badge/FASTAPI-0.110-009688?style=flat-square&logo=fastapi)
-![REACT](https://img.shields.io/badge/REACT-18-61DAFB?style=flat-square&logo=react)
-![CHROMADB](https://img.shields.io/badge/CHROMADB-0.5-orange?style=flat-square)
-![MONGODB](https://img.shields.io/badge/MONGODB-7.0-47A248?style=flat-square&logo=mongodb)
-![LLM](https://img.shields.io/badge/LLM-Llama--3_70B-purple?style=flat-square)
-![STATUS](https://img.shields.io/badge/STATUS-COMPLETED-brightgreen?style=flat-square)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.12" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/React_18-Vite-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 18 + Vite" />
+  <img src="https://img.shields.io/badge/ChromaDB-RAG-FF6F00?style=for-the-badge" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/LLM-OpenAI--compatible_(Groq)-7B3FE4?style=for-the-badge" alt="LLM: OpenAI-compatible" />
+  <img src="https://img.shields.io/badge/Tests-92_pytest_cases-2EA44F?style=for-the-badge" alt="92 pytest cases" />
+  <img src="https://img.shields.io/badge/STATUS-COMPLETED-brightgreen?style=for-the-badge" alt="Status: completed" />
+</p>
 
 ---
 
 ## 📌 Overview
 
-**AuraSync** is a full-stack AI system that predicts how your message will land **before you send it**.
+**AuraSync** predicts how a message will land **before you send it**.
 
-Most writing tools fix the sender's text in isolation — they check grammar, soften aggressive tone, suggest rephrasing. None of them know anything about the person on the other end. AuraSync takes a completely different approach: it reads through your actual WhatsApp conversation history, builds a structured **Cognitive Persona Card** of the recipient, and evaluates any draft message against that profile using a **Theory of Mind simulation**.
+Most writing tools fix the sender's text on its own: grammar, tone, rephrasing. None of them know anything about the person on the other end. AuraSync reads your WhatsApp chat history with someone, builds a **Cognitive Persona Card** of that person, and then checks any draft against that card with a **Theory of Mind simulation**.
 
-The output is a **friction score from 0–10**, phrase-level cognitive alerts, a predicted reaction in the recipient's voice, and an optimised rewrite — all delivered through a clean React web application backed by a FastAPI server.
-
-It combines:
-
-- 🧬 **Cognitive Psychology** (Theory of Mind, False Belief Detection)
-- 🔍 **Retrieval-Augmented Generation** (ChromaDB + LLM)
-- ⚡ **Real-time Simulation** (Two-state prompt architecture)
-- 🌐 **Full-Stack Deployment** (FastAPI REST + React 18 SPA)
+For each draft you get a **friction score from 0 to 10**, phrase-level alerts, a predicted reaction in the recipient's voice, the things they probably don't know yet, and an improved rewrite. It runs as a five-phase Python pipeline behind a FastAPI server, with a React web app on top.
 
 ---
 
-## 🏗️ System Architecture
+## ✅ What's built
 
-AuraSync runs as a **sequential 5-phase pipeline**. Each phase produces a structured output consumed by the next.
+| # | Phase | What it does | Code |
+|---|---|---|---|
+| 1 | 🗂️ **Chat parser** | Turns a WhatsApp `.txt` export (Android 12h and iOS 24h formats) into structured JSON turns | `phase1/ingestion/` |
+| 2 | 🧬 **Persona extraction (RAG)** | Chunks the chat into ChromaDB, runs a set of psychology-based queries, and has the LLM fill a validated Persona Card | `phase2/persona/` |
+| 3 | 🧠 **Theory of Mind simulation** | Compares the sender's intent with the recipient's belief state and returns a friction report | `phase3/simulation/` |
+| 4 | 🔌 **REST backend** | FastAPI app that wraps phases 1 to 3, stores personas and keeps simulation history | `phase4/api/` |
+| 5 | 🌐 **Web app** | React 18 + Vite single-page app: Home, Upload Chat, Personas and Compose | `phase5/src/` |
+
+Each phase has its own `README.md`, `requirements.txt` and test suite (phases 1 to 4).
+
+---
+
+## 🏗️ System architecture
+
+AuraSync runs as a **sequential 5-phase pipeline**. Each phase produces a structured output that the next one reads.
 
 ```
-WhatsApp .txt Export
+WhatsApp .txt export
         │
         ▼
 ┌─────────────────────┐
-│  Phase 1            │  ← regex · dataclass · datetime
-│  Chat Parser        │    Parses raw .txt → structured JSON
+│  Phase 1            │  regex · dataclasses · datetime
+│  Chat parser        │  raw .txt → structured JSON
 └────────┬────────────┘
-         │
          ▼
 ┌─────────────────────┐
-│  Phase 2            │  ← ChromaDB · all-MiniLM-L6-v2 · LLM · Pydantic
-│  Persona Extraction │    RAG pipeline → Cognitive Persona Card
+│  Phase 2            │  ChromaDB · all-MiniLM-L6-v2 · LLM · Pydantic
+│  Persona extraction │  RAG pipeline → Cognitive Persona Card
 └────────┬────────────┘
-         │
          ▼
 ┌─────────────────────┐
-│  Phase 3            │  ← Two-state prompt · LLM T=0.4 · Pydantic
-│  ToM Simulation     │    State_User vs State_Recipient → friction report
+│  Phase 3            │  two-state prompt · LLM (T = 0.4) · Pydantic
+│  ToM simulation     │  State_User vs State_Recipient → friction report
 └────────┬────────────┘
-         │
          ▼
 ┌─────────────────────┐
-│  Phase 4            │  ← FastAPI · Uvicorn · CORS · MongoDB
-│  REST Backend       │    Exposes full pipeline over HTTP
+│  Phase 4            │  FastAPI · Uvicorn · CORS · MongoDB
+│  REST backend       │  whole pipeline over HTTP
 └────────┬────────────┘
-         │
          ▼
 ┌─────────────────────┐
-│  Phase 5            │  ← React 18 · Vite · React Router 6
-│  React Web App      │    4-page SPA — Upload, Personas, Compose
-└────────┬────────────┘
-         │
-         ▼
-  Friction Report in Browser
+│  Phase 5            │  React 18 · Vite · React Router 6
+│  Web app            │  Upload → Personas → Compose
+└─────────────────────┘
 ```
 
 ---
 
-## 🔬 Workflow
+## 🔬 How each phase works
 
-### 🗂️ Phase 1 — WhatsApp Chat Parsing
+### 🗂️ Phase 1 — WhatsApp chat parsing
 
-- Two compiled regex patterns handle Android (12h AM/PM) and iOS (24h) timestamp formats
-- Extracts 4 groups per line: date · time · sender name · message body
-- Multi-line messages handled by appending non-matching lines to previous entry
-- Dual text output: `raw_text` (preserves emoji/slang) + `nlp_text` (cleaned for embedding)
-- Consecutive same-sender messages grouped into `ConversationTurn` objects
+- Two compiled regex patterns handle Android (12h AM/PM) and iOS (24h) timestamps
+- Pulls out date, time, sender and message body from each line
+- Lines that don't match are appended to the previous message, so multi-line messages stay whole
+- Keeps two versions of every message: `raw_text` (emoji and slang intact) and `nlp_text` (cleaned for embedding)
+- Groups back-to-back messages from the same sender into conversation turns
 
-### 🧬 Phase 2 — Cognitive Persona Extraction (RAG)
+### 🧬 Phase 2 — Cognitive Persona extraction (RAG)
 
-- Chunks conversation turns into 400-word windows with 50-word overlap
-- Indexes into **ChromaDB** using `all-MiniLM-L6-v2` → 384-dimensional embeddings (fully local)
-- Issues **10 semantic queries** across psychological dimensions (stress, affect, interests, conflict, register...)
-- Retrieves top-6 chunks per query by cosine similarity → deduplicates → assembles in turn order
-- Submits context to LLM at **T=0.2** with strict JSON schema → validated via Pydantic
-- Writes result to MongoDB + local JSON file
+- Splits turns into 400-word windows with a 50-word overlap (`CHUNK_SIZE`, `CHUNK_OVERLAP`)
+- Indexes them in **ChromaDB** with `all-MiniLM-L6-v2` embeddings, which run locally with no API key
+- Runs a fixed set of RAG queries across psychological dimensions (stress, affect, interests, conflict, register and more)
+- Sends the retrieved context to the LLM with a strict JSON schema, validated by Pydantic
+- Saves the card to MongoDB and to a local JSON file (`--no-mongo` skips MongoDB)
 
-**Cognitive Persona Card fields extracted:**
+**Persona Card fields:**
 
 | Field | Description |
 |---|---|
@@ -103,209 +103,242 @@ WhatsApp .txt Export
 | `EMOJI USE` | yes / no |
 | `SLANG` | yes / no |
 | `MSG LENGTH` | short · medium · long |
-| `INTERESTS` | Recurring topics from conversation history |
+| `INTERESTS` | Recurring topics in the chat history |
 | `STRESSORS` | Known pressure points (deadlines, health, delays) |
-| `POSITIVE TRIGGERS` | What generates warm responses |
-| `CURRENT MOOD` | Inferred emotional state from recent messages |
-| `DO` | Recommended communication actions |
-| `AVOID` | Patterns that cause friction or irritation |
-| `FALSE BELIEF FLAGS` | Context the recipient likely does NOT know |
+| `POSITIVE TRIGGERS` | What gets warm responses |
+| `CURRENT MOOD` | Emotional state inferred from recent messages |
+| `DO` | Recommended ways to communicate |
+| `AVOID` | Patterns that cause friction |
+| `FALSE BELIEF FLAGS` | Context the recipient probably does **not** know |
 
-### 🧠 Phase 3 — Theory of Mind Simulation Engine
+### 🧠 Phase 3 — Theory of Mind simulation engine
 
-The core intellectual contribution of AuraSync. Frames message evaluation as a **relational problem** rather than a text quality assessment.
-
-**Two-state architecture:**
+The core idea of AuraSync: judge a message as a **relationship problem**, not a text-quality problem.
 
 ```
-State_User                    State_Recipient
-─────────────────────────     ────────────────────────────────
-The sender's intent           The recipient's belief state
-Captured in draft text        Loaded from Cognitive Persona Card
-What sender wants to achieve  How recipient processes messages
-Assumptions about shared      Emotional context, knowledge gaps,
-context                       stressors, communication style
-        │                              │
-        └──────────┬───────────────────┘
-                   ▼
-          Gap Analysis (LLM T=0.4)
-          Inhabits State_Recipient to evaluate draft
-                   │
-                   ▼
-        ┌──────────────────────┐
-        │  friction_score 0–10 │
-        │  friction_level      │
-        │  alerts[]            │
-        │  predicted_reaction  │
-        │  knowledge_gap_flags │
-        │  rewritten_message   │
-        │  send_recommendation │
-        └──────────────────────┘
+State_User                      State_Recipient
+──────────────────────────      ─────────────────────────────────
+What the sender means           What the recipient believes
+(from the draft)                (from the Persona Card)
+        │                                │
+        └───────────────┬────────────────┘
+                        ▼
+            Gap analysis (LLM, T = 0.4)
+                        ▼
+        ┌────────────────────────────┐
+        │  friction_score 0–10       │
+        │  friction_level            │
+        │  alerts[]                  │
+        │  predicted_reaction        │
+        │  knowledge_gap_flags       │
+        │  rewritten_message         │
+        │  send_recommendation       │
+        └────────────────────────────┘
 ```
 
-**False Belief Detection** — operationalises the Wimmer-Perner False Belief task. Surfaces KnowledgeMap gaps into the simulation prompt so the model explicitly knows what the recipient does NOT know, rather than relying on inference alone.
+**False belief detection** follows the Wimmer–Perner false-belief task: the gaps in the recipient's knowledge are put into the prompt directly, so the model knows what they don't know instead of guessing.
 
-### 🔌 Phase 4 — FastAPI REST Backend
+### 🔌 Phase 4 — FastAPI backend
 
 | Endpoint | Method | Description |
 |---|---|---|
-| `/personas/upload` | POST | Upload .txt → triggers Phase 1 + 2 |
-| `/personas` | GET | List all stored Persona Cards |
-| `/personas/{name}` | GET | Full Persona Card by recipient name |
-| `/personas/{name}` | DELETE | Remove a Persona Card |
-| `/simulate` | POST | Run ToM simulation → friction report |
-| `/simulate/history/{name}` | GET | Past simulation results |
-| `/docs` | GET | Auto-generated Swagger UI |
+| `/` , `/health` | GET | Health check |
+| `/personas/upload` | POST | Upload a `.txt` export → runs phases 1 and 2 |
+| `/personas` | GET | List stored Persona Cards |
+| `/personas/{recipient_name}` | GET | Full Persona Card |
+| `/personas/{recipient_name}` | DELETE | Remove a Persona Card |
+| `/simulate` | POST | Run the ToM simulation → friction report |
+| `/simulate/history/{recipient_name}` | GET | Past simulation results |
+| `/docs` | GET | Swagger UI |
 
-- CORS configured for React frontend on port 3000
-- Storage paths resolve relative to source file (no CWD issues)
-- Phase 1 ingestion bundled inside Phase 4 directory (self-contained)
+- CORS is set up for the React app on port 3000
+- Phase 1 parsing is bundled in `phase4/ingestion/`, so the backend is self-contained
 
-### 🌐 Phase 5 — React Web Application
+### 🌐 Phase 5 — React web app
 
-Four pages covering the full user workflow:
-
-| Page | Description |
+| Page | What it does |
 |---|---|
-| **Home** | Theory of Mind explainer, 4-step workflow, key stats |
-| **Upload Chat** | Drag-and-drop .txt export → builds Persona Card |
-| **Personas** | Expandable Cognitive Persona Cards with full profile |
-| **Compose** | Multi-turn drafting thread — Check Aura → result cards |
+| **Home** | Theory of Mind explainer and the 4-step workflow |
+| **Upload Chat** | Drag and drop a `.txt` export to build a Persona Card |
+| **Personas** | Expandable Persona Cards with the full profile |
+| **Compose** | Drafting thread: **Check Aura** adds a result card each time |
 
-- Sticky header + persona bar + scrollable history + sticky bottom composer
-- Each Check Aura call **appends** a result card without clearing previous ones
-- "Tweak this rewrite" prefills the draft box with the optimised message
-- Vite dev server proxies `/api/*` → FastAPI
+- Components: `FrictionMeter`, `AlertCard`, `RewriteCard`, `Spinner`
+- "Tweak this rewrite" puts the improved message back in the draft box
+- The Vite dev server proxies `/api/*` to FastAPI on port 8000
 
 ---
 
-## 📊 Evaluation Results
+## 📊 Evaluation results
+
+From the project's evaluation for the CCNLP course.
 
 | Metric | Result |
 |---|---|
-| Pearson Correlation (system vs human friction ratings) | **r = 0.84** |
+| Pearson correlation (system vs human friction ratings) | **r = 0.84** |
 | Evaluation dataset | 467 messages · 999 days |
-| Persona extraction — Formality accuracy | 4.3 / 5 |
-| Persona extraction — Communication Style | 4.2 / 5 |
+| Persona extraction — Formality | 4.3 / 5 |
+| Persona extraction — Communication style | 4.2 / 5 |
 | Persona extraction — Interests | 4.1 / 5 |
-| Persona extraction — Emotional Profile | 3.9 / 5 |
-| Persona extraction — Knowledge Map | 3.4 / 5 |
-| Phase 2 extraction time | 20–35 seconds |
-| Phase 3 simulation time per message | 3–6 seconds |
+| Persona extraction — Emotional profile | 3.9 / 5 |
+| Persona extraction — Knowledge map | 3.4 / 5 |
+| Phase 2 extraction time | 20–35 s |
+| Phase 3 simulation time per message | 3–6 s |
 | Peak memory (Phase 2) | ~380 MB |
-| GPU required | ❌ None — CPU only |
+| GPU required | ❌ None, CPU only |
 
-**Friction score scale:**
+**Friction scale:**
 
 | Level | Score | Recommendation |
 |---|---|---|
-| None | 0 | Send immediately |
+| None | 0 | Send now |
 | Low | 1–2 | Safe to send |
-| Medium | 3–5 | Minor revision advised |
+| Medium | 3–5 | Small revision advised |
 | High | 6–7 | Revise before sending |
-| Critical | 8–10 | Reconsider entirely |
+| Critical | 8–10 | Rethink it |
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech stack
 
 | Layer | Technology |
 |---|---|
 | Language | Python 3.12 |
-| LLM | Llama-3 70B via Groq API (OpenAI-compatible endpoint) |
-| Vector Store | ChromaDB 0.5 |
-| Embeddings | all-MiniLM-L6-v2 (384-dim, runs locally) |
-| Database | MongoDB 7.0 |
+| LLM | Any OpenAI-compatible API through the `openai` SDK (default `gpt-4o-mini`; the Phase 4 example uses Llama 3 70B on Groq) |
+| Vector store | ChromaDB (≥ 0.5, on disk) |
+| Embeddings | all-MiniLM-L6-v2 (384-dim, local) |
+| Database | MongoDB |
 | Backend | FastAPI + Uvicorn |
 | Validation | Pydantic v2 |
-| Frontend | React 18 + Vite 5.2 + React Router 6 |
-| Dev Environment | macOS Apple M3 |
+| Frontend | React 18 + Vite 5 + React Router 6 |
+| Tests | pytest (+ httpx for the API) |
 
 ---
 
-## 🚀 Setup & Run
+## 1. Quick start
 
 ### Prerequisites
 
 - Python 3.12+
 - Node.js 18+
-- MongoDB running locally
-- Groq API key → [console.groq.com](https://console.groq.com)
+- MongoDB running locally (optional for the CLI with `--no-mongo`)
+- An API key for an OpenAI-compatible LLM, such as Groq
 
-### Phase 1 & 2 — Parser + Persona Extraction
+### Phase 1 — Parse a chat
+
+```bash
+cd phase1
+python run_phase1.py --input sample_data/chat_whatsapp.txt
+```
+
+### Phase 2 — Build a Persona Card
 
 ```bash
 cd phase2
 python3 -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
-```
-
-Create `.env` in `phase2/`:
-```env
-OPENAI_API_KEY=gsk_your_groq_key_here
-OPENAI_BASE_URL=https://api.groq.com/openai/v1
-LLM_MODEL=llama3-70b-8192
-```
-
-```bash
+cp .env.example .env      # add your key, model and MongoDB settings
 python run_phase2.py --input sample_data/chat_whatsapp.json
 ```
 
-### Phase 4 — FastAPI Backend
+### Phase 3 — Check a draft from the command line
+
+```bash
+cd phase3
+pip install -r requirements.txt
+cp .env.example .env
+python run_phase3.py --recipient "Arjun Mehta" --interactive
+python run_phase3.py --recipient "Arjun Mehta" --batch sample_data/batch_drafts.txt
+```
+
+### Phase 4 — Start the API
 
 ```bash
 cd phase4
 python3 -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
+cp .env.example .env
 python run_phase4.py
-# API running at http://localhost:8000
-# Swagger docs at http://localhost:8000/docs
+# API:     http://localhost:8000
+# Swagger: http://localhost:8000/docs
 ```
 
-### Phase 5 — React Frontend
+### Phase 5 — Start the web app
 
 ```bash
 cd phase5
 npm install
 npm run dev
-# App running at http://localhost:3000
+# App: http://localhost:3000
 ```
 
 ---
 
-## 📁 Project Structure
+## 2. Environment variables
+
+| Variable | Used in | Example |
+|---|---|---|
+| `OPENAI_API_KEY` | 2, 3, 4 | your OpenAI or Groq key |
+| `OPENAI_BASE_URL` | 2, 3, 4 | `https://api.groq.com/openai/v1` for Groq |
+| `LLM_MODEL` | 2, 3, 4 | `gpt-4o-mini` (default) |
+| `MONGODB_URI` / `MONGODB_DB` | 2, 3, 4 | `mongodb://localhost:27017` / `aurasync` |
+| `CHROMA_MODE` / `CHROMA_PATH` | 2, 4 | `disk` / `./chroma_store` |
+| `SIM_TEMPERATURE` | 3, 4 | `0.4` |
+| `FRICTION_THRESHOLD` | 4 | `6` |
+| `HOST` / `PORT` / `RELOAD` | 4 | `0.0.0.0` / `8000` / `true` |
+
+Copy each phase's `.env.example` to `.env`. Never commit `.env`.
+
+---
+
+## 3. Tests
+
+Phases 1 to 4 each have a pytest suite, 92 test cases in all (28 + 22 + 25 + 17).
+
+```bash
+cd phase1 && pytest
+cd ../phase2 && pytest
+cd ../phase3 && pytest
+cd ../phase4 && pytest
+```
+
+---
+
+## 📁 Project structure
 
 ```
 AuraSync/
-├── phase1/              # WhatsApp chat parser
-│   ├── parser.py        # Regex engine + text processing
-│   ├── structurer.py    # Turn grouping + statistics
-│   └── run_phase1.py    # CLI entry point
+├── phase1/                     # WhatsApp chat parser
+│   ├── ingestion/              # parser.py (regex engine) · structurer.py (turns + stats)
+│   ├── sample_data/            # sample .txt exports
+│   ├── tests/test_phase1.py
+│   └── run_phase1.py
 │
-├── phase2/              # Persona extraction pipeline
-│   ├── chunker.py       # Overlapping word windows
-│   ├── embedder.py      # ChromaDB indexing
-│   ├── retriever.py     # 10-query RAG retrieval
-│   ├── extractor.py     # LLM extraction + Pydantic validation
+├── phase2/                     # Persona extraction
+│   ├── persona/                # config · models · chunker (ChromaDB + RAG) · llm_client
+│   │                           # prompts · extractor · store (MongoDB + JSON)
+│   ├── sample_data/            # Phase 1 JSON outputs
+│   ├── tests/test_phase2.py
 │   └── run_phase2.py
 │
-├── phase3/              # Theory of Mind simulation
-│   ├── simulator.py     # Two-state prompt architecture
-│   ├── prompts.py       # System + user prompt templates
+├── phase3/                     # Theory of Mind simulation
+│   ├── simulation/             # simulator · prompts · models · persona_loader · formatter
+│   ├── sample_data/            # sample personas + batch drafts
+│   ├── tests/test_phase3.py
 │   └── run_phase3.py
 │
-├── phase4/              # FastAPI REST backend
-│   ├── routers/
-│   │   ├── personas.py  # Upload, list, get, delete
-│   │   └── simulate.py  # Simulate + history
-│   ├── ingestion/       # Phase 1+2 bundled (self-contained)
+├── phase4/                     # FastAPI backend
+│   ├── api/                    # app.py · config · schemas · llm_client
+│   │   └── routers/            # personas.py · simulate.py
+│   ├── ingestion/              # Phase 1 parser bundled in
+│   ├── tests/test_phase4.py
 │   └── run_phase4.py
 │
-└── phase5/              # React SPA
+└── phase5/                     # React app
     ├── src/
-    │   ├── pages/       # HomePage, ComposePage, PersonasPage, UploadPage
-    │   ├── components/  # FrictionMeter, AlertCard, RewriteCard, Spinner
-    │   └── api/         # client.js — Fetch API wrapper
+    │   ├── pages/              # HomePage · UploadPage · PersonasPage · ComposePage
+    │   ├── components/         # FrictionMeter · AlertCard · RewriteCard · Spinner
+    │   └── api/client.js       # fetch wrapper
     └── vite.config.js
 ```
 
@@ -313,23 +346,21 @@ AuraSync/
 
 ## 👥 Team
 
-| Name | PRN | Phase Ownership |
+| Name | PRN | Phase ownership |
 |---|---|---|
-| Neeraj Gupta | 1032232796 | Phase 1 (Parser) + Phase 2 (Persona Extraction) |
-| Krishna Renuse | 1032232790 | Phase 3 (Theory of Mind Simulation Engine) |
-| Soham Satpute | 1032232863 | Phase 4 (FastAPI REST Backend) |
-| Pratiyush Sharma | 1032232854 | Phase 5 (React Web Application) |
+| Neeraj Gupta | 1032232796 | Phase 1 (Parser) + Phase 2 (Persona extraction) |
+| Krishna Renuse | 1032232790 | Phase 3 (Theory of Mind simulation engine) |
+| Soham Satpute | 1032232863 | Phase 4 (FastAPI backend) |
+| Pratiyush Sharma | 1032232854 | Phase 5 (React web app) |
 
-**Guide:** Prof. Suja Panickar
-**Institution:** MIT World Peace University, Pune
-**Subject:** Cognitive Computing and NLP Processing
+**Guide:** Prof. Suja Panickar · **Institution:** MIT World Peace University, Pune · **Course:** Cognitive Computing and NLP Processing
 
 ---
 
-## 📚 Key References
+## 📚 Key references
 
 - Premack & Woodruff (1978) — Theory of Mind
-- Wimmer & Perner (1983) — False Belief experiments
+- Wimmer & Perner (1983) — False-belief experiments
 - Lewis et al. (2020) — Retrieval-Augmented Generation
 - Rabinowitz et al. (2018) — Machine Theory of Mind (ToMnet)
 - Chen et al. (2024) — ToM evaluation in LLMs (ACL 2024)
@@ -337,8 +368,10 @@ AuraSync/
 
 ---
 
-<div align="center">
+## 🚦 Project status
 
-**Built for the CCNLP course · MIT World Peace University · 2025–2026**
+**Completed** as the CCNLP course project (2025–2026). All five phases are built and work end to end on a laptop, CPU only.
 
-</div>
+---
+
+<p align="center">Built with ☕ and 🧠 by <a href="https://github.com/NeerajGupta18">Neeraj Sudesh Gupta</a></p>

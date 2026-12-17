@@ -3,6 +3,7 @@ from pathlib import Path
 from typing import Literal
 from uuid import UUID
 
+from fastapi.responses import RedirectResponse
 from fastapi import APIRouter, Depends, FastAPI, File, Form, HTTPException, Request, Response, UploadFile
 from pydantic import BaseModel, EmailStr, Field, field_validator
 
@@ -255,6 +256,12 @@ def delete_account(body: DeleteAccount, request: Request, response: Response, us
 
 
 app.include_router(api)
+
+
+@app.get("/get-app/android", include_in_schema=False)
+def android_app():
+    """Always points at the newest APK, so the QR code never needs to change."""
+    return RedirectResponse("https://github.com/NeerajGupta18/AuraSync/releases/latest/download/aurasync.apk", status_code=307)
 
 # The React app (web/dist) is served by the CDN on Vercel; unknown paths fall back to index.html.
 _dist = Path(__file__).resolve().parent.parent / "web" / "dist"

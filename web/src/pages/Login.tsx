@@ -54,6 +54,7 @@ export default function Login() {
             <Button size="lg" className="w-full" disabled={busy}>{busy ? "Please wait…" : signUp ? "Create account" : "Sign in"}</Button>
           </form>
           <Button variant="ghost" className="w-full" onClick={() => { setSignUp(!signUp); setError(""); }}>{signUp ? "I already have an account" : "New here? Create an account"}</Button>
+          <p className="text-center text-sm"><a href="/get-app/android" className="text-violet-700 underline">Download the Android app</a></p>
           <p className="text-center text-xs text-slate-500">By continuing you accept how data is handled, described in <Link to="/privacy" className="underline">Privacy</Link>.</p>
         </div>
       </main>

@@ -123,6 +123,12 @@ def test_export_and_delete_account():
             assert conn.execute("select count(*) as n from personas").fetchone()["n"] == 0
 
 
+def test_android_download_link():
+    with client() as c:
+        r = c.get("/get-app/android", follow_redirects=False)
+        assert r.status_code == 307 and r.headers["location"].endswith("/releases/latest/download/aurasync.apk")
+
+
 def test_rejects_files_that_are_not_chats():
     with client() as c:
         signup(c, "c@example.com")

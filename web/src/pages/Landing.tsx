@@ -1,5 +1,6 @@
 import { ArrowRight, Brain, FileText, History, Languages, Lock, MessageCircleHeart, ShieldCheck, Sparkles, Trash2, Upload, UserCheck, Wand2 } from "lucide-react";
 import { Link } from "react-router-dom";
+import { AppDownload } from "../components/AppDownload";
 import { Hero } from "../components/Hero";
 import { Footer, PublicNav } from "../components/Nav";
 import { PersonaFlipCard } from "../components/PersonaFlipCard";
@@ -88,6 +89,8 @@ export default function Landing() {
           </ul>
         </div>
       </section>
+
+      <AppDownload />
 
       <section className="mx-auto max-w-6xl px-4 py-20">
         <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-violet-600 via-fuchsia-600 to-teal-500 px-6 py-14 text-center text-white">

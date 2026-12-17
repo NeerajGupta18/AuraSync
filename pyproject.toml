@@ -1,0 +1,33 @@
+[project]
+name = "aurasync"
+version = "2.0.0"
+description = "AuraSync: know how your message will land before you hit send."
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.168",
+  "pydantic[email]>=2.7",
+  "psycopg[binary]>=3.2",
+  "httpx>=0.27",
+  "python-multipart>=0.0.9",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "uvicorn>=0.30"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+# This is an app, not a library: install the dependencies only.
+[tool.setuptools]
+packages = []
+
+[tool.uv]
+package = false
+
+[tool.vercel]
+entrypoint = "server.main:app"
+
+[tool.pytest.ini_options]
+testpaths = ["server/tests"]
+pythonpath = ["."]

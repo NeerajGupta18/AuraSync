@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "cd web && npm ci && npm run build",
+  "functions": {
+    "server/main.py": {
+      "maxDuration": 60,
+      "excludeFiles": "{phase1/sample_data/**,phase1/output/**,phase1/tests/**,phase2/chroma_store/**,phase2/output/**,phase2/sample_data/**,phase2/tests/**,phase3/**,phase4/**,phase5/**,web/node_modules/**,web/src/**,e2e/**,server/tests/**}"
+    }
+  }
+}

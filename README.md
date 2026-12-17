@@ -17,6 +17,35 @@
 
 ---
 
+## 🚀 Live app (v2)
+
+A deployable version of AuraSync lives alongside the original five phases, which are unchanged:
+
+| Folder | What it is |
+|---|---|
+| `server/` | FastAPI app for Vercel: accounts, Postgres (Neon), persona upload, Theory of Mind simulation, history, data export and deletion. It imports the **Phase 1 parser** and the **Phase 2 prompts, RAG queries and `PersonaCard` model** directly. Retrieval uses TF-IDF cosine similarity instead of ChromaDB embeddings so it fits a serverless function. |
+| `web/` | React + TypeScript + Vite + Tailwind web app with an interactive **3D landing page** (Three.js / React Three Fiber), a CSS 3D persona card, and Upload, Personas, Compose and History screens. |
+| `web/public/demo-chats/` | Made-up chats and demo personas, so anyone can try it without uploading real conversations. |
+
+![Live landing page](docs/live-landing.png)
+
+**Privacy:** uploaded chats are processed in memory and never stored (only the persona card is). Phone numbers, emails and links are removed before text is sent to the AI. Each account sees only its own personas.
+
+**Run locally**
+
+    pip install ".[dev]"
+    cp .env.example .env            # DATABASE_URL, AUTH_SECRET, GROQ_API_KEY
+    (cd web && npm install && npm run build)
+    uvicorn server.main:app --reload    # open http://localhost:8000
+
+For frontend work, run `npm run dev` in `web/` too; it forwards `/api` to port 8000.
+
+**Deploy on Vercel:** import the repository, set `DATABASE_URL`, `AUTH_SECRET` and `GROQ_API_KEY`, and deploy. `vercel.json` builds the web app; `pyproject.toml` points Vercel at `server.main:app`.
+
+**Tests:** `pytest` (API, ownership, privacy, needs a throwaway local Postgres) and `e2e/test_browser.py` (full browser walk-through with a fake AI).
+
+---
+
 ## 📌 Overview
 
 **AuraSync** predicts how a message will land **before you send it**.

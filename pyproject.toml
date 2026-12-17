@@ -30,3 +30,4 @@ entrypoint = "server.main:app"
 
 [tool.pytest.ini_options]
 testpaths = ["server/tests"]
+pythonpath = ["."]

@@ -14,6 +14,17 @@ dependencies = [
 [project.optional-dependencies]
 dev = ["pytest>=8", "uvicorn>=0.30"]
 
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+# This is an app, not a library: install the dependencies only.
+[tool.setuptools]
+packages = []
+
+[tool.uv]
+package = false
+
 [tool.vercel]
 entrypoint = "server.main:app"
 

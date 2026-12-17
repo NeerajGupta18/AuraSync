@@ -1,0 +1,15 @@
+02/12/2026, 09:05 AM - Meera Iyer: Hi, quick check before standup. Where are we on the payments page?
+02/12/2026, 09:07 AM - You: Almost done, just testing the refund flow
+02/12/2026, 09:08 AM - Meera Iyer: Good. The client demo is on Friday, so I need it merged by Thursday evening.
+02/12/2026, 09:09 AM - Meera Iyer: If anything is at risk, tell me early please. Surprises on Thursday night are the worst.
+02/12/2026, 09:10 AM - You: Sure, will update by 5
+02/12/2026, 05:02 PM - You: Refund flow done. One bug in the receipt PDF, fixing tomorrow morning
+02/12/2026, 05:15 PM - Meera Iyer: Thanks for the clear update. What's the impact if the PDF slips?
+02/12/2026, 05:16 PM - You: Only the download button, payments work
+02/12/2026, 05:18 PM - Meera Iyer: Okay, that's manageable. Add a note in the ticket with the plan.
+03/12/2026, 10:30 AM - Meera Iyer: Also, can you write test cases for the refund edge cases? QA is short this week.
+03/12/2026, 10:31 AM - You: Yes, on it
+03/12/2026, 06:40 PM - Meera Iyer: Great work today. Release checklist looks much better.
+04/12/2026, 08:55 AM - Meera Iyer: Reminder: status, blockers, next steps in the standup thread. Keep it short.
+04/12/2026, 09:02 AM - You: Done ✅
+04/12/2026, 09:04 AM - Meera Iyer: Perfect, thank you.

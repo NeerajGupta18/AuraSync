@@ -20,6 +20,7 @@ with sync_playwright() as p:
 
     # Landing: 3D demo and flip card
     page.goto(BASE)
+    expect(page.get_by_role("img", name="QR code to download the Android app")).to_be_visible()
     page.get_by_role("button", name="We need to talk. Call me when you're free.").click()
     expect(page.get_by_text("Arjun would probably reply")).to_be_visible(timeout=10000)
     page.wait_for_timeout(1200)

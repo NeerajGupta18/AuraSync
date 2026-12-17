@@ -13,6 +13,7 @@ export function PublicNav() {
           <a href="/#features" className="hover:text-white">Features</a>
           <a href="/#privacy" className="hover:text-white">Privacy</a>
           <Link to="/try" className="hover:text-white">Try it</Link>
+          <a href="/#app" className="hover:text-white">Get the app</a>
         </nav>
         <div className="ml-auto flex items-center gap-2">
           {user ? <Link to="/app" className={buttonClass("primary", "sm")}>Open app</Link> : (<>
